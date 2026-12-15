@@ -435,8 +435,8 @@
     <h2>Ingin jadi Agen atau Reseller Resmi di kota Anda?</h2>
     <p>Aturan wilayah resmi: <b>1 Kota/Kabupaten = 1 Agen</b> (min. 300 pcs) dan <b>1 Kecamatan = 1 Reseller</b> (min. 50 pcs). Dilengkapi dukungan materi promosi dan pengambilan stok fleksibel.</p>
     <div class="join-acts">
-      <a href="links.html?open=reseller_bdl" class="btn-olive" id="joinBdlBtn">🤝 Daftar Mitra BDL</a>
-      <a href="links.html?open=reseller_luar" class="btn-brown" id="joinLuarBtn">🚀 Daftar Mitra Luar Kota</a>
+      <a href="/?lead=reseller_bdl" class="btn-olive" id="joinBdlBtn">🤝 Daftar Mitra BDL</a>
+      <a href="/?lead=reseller_luar" class="btn-brown" id="joinLuarBtn">🚀 Daftar Mitra Luar Kota</a>
     </div>
   </section>
 
@@ -826,7 +826,7 @@
         '<p>Tenang, Anda tetap bisa tanya info pengiriman langsung dari pusat atau daftar jadi Agen/Reseller pertama Bento.Forkids di kota Anda!</p>' +
         '<div class="empty-acts">' +
           '<a href="' + esc(askUrl) + '" class="btn-wa" target="_blank" rel="noopener noreferrer" id="emptyAskWa">' + WA_SVG + ' Tanya Admin Area Ini</a>' +
-          '<a href="' + esc(carryParams('links.html?open=reseller_luar')) + '" class="btn-outline" id="emptyJoin">🚀 Daftar Mitra di Kota Ini</a>' +
+          '<a href="' + esc(carryParams((window.location.protocol === 'file:' ? 'index.html' : '/') + '?lead=reseller_luar')) + '" class="btn-outline" id="emptyJoin">🚀 Daftar Mitra di Kota Ini</a>' +
         '</div>';
       grid.appendChild(empty);
       $('emptyAskWa').addEventListener('click', function () {
@@ -912,12 +912,13 @@
     });
   });
 
+  var catalogBase = window.location.protocol === 'file:' ? 'index.html' : '/';
   $('backLink').href = carryParams('links.html');
-  $('brandLink').href = carryParams(window.location.protocol === 'file:' ? 'index.html' : '/');
-  $('joinBdlBtn').href = carryParams('links.html?open=reseller_bdl');
-  $('joinLuarBtn').href = carryParams('links.html?open=reseller_luar');
+  $('brandLink').href = carryParams(catalogBase);
+  $('joinBdlBtn').href = carryParams(catalogBase + '?lead=reseller_bdl');
+  $('joinLuarBtn').href = carryParams(catalogBase + '?lead=reseller_luar');
   $('footLinks').href = carryParams('links.html');
-  $('footKatalog').href = carryParams(window.location.protocol === 'file:' ? 'index.html#katalog' : '/#katalog');
+  $('footKatalog').href = carryParams(catalogBase + '#katalog');
   $('footDash').href = carryParams('mitra.html');
 
   renderPills();

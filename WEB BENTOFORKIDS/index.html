@@ -3,151 +3,173 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bento for Kids | Healthy Lifestyle Brand for Kids, Bandar Lampung</title>
-<meta name="description" content="Healthy food, healthy habits, happy kids. Bento for Kids menemani orang tua membangun kebiasaan hidup sehat sejak kecil: frozen food tanpa MSG dan pengawet, cooking class, edukasi, dan komunitas.">
+<title>Bento.Forkids | Realfood for Real Family — Katalog &amp; Kemitraan</title>
+<meta name="description" content="Realfood for Real Family. Bento.Forkids menyediakan homemade frozen food bekal anak Non MSG, Non Pengawet, Non UPF (BPOM &amp; Halal), kalkulator gizi anak, serta program kemitraan agen &amp; reseller.">
+<meta name="theme-color" content="#FEFAF1">
 <link rel="preconnect" href="https://lh3.googleusercontent.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-  /* ===== DESIGN TOKENS =====
-     Color: cream base #FBF6EC, moss #5E7F58 (primary/trust), marigold #E8A33D (energy/CTA),
-            coral #E8735C (accent/warmth), ink #263230 (text), line #E4DCC8 (hairline)
-     Type: Baloo 2 (headline, rounded/friendly) + Plus Jakarta Sans (body/UI)
-     Motif: bento-box compartments — rounded rectangle "trays" used as a structural device
-            throughout (hero grid, cards, CTA blocks) since it IS the product's shape.
+  /* ===== DESIGN TOKENS RESMI (BRAND-GUIDELINE-BFK.md) =====
+     Palet: Cream #FEFAF1 / #F4E8D1 / #E0D3B4, Cokelat #5E2E18 / #A7784E,
+            Hijau Zaitun #748521 / #5A6818 / #B6CC52 (tanpa merah/oranye kemerahan).
+     Tipografi: Fredoka (judul/display) + Nunito (body/UI).
   */
   :root{
-    --cream:#FBF6EC;
-    --cream-2:#F3ECD9;
-    --moss:#5E7F58;
-    --moss-dark:#41593C;
-    --marigold:#E8A33D;
-    --coral:#E8735C;
-    --ink:#263230;
-    --ink-soft:#5B6864;
-    --line:#E4DCC8;
+    --cream:#FEFAF1;
+    --cream-2:#F4E8D1;
+    --moss:#748521;
+    --moss-dark:#5E2E18;
+    --olive-dark:#5A6818;
+    --olive-soft:#EEF3DA;
+    --marigold:#B6CC52;
+    --caramel:#A7784E;
+    --coral:#748521;
+    --ink:#5E2E18;
+    --ink-soft:#7C5840;
+    --line:#E0D3B4;
     --white:#FFFFFF;
     --radius-tray:22px;
-    --radius-sm:12px;
+    --radius-sm:14px;
     --max:1120px;
+    --shadow-sm:0 6px 18px rgba(94,46,24,.06);
+    --shadow-md:0 14px 30px rgba(94,46,24,.11);
+    --ease:cubic-bezier(.22,1,.36,1);
   }
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
   body{
     margin:0;
-    font-family:'Plus Jakarta Sans',system-ui,sans-serif;
+    font-family:'Nunito',system-ui,sans-serif;
     color:var(--ink);
-    background:var(--cream);
-    line-height:1.55;
+    background:
+      radial-gradient(820px 420px at 10% -80px, rgba(182,204,82,.20) 0%, transparent 65%),
+      radial-gradient(760px 400px at 94% 2%, rgba(224,211,180,.50) 0%, transparent 62%),
+      var(--cream);
+    line-height:1.58;
     -webkit-font-smoothing:antialiased;
   }
   h1,h2,h3{
-    font-family:'Baloo 2',system-ui,sans-serif;
+    font-family:'Fredoka',system-ui,sans-serif;
     font-weight:700;
     line-height:1.15;
     margin:0 0 .5em;
     color:var(--moss-dark);
   }
-  p{margin:0 0 1em; color:var(--ink-soft);}
+  p{margin:0 0 1em; color:var(--ink-soft); font-weight:600;}
   a{color:inherit;}
   img{max-width:100%;display:block;}
   .wrap{max-width:var(--max);margin:0 auto;padding:0 20px;}
-  section{padding:64px 0;}
-  @media(min-width:768px){ section{padding:96px 0;} }
+  section{padding:56px 0;}
+  @media(min-width:768px){ section{padding:84px 0;} }
 
   /* focus visibility */
-  a:focus-visible, button:focus-visible{outline:3px solid var(--coral); outline-offset:2px;}
+  a:focus-visible, button:focus-visible{outline:3px solid var(--moss); outline-offset:2px;}
   @media (prefers-reduced-motion: reduce){ *{animation:none!important; transition:none!important;} }
 
   /* ---------- Buttons ---------- */
   .btn{
     display:inline-flex; align-items:center; justify-content:center; gap:8px;
-    font-family:'Baloo 2',sans-serif; font-weight:600; font-size:16px;
-    padding:14px 26px; border-radius:999px; text-decoration:none;
-    border:2px solid transparent; cursor:pointer; transition:transform .15s ease, background .15s ease;
+    font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px;
+    padding:13px 24px; border-radius:999px; text-decoration:none;
+    border:2px solid transparent; cursor:pointer;
+    transition:transform .16s var(--ease), background .16s ease, box-shadow .16s ease;
   }
+  .btn:hover{transform:translateY(-1px);}
   .btn:active{transform:scale(.97);}
-  .btn-primary{background:var(--coral); color:var(--white);}
-  .btn-primary:hover{background:#d9634c;}
-  .btn-secondary{background:transparent; border-color:var(--moss-dark); color:var(--moss-dark);}
-  .btn-secondary:hover{background:var(--moss-dark); color:var(--white);}
-  .btn-wa{background:var(--moss); color:var(--white);}
-  .btn-wa:hover{background:var(--moss-dark);}
+  .btn-primary{background:var(--moss); color:var(--cream); box-shadow:0 8px 20px rgba(116,133,33,.24);}
+  .btn-primary:hover{background:var(--olive-dark);}
+  .btn-secondary{background:var(--white); border-color:var(--moss-dark); color:var(--moss-dark);}
+  .btn-secondary:hover{background:var(--moss-dark); color:var(--cream);}
+  .btn-wa{background:var(--moss); color:var(--cream); box-shadow:0 8px 20px rgba(116,133,33,.24);}
+  .btn-wa:hover{background:var(--olive-dark);}
 
   /* ---------- Header ---------- */
   header{
     position:sticky; top:0; z-index:50;
-    background:rgba(251,246,236,.92); backdrop-filter:blur(6px);
-    border-bottom:1px solid var(--line);
+    background:rgba(254,250,241,.90); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+    border-bottom:1.5px solid var(--line);
   }
-  .nav{display:flex; align-items:center; justify-content:space-between; padding:14px 0;}
-  .brand{display:flex; align-items:center; gap:10px; font-family:'Baloo 2',sans-serif; font-weight:800; font-size:20px; color:var(--moss-dark); text-decoration:none;}
-  .brand .mark{width:34px;height:34px;border-radius:10px;background:var(--marigold); display:grid; place-items:center; font-size:18px;}
-  .nav-links{display:none; gap:28px; font-weight:600; font-size:15px;}
-  .nav-links a{text-decoration:none; color:var(--ink);}
-  .nav-links a:hover{color:var(--coral);}
-  @media(min-width:860px){ .nav-links{display:flex;} }
-  .nav-cta{display:none;}
+  .nav{display:flex; align-items:center; justify-content:space-between; gap:14px; padding:12px 0;}
+  .brand{display:flex; align-items:center; gap:10px; font-family:'Fredoka',sans-serif; font-weight:700; font-size:21px; color:var(--moss-dark); text-decoration:none;}
+  .brand .mark{
+    width:38px; height:38px; border-radius:50%; background:var(--white); border:2px solid var(--moss);
+    display:grid; place-items:center; font-size:18px; overflow:hidden; flex:none;
+    box-shadow:0 4px 10px rgba(94,46,24,.10);
+  }
+  .brand .mark img{width:100%; height:100%; object-fit:cover; display:block;}
+  .nav-links{display:none; gap:6px; font-weight:800; font-size:14px; align-items:center;}
+  .nav-links a{text-decoration:none; color:var(--ink); padding:7px 12px; border-radius:999px; transition:background .15s ease, color .15s ease;}
+  .nav-links a:hover{background:var(--cream-2); color:var(--olive-dark);}
+  .nav-links a.nav-pill{background:var(--olive-soft); color:var(--olive-dark);}
+  .nav-links a.nav-pill:hover{background:var(--moss); color:var(--cream);}
+  @media(min-width:920px){ .nav-links{display:flex;} }
+  .nav-cta{display:none; padding:10px 18px; font-size:14.5px;}
   @media(min-width:640px){ .nav-cta{display:inline-flex;} }
 
   /* ---------- Hero ---------- */
-  .hero{padding-top:48px;}
-  .hero-grid{display:grid; gap:36px; align-items:center;}
-  @media(min-width:960px){ .hero-grid{grid-template-columns:1.1fr .9fr;} }
+  .hero{padding-top:36px;}
+  .hero-grid{display:grid; gap:34px; align-items:center;}
+  @media(min-width:960px){ .hero-grid{grid-template-columns:1.12fr .88fr;} }
   .eyebrow-loc{
     display:inline-flex; align-items:center; gap:8px;
-    background:var(--white); border:1px solid var(--line); color:var(--moss-dark);
-    font-weight:600; font-size:13px; padding:7px 14px; border-radius:999px; margin-bottom:18px;
+    background:var(--olive-soft); border:1px solid #CED9A6; color:var(--olive-dark);
+    font-weight:800; font-size:12.5px; padding:6px 14px; border-radius:999px; margin-bottom:14px;
   }
-  .hero h1{font-size:clamp(32px,5.2vw,52px); max-width:14ch;}
-  .hero .sub{font-size:18px; max-width:46ch; margin-bottom:28px;}
+  .hero h1{font-size:clamp(32px,5vw,50px); max-width:15ch; letter-spacing:-.01em;}
+  .hero .sub{font-size:16.5px; max-width:48ch; margin-bottom:22px;}
   .hero-ctas{display:flex; flex-wrap:wrap; gap:14px;}
-  .badges{display:flex; flex-wrap:wrap; gap:10px; margin-top:24px;}
+  .badges{display:flex; flex-wrap:wrap; gap:8px; margin-top:20px;}
   .badge{
-    font-size:12px; font-weight:600; color:var(--moss-dark); background:var(--white);
+    font-size:12px; font-weight:800; color:var(--moss-dark); background:var(--cream-2);
     border:1px solid var(--line); padding:6px 12px; border-radius:999px;
   }
 
-  /* bento tray grid — literal compartments, doubles as visual anchor */
+  /* bento tray grid — warm organic compartments */
   .bento-visual{
-    display:grid; grid-template-columns:1.3fr 1fr; grid-template-rows:1fr 1fr;
-    gap:12px; aspect-ratio:4/3.1; background:var(--moss-dark); padding:16px; border-radius:28px;
+    display:grid; grid-template-columns:1.25fr 1fr; grid-template-rows:1fr 1fr;
+    gap:12px; aspect-ratio:4/3.1; background:var(--moss-dark); padding:16px; border-radius:30px;
+    box-shadow:0 20px 44px rgba(94,46,24,.18);
   }
   .tray{
-    border-radius:var(--radius-tray); display:flex; align-items:flex-end; padding:14px;
-    font-family:'Baloo 2',sans-serif; font-weight:600; font-size:14px; color:var(--white);
+    border-radius:var(--radius-tray); display:flex; flex-direction:column; justify-content:space-between; padding:18px;
+    font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; color:var(--cream);
+    position:relative; overflow:hidden;
   }
-  .tray.t1{grid-row:1/3; background:linear-gradient(160deg,var(--coral),#c85c46);}
-  .tray.t2{background:linear-gradient(160deg,var(--marigold),#cf8a2c);}
-  .tray.t3{background:linear-gradient(160deg,var(--moss),#4a6845);}
+  .tray .t-ico{font-size:32px; line-height:1;}
+  .tray small{display:block; font-family:'Nunito',sans-serif; font-size:12px; font-weight:700; opacity:.88; margin-top:3px;}
+  .tray.t1{grid-row:1/3; background:linear-gradient(155deg, #748521 0%, #5A6818 100%);}
+  .tray.t2{background:linear-gradient(155deg, #F4E8D1 0%, #E0D3B4 100%); color:var(--moss-dark);}
+  .tray.t3{background:linear-gradient(155deg, #A7784E 0%, #875C37 100%);}
 
   /* ---------- Problem ---------- */
   .problem h2{font-size:clamp(26px,3.6vw,36px); max-width:16ch;}
-  .problem-list{list-style:none; margin:32px 0 0; padding:0; display:grid; gap:14px;}
+  .problem-list{list-style:none; margin:28px 0 0; padding:0; display:grid; gap:14px;}
   @media(min-width:720px){ .problem-list{grid-template-columns:1fr 1fr;} }
   .problem-list li{
     display:flex; gap:12px; align-items:flex-start;
-    background:var(--white); border:1.5px solid var(--line); border-radius:var(--radius-sm);
-    padding:16px 18px; font-weight:500; color:var(--ink); cursor:pointer;
-    transition:border-color .15s ease, background .15s ease;
+    background:var(--white); border:1.5px solid var(--line); border-radius:16px;
+    padding:16px 18px; font-weight:700; color:var(--ink); cursor:pointer;
+    box-shadow:var(--shadow-sm);
+    transition:border-color .15s ease, background .15s ease, transform .15s var(--ease);
   }
-  .problem-list li:hover{border-color:var(--coral);}
-  .problem-list li.checked{border-color:var(--coral); background:#FDF1EE;}
+  .problem-list li:hover{border-color:var(--moss); transform:translateY(-1px);}
+  .problem-list li.checked{border-color:var(--moss); background:var(--olive-soft);}
   .problem-list li input[type=checkbox]{
-    width:20px; height:20px; flex:none; margin-top:1px; accent-color:var(--coral); cursor:pointer;
+    width:20px; height:20px; flex:none; margin-top:1px; accent-color:var(--moss); cursor:pointer;
   }
   .problem-list li span.txt{flex:1;}
   .problem-counter{
-    margin-top:20px; font-family:'Baloo 2',sans-serif; font-weight:600; color:var(--moss-dark);
-    font-size:15px; min-height:1.4em;
+    margin-top:20px; font-family:'Fredoka',sans-serif; font-weight:600; color:var(--moss-dark);
+    font-size:15.5px; min-height:1.4em;
   }
-  .problem-counter .n{color:var(--coral);}
+  .problem-counter .n{color:var(--moss);}
   .problem-bridge{
     margin-top:12px; display:flex; align-items:center; gap:12px;
-    font-family:'Baloo 2',sans-serif; font-weight:600; color:var(--moss-dark); font-size:16px;
+    font-family:'Fredoka',sans-serif; font-weight:600; color:var(--moss-dark); font-size:16.5px;
   }
-  .problem-bridge .arrow{color:var(--coral); font-size:20px;}
+  .problem-bridge .arrow{color:var(--moss); font-size:20px;}
 
   /* ---------- Who is this for ---------- */
   .persona-grid{display:grid; gap:18px;}
@@ -182,70 +204,79 @@
 
   /* ---------- Calculator CTA band ---------- */
   .calc-band{
-    background:var(--moss-dark); color:var(--white); border-radius:28px;
+    background:linear-gradient(135deg, var(--moss-dark) 0%, #743B20 100%); color:var(--cream); border-radius:28px;
     padding:48px 28px; text-align:center; margin:0 20px;
+    box-shadow:0 16px 36px rgba(94,46,24,.18);
   }
   @media(min-width:768px){ .calc-band{padding:64px 48px;} }
-  .calc-band h2{color:var(--white); font-size:clamp(24px,3.4vw,34px); max-width:20ch; margin:0 auto .4em;}
-  .calc-band p{color:#DCE7D8; max-width:44ch; margin:0 auto 26px;}
+  .calc-band h2{color:var(--cream); font-size:clamp(24px,3.4vw,34px); max-width:20ch; margin:0 auto .4em;}
+  .calc-band p{color:rgba(254,250,241,.86); max-width:44ch; margin:0 auto 26px;}
 
   /* ---------- Products / Programs ---------- */
-  .section-head{display:flex; flex-direction:column; gap:8px; margin-bottom:32px;}
+  .section-head{display:flex; flex-direction:column; gap:8px; margin-bottom:28px;}
   .section-head h2{font-size:clamp(26px,3.6vw,36px);}
   .cards{display:grid; gap:20px;}
   @media(min-width:720px){ .cards{grid-template-columns:repeat(3,1fr);} }
   .card{
-    background:var(--white); border:1px solid var(--line); border-radius:var(--radius-tray);
-    overflow:hidden; display:flex; flex-direction:column;
+    background:var(--white); border:1.5px solid var(--line); border-radius:var(--radius-tray);
+    overflow:hidden; display:flex; flex-direction:column; box-shadow:var(--shadow-sm);
   }
   .card-img{aspect-ratio:4/3; background:var(--cream-2); display:grid; place-items:center; color:var(--ink-soft); font-size:13px;}
   .card-body{padding:20px; display:flex; flex-direction:column; gap:8px; flex:1;}
   .card-body h3{font-size:19px; margin:0;}
-  .card-price{font-family:'Baloo 2',sans-serif; font-weight:700; color:var(--coral); font-size:17px;}
+  .card-price{font-family:'Fredoka',sans-serif; font-weight:700; color:var(--moss); font-size:17px;}
   .card-body p{font-size:14px; margin-bottom:6px;}
-  .card-cta{margin-top:auto; font-weight:600; font-size:14px; color:var(--moss-dark); text-decoration:none;}
-  .data-pending{font-size:11px; letter-spacing:.02em; color:var(--coral); font-weight:600; margin-top:2px;}
+  .card-cta{margin-top:auto; font-weight:700; font-size:14px; color:var(--moss-dark); text-decoration:none;}
+  .data-pending{display:none;}
 
   /* ---------- Filter chips (product catalog) ---------- */
   .filter-row{
-    display:flex; gap:10px; overflow-x:auto; padding:4px 2px 14px; margin-bottom:8px;
+    display:flex; gap:9px; overflow-x:auto; padding:4px 2px 16px; margin-bottom:10px;
     -webkit-overflow-scrolling:touch; scrollbar-width:none;
   }
   .filter-row::-webkit-scrollbar{display:none;}
   .filter-chip{
-    flex:none; font-family:'Plus Jakarta Sans',sans-serif; font-weight:600; font-size:13.5px;
+    flex:none; font-family:'Nunito',sans-serif; font-weight:800; font-size:13.5px;
     color:var(--moss-dark); background:var(--white); border:1.5px solid var(--line);
-    padding:9px 16px; border-radius:999px; cursor:pointer; white-space:nowrap; transition:all .15s ease;
+    padding:9px 17px; border-radius:999px; cursor:pointer; white-space:nowrap;
+    box-shadow:0 3px 10px rgba(94,46,24,.04);
+    transition:all .16s var(--ease);
   }
-  .filter-chip:hover{border-color:var(--moss);}
-  .filter-chip.active{background:var(--moss-dark); border-color:var(--moss-dark); color:var(--white);}
+  .filter-chip:hover{border-color:var(--moss); background:var(--olive-soft);}
+  .filter-chip.active{background:var(--moss); border-color:var(--moss); color:var(--cream); box-shadow:0 6px 16px rgba(116,133,33,.24);}
 
-  /* ---------- Product grid (Shopee-style cards) ---------- */
+  /* ---------- Product grid (Modern Catalog Cards) ---------- */
   .product-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:14px;}
   @media(min-width:640px){ .product-grid{grid-template-columns:repeat(3,1fr); gap:18px;} }
-  @media(min-width:960px){ .product-grid{grid-template-columns:repeat(4,1fr);} }
+  @media(min-width:960px){ .product-grid{grid-template-columns:repeat(4,1fr); gap:20px;} }
   .p-card{
-    background:var(--white); border:1px solid var(--line); border-radius:16px; overflow:hidden;
-    display:flex; flex-direction:column; cursor:pointer; transition:box-shadow .15s ease, transform .15s ease;
+    background:var(--white); border:1.5px solid var(--line); border-radius:20px; overflow:hidden;
+    display:flex; flex-direction:column; cursor:pointer;
+    box-shadow:var(--shadow-sm);
+    transition:box-shadow .2s var(--ease), transform .2s var(--ease), border-color .2s ease;
   }
-  .p-card:hover{box-shadow:0 8px 20px rgba(38,50,48,.08); transform:translateY(-2px);}
+  .p-card:hover{box-shadow:var(--shadow-md); transform:translateY(-3px); border-color:var(--moss);}
   .p-card .p-img{
-    aspect-ratio:1/1; background:var(--cream-2); display:grid; place-items:center; font-size:34px; position:relative;
+    aspect-ratio:1/1; background:var(--cream-2); display:grid; place-items:center; font-size:36px; position:relative; overflow:hidden;
   }
+  .p-card .p-img img{transition:transform .3s var(--ease);}
+  .p-card:hover .p-img img{transform:scale(1.04);}
   .p-card .p-cat-tag{
-    position:absolute; top:8px; left:8px; background:var(--white); font-size:10px; font-weight:700;
-    color:var(--moss-dark); padding:3px 8px; border-radius:999px; border:1px solid var(--line);
+    position:absolute; top:9px; left:9px; background:rgba(254,250,241,.94); backdrop-filter:blur(4px);
+    font-size:10.5px; font-weight:800; color:var(--moss-dark); padding:4px 9px; border-radius:999px; border:1px solid var(--line);
   }
-  .p-card .p-body{padding:12px; display:flex; flex-direction:column; gap:6px; flex:1;}
-  .p-card h4{font-family:'Plus Jakarta Sans',sans-serif; font-weight:700; font-size:13.5px; margin:0; color:var(--ink); line-height:1.3; min-height:2.6em;}
-  .p-card .p-price{font-family:'Baloo 2',sans-serif; font-weight:700; color:var(--coral); font-size:15px;}
+  .p-card .p-body{padding:13px; display:flex; flex-direction:column; gap:6px; flex:1;}
+  .p-card h4{font-family:'Fredoka',sans-serif; font-weight:600; font-size:15px; margin:0; color:var(--moss-dark); line-height:1.25; min-height:2.4em;}
+  .p-card .p-price{font-family:'Fredoka',sans-serif; font-weight:700; color:var(--olive-dark); font-size:16.5px;}
   .p-card .p-add{
     margin-top:auto; display:flex; align-items:center; justify-content:center; gap:6px;
-    background:var(--moss); color:var(--white); border:none; border-radius:10px;
-    padding:9px; font-weight:700; font-size:12.5px; cursor:pointer; font-family:'Plus Jakarta Sans',sans-serif;
+    background:var(--moss); color:var(--cream); border:none; border-radius:12px;
+    padding:10px; font-weight:800; font-size:13px; cursor:pointer; font-family:'Nunito',sans-serif;
+    transition:background .15s ease, transform .12s ease;
   }
+  .p-card .p-add:hover{background:var(--olive-dark);}
   .p-card .p-add:active{transform:scale(.96);}
-  .p-card .p-add.in-cart{background:var(--marigold);}
+  .p-card .p-add.in-cart{background:var(--moss-dark); color:var(--cream);}
 
   /* ---------- Program cards ---------- */
   .program-grid{display:grid; gap:18px;}
@@ -253,37 +284,38 @@
   .program-card{
     background:var(--white); border:1.5px solid var(--line); border-radius:var(--radius-tray);
     padding:26px 22px; display:flex; flex-direction:column; gap:10px; position:relative; overflow:hidden;
+    box-shadow:var(--shadow-sm);
   }
-  .program-card.featured{border-color:var(--marigold);}
+  .program-card.featured{border-color:var(--moss); background:linear-gradient(180deg, #FFFFFF 0%, #F7FAEA 100%); box-shadow:var(--shadow-md);}
   .program-card .tag{
-    position:absolute; top:16px; right:-30px; background:var(--marigold); color:var(--white);
-    font-size:11px; font-weight:700; padding:4px 34px; transform:rotate(35deg);
+    position:absolute; top:16px; right:-30px; background:var(--moss); color:var(--cream);
+    font-family:'Fredoka',sans-serif; font-size:11px; font-weight:600; padding:4px 34px; transform:rotate(35deg);
   }
   .program-card .dur{
-    font-family:'Baloo 2',sans-serif; font-weight:800; font-size:28px; color:var(--moss-dark);
+    font-family:'Fredoka',sans-serif; font-weight:700; font-size:28px; color:var(--moss-dark);
   }
   .program-card .dur span{font-size:14px; font-weight:600; color:var(--ink-soft);}
   .program-card h3{font-size:18px; margin:2px 0 0;}
   .program-card p{font-size:13.5px; margin-bottom:4px;}
   .program-card .incl{list-style:none; margin:4px 0 8px; padding:0; display:grid; gap:6px;}
-  .program-card .incl li{font-size:13px; color:var(--ink); display:flex; gap:8px;}
+  .program-card .incl li{font-size:13px; color:var(--ink); display:flex; gap:8px; font-weight:600;}
   .program-card .incl li span{color:var(--moss); flex:none;}
-  .program-card .price-note{font-size:12.5px; color:var(--ink-soft); font-weight:600; margin-top:auto;}
+  .program-card .price-note{font-size:12.5px; color:var(--ink-soft); font-weight:700; margin-top:auto;}
   .program-card .min-spend{
-    font-family:'Baloo 2',sans-serif; font-weight:800; color:var(--coral); font-size:20px; margin:2px 0 0;
+    font-family:'Fredoka',sans-serif; font-weight:700; color:var(--olive-dark); font-size:21px; margin:2px 0 0;
   }
-  .program-card .min-spend span{font-size:12px; font-weight:600; color:var(--ink-soft); display:block; margin-top:-2px;}
+  .program-card .min-spend span{font-size:12px; font-weight:700; color:var(--ink-soft); display:block; margin-top:-2px;}
   .program-badges{display:flex; flex-wrap:wrap; gap:6px; margin:6px 0 4px;}
   .p-badge{
-    font-size:11px; font-weight:700; padding:4px 9px; border-radius:999px; white-space:nowrap;
+    font-size:11px; font-weight:800; padding:4px 10px; border-radius:999px; white-space:nowrap;
   }
   .p-badge.pb-day{background:var(--cream-2); color:var(--moss-dark); border:1px solid var(--line);}
   .p-badge.pb-count{background:var(--cream-2); color:var(--moss-dark); border:1px solid var(--line);}
-  .p-badge.pb-save{background:#FDF1EE; color:var(--coral); border:1px solid #F3C9BF;}
-  .program-note{font-size:11px; color:var(--ink-soft); margin:-2px 0 8px;}
+  .p-badge.pb-save{background:var(--olive-soft); color:var(--olive-dark); border:1px solid #CED9A6;}
+  .program-note{font-size:11.5px; color:var(--ink-soft); margin:-2px 0 8px;}
   .program-card .btn{margin-top:6px;}
   .program-card .btn-ghost{
-    background:none; border:none; color:var(--moss-dark); font-weight:600; font-size:12.5px;
+    background:none; border:none; color:var(--moss-dark); font-weight:700; font-size:12.5px;
     text-decoration:underline; padding:2px; text-align:center; cursor:pointer;
   }
 
@@ -294,7 +326,7 @@
     background:var(--cream-2); border:1.5px dashed var(--moss); border-radius:14px;
     padding:12px 16px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
   }
-  .inline-program-banner b{font-family:'Baloo 2',sans-serif; color:var(--moss-dark); font-size:14px;}
+  .inline-program-banner b{font-family:'Fredoka',sans-serif; color:var(--moss-dark); font-size:14px;}
   .inline-program-banner span{font-size:12.5px; color:var(--ink-soft);}
   .inline-program-banner button{
     background:none; border:none; color:var(--coral); font-weight:600; font-size:12.5px;
@@ -350,7 +382,7 @@
   .cart-line .ci-img img{width:100%; height:100%; object-fit:cover; display:block;}
   .modal-body{padding:22px 24px 26px;}
   .modal-cat{font-size:12px; font-weight:700; color:var(--moss); text-transform:uppercase; letter-spacing:.03em;}
-  .modal-price{font-family:'Baloo 2',sans-serif; font-weight:800; color:var(--coral); font-size:24px; margin:6px 0 18px;}
+  .modal-price{font-family:'Fredoka',sans-serif; font-weight:800; color:var(--coral); font-size:24px; margin:6px 0 18px;}
   .qty-row{display:flex; align-items:center; justify-content:space-between; margin-bottom:18px;}
   .qty-label{font-weight:600; font-size:14px;}
   .qty-stepper{display:flex; align-items:center; gap:0; border:1.5px solid var(--line); border-radius:10px; overflow:hidden;}
@@ -385,35 +417,35 @@
   .cart-line .qty-stepper button{width:34px; height:34px; font-size:16px;}
   .cart-line .qty-stepper span{width:26px; font-size:13.5px;}
   .cart-line .ci-remove{
-    background:var(--cream-2); border:none; color:var(--coral); font-size:15px; cursor:pointer;
+    background:var(--cream-2); border:none; color:var(--moss-dark); font-size:15px; cursor:pointer;
     width:34px; height:34px; border-radius:9px; display:grid; place-items:center; flex:none;
     transition:background .12s ease, transform .1s ease;
   }
-  .cart-line .ci-remove:active{transform:scale(.88); background:#FDE3DD;}
+  .cart-line .ci-remove:active{transform:scale(.88); background:var(--line);}
   .cart-line.qty-flash{animation:flashLine .35s ease;}
   @keyframes flashLine{ 0%{background:var(--cream-2);} 100%{background:transparent;} }
   .cart-empty{display:none; text-align:center; padding:40px 24px; color:var(--ink-soft); font-size:14px;}
   .cart-footer{padding:16px 22px calc(18px + env(safe-area-inset-bottom)); border-top:1px solid var(--line);}
-  .cart-total-row{display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; font-weight:600;}
-  .cart-total-row b{font-family:'Baloo 2',sans-serif; font-size:20px; color:var(--coral);}
-  .cart-discount-row{display:flex; justify-content:space-between; font-size:13px; color:var(--moss-dark); font-weight:600; margin-bottom:4px;}
+  .cart-total-row{display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; font-weight:700;}
+  .cart-total-row b{font-family:'Fredoka',sans-serif; font-size:21px; color:var(--olive-dark);}
+  .cart-discount-row{display:flex; justify-content:space-between; font-size:13px; color:var(--olive-dark); font-weight:700; margin-bottom:4px;}
   .cart-subtotal-row{display:flex; justify-content:space-between; font-size:12.5px; color:var(--ink-soft); margin-bottom:4px;}
   .cart-subtotal-row s{color:var(--ink-soft);}
 
   /* ---------- Savings highlight + next-tier nudge ---------- */
   .save-highlight{
-    display:none; align-items:center; gap:10px; background:linear-gradient(120deg,#FDF1EE,#FBF6EC);
-    border:1.5px solid var(--coral); border-radius:14px; padding:12px 14px; margin:0 22px 14px;
+    display:none; align-items:center; gap:10px; background:linear-gradient(120deg, var(--olive-soft), var(--cream));
+    border:1.5px solid var(--moss); border-radius:14px; padding:12px 14px; margin:0 22px 14px;
   }
   .save-highlight.show{display:flex;}
   .save-highlight .sh-emoji{font-size:22px; flex:none;}
-  .save-highlight .sh-text{font-size:13px; color:var(--ink); font-weight:600; line-height:1.35;}
-  .save-highlight .sh-text b{color:var(--coral); font-family:'Baloo 2',sans-serif; font-size:16px;}
-  .tier-nudge{display:none; margin:0 22px 14px; font-size:12.5px; color:var(--ink-soft); font-weight:600;}
+  .save-highlight .sh-text{font-size:13px; color:var(--ink); font-weight:700; line-height:1.35;}
+  .save-highlight .sh-text b{color:var(--olive-dark); font-family:'Fredoka',sans-serif; font-size:16px;}
+  .tier-nudge{display:none; margin:0 22px 14px; font-size:12.5px; color:var(--ink-soft); font-weight:700;}
   .tier-nudge.show{display:block;}
   .tier-nudge b{color:var(--moss-dark);}
   .tier-track{height:6px; background:var(--cream-2); border-radius:999px; overflow:hidden; margin-top:6px;}
-  .tier-track-fill{height:100%; background:var(--marigold); border-radius:999px; transition:width .25s ease;}
+  .tier-track-fill{height:100%; background:var(--moss); border-radius:999px; transition:width .25s ease;}
 
   /* ---------- Cart abandonment reminder toast ---------- */
   .cart-reminder{
@@ -426,7 +458,7 @@
   .cart-reminder.show{display:flex; animation:slideUp .25s ease;}
   .cart-reminder .cr-emoji{font-size:24px; flex:none;}
   .cart-reminder .cr-body{flex:1; min-width:0;}
-  .cart-reminder .cr-body b{display:block; font-size:13.5px; color:var(--ink); font-family:'Baloo 2',sans-serif;}
+  .cart-reminder .cr-body b{display:block; font-size:13.5px; color:var(--ink); font-family:'Fredoka',sans-serif;}
   .cart-reminder .cr-body span{font-size:12px; color:var(--ink-soft);}
   .cart-reminder .cr-actions{display:flex; flex-direction:column; gap:6px; flex:none;}
   .cart-reminder .cr-actions button{
@@ -454,7 +486,7 @@
     display:grid; place-items:center; padding:0 3px;
   }
   .cart-bar-text{flex:1; text-align:left; display:flex; flex-direction:column; font-size:12px;}
-  .cart-bar-text b{font-family:'Baloo 2',sans-serif; font-size:14px;}
+  .cart-bar-text b{font-family:'Fredoka',sans-serif; font-size:14px;}
   .cart-bar-save{color:var(--marigold); font-weight:700; font-size:11px;}
   .cart-bar-arrow{font-weight:700; font-size:13px; flex:none;}
   @media(max-width:480px){ .cart-bar-arrow{font-size:0;} .cart-bar-arrow::after{content:"→"; font-size:18px;} }
@@ -467,7 +499,7 @@
   @media(min-width:720px){ .steps{grid-template-columns:repeat(5,1fr);} }
   .step{background:var(--white); border:1px solid var(--line); border-radius:var(--radius-sm); padding:20px 16px;}
   .step .num{
-    font-family:'Baloo 2',sans-serif; font-weight:800; font-size:20px; color:var(--white);
+    font-family:'Fredoka',sans-serif; font-weight:800; font-size:20px; color:var(--white);
     background:var(--marigold); width:34px; height:34px; border-radius:10px;
     display:grid; place-items:center; margin-bottom:12px;
   }
@@ -477,7 +509,7 @@
   .faq{max-width:760px; margin:0 auto;}
   .faq-item{border-bottom:1px solid var(--line);}
   .faq-item summary{
-    cursor:pointer; list-style:none; padding:20px 4px; font-family:'Baloo 2',sans-serif;
+    cursor:pointer; list-style:none; padding:20px 4px; font-family:'Fredoka',sans-serif;
     font-weight:600; font-size:17px; color:var(--moss-dark); display:flex; justify-content:space-between; gap:16px;
   }
   .faq-item summary::-webkit-details-marker{display:none;}
@@ -487,13 +519,13 @@
   .faq-note{font-size:13px; color:var(--ink-soft); text-align:center; margin-top:18px;}
 
   /* ---------- Final CTA ---------- */
-  .final-cta{background:var(--coral); border-radius:28px; margin:0 20px; padding:56px 28px; text-align:center;}
-  .final-cta h2{color:var(--white); font-size:clamp(26px,3.8vw,38px); margin:0 auto .5em; max-width:18ch;}
+  .final-cta{background:linear-gradient(135deg, var(--moss-dark) 0%, #743B20 100%); border-radius:28px; margin:0 20px; padding:56px 28px; text-align:center; box-shadow:0 16px 36px rgba(94,46,24,.20);}
+  .final-cta h2{color:var(--cream); font-size:clamp(26px,3.8vw,38px); margin:0 auto .5em; max-width:18ch;}
   .final-ctas{display:flex; flex-wrap:wrap; gap:14px; justify-content:center;}
-  .final-cta .btn-primary{background:var(--white); color:var(--coral);}
-  .final-cta .btn-primary:hover{background:#fff2ee;}
-  .final-cta .btn-wa{background:var(--wa); color:#fff;}
-  .final-cta .btn-wa:hover{background:var(--wa-dark);}
+  .final-cta .btn-primary{background:var(--cream); color:var(--moss-dark);}
+  .final-cta .btn-primary:hover{background:var(--cream-2);}
+  .final-cta .btn-wa{background:var(--moss); color:var(--cream);}
+  .final-cta .btn-wa:hover{background:var(--olive-dark);}
 
   /* ---------- Lead Form ---------- */
   .form-wrap{
@@ -570,7 +602,7 @@
   @media(min-width:720px){ .calc-sheet{max-height:88vh;} }
   .calc-sheet .modal-body{padding:28px 22px 30px;}
   .calc-sheet h3{margin:2px 0 6px; font-size:23px;}
-  .calc-sheet h4{font-family:'Baloo 2',system-ui,sans-serif; font-size:17px; margin:0 0 8px; color:var(--moss-dark);}
+  .calc-sheet h4{font-family:'Fredoka',system-ui,sans-serif; font-size:17px; margin:0 0 8px; color:var(--moss-dark);}
   .calc-lead{font-size:14px;}
   .field .seg{display:grid; grid-template-columns:1fr 1fr; gap:8px;}
   .field .seg label, .field .act-list label{position:relative; margin:0; font-weight:400;}
@@ -589,7 +621,7 @@
   .btn-ghost-calc:hover{background:var(--line);}
   .res-card{background:var(--white); border:1px solid var(--line); border-radius:16px; padding:16px; margin-bottom:14px;}
   .res-hero{background:linear-gradient(135deg,#FFF6E4,#FBEFD3); border-color:#F1D9A8;}
-  .energy-num{font-family:'Baloo 2',system-ui,sans-serif; font-size:40px; font-weight:800; color:var(--coral); line-height:1;}
+  .energy-num{font-family:'Fredoka',system-ui,sans-serif; font-size:40px; font-weight:800; color:var(--coral); line-height:1;}
   .energy-num small{font-size:16px; font-weight:700; color:var(--ink-soft);}
   .res-meta{font-size:13px; color:var(--ink-soft); margin:6px 0 0;}
   .nut-table{width:100%; border-collapse:collapse; font-size:13.5px;}
@@ -617,13 +649,13 @@
   /* ---------- Brand story: Healthy Lifestyle Brand for Kids ---------- */
   .hero h1{max-width:18ch;}
   .kicker{display:inline-block; font-size:12px; font-weight:700; color:var(--moss); text-transform:uppercase; letter-spacing:.05em; margin-bottom:10px;}
-  .tagline{font-family:'Baloo 2',system-ui,sans-serif; font-weight:700; font-size:19px; color:var(--coral); margin:0 0 18px;}
+  .tagline{font-family:'Fredoka',system-ui,sans-serif; font-weight:700; font-size:19px; color:var(--coral); margin:0 0 18px;}
   .story-grid{display:grid; gap:28px; align-items:center;}
   @media(min-width:900px){ .story-grid{grid-template-columns:1.1fr .9fr; gap:48px;} }
   .story h2{font-size:clamp(26px,3.8vw,40px); max-width:18ch;}
   .story p{font-size:16.5px; max-width:52ch;}
   .story-quote{background:var(--moss-dark); border-radius:28px; padding:34px 28px; position:relative;}
-  .story-quote p{color:#F3F7EF; font-family:'Baloo 2',system-ui,sans-serif; font-size:clamp(21px,2.8vw,28px); line-height:1.3; margin:0;}
+  .story-quote p{color:#F3F7EF; font-family:'Fredoka',system-ui,sans-serif; font-size:clamp(21px,2.8vw,28px); line-height:1.3; margin:0;}
   .story-quote small{display:block; margin-top:16px; color:#DCE7D8; font-weight:600; font-size:14px;}
   .pillar-grid{display:grid; gap:18px;}
   @media(min-width:800px){ .pillar-grid{grid-template-columns:repeat(3,1fr);} }
@@ -648,7 +680,7 @@
   .community-band p{max-width:52ch; margin:0 auto 16px;}
   .community-tags{display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:0 0 24px;}
   .community-tags span{background:var(--white); border:1px solid var(--line); border-radius:999px; padding:7px 14px; font-weight:600; font-size:13.5px; color:var(--moss-dark);}
-  .final-lines{display:flex; flex-wrap:wrap; gap:8px 18px; justify-content:center; margin:0 0 26px; padding:0; list-style:none; color:#FFF2EE; font-weight:600;}
+  .final-lines{display:flex; flex-wrap:wrap; gap:8px 18px; justify-content:center; margin:0 0 26px; padding:0; list-style:none; color:var(--cream-2); font-weight:700;}
   @media(min-width:720px){ .steps.four{grid-template-columns:repeat(4,1fr);} }
   .footer-links{flex-wrap:wrap; row-gap:8px;}
 
@@ -692,7 +724,7 @@
   }
   .coach-emoji{font-size:24px; line-height:1; flex:none; margin-top:2px;}
   .coach-body{flex:1; min-width:0;}
-  .coach-body b{display:block; font-family:'Baloo 2',sans-serif; font-size:14px; color:var(--ink); line-height:1.25;}
+  .coach-body b{display:block; font-family:'Fredoka',sans-serif; font-size:14px; color:var(--ink); line-height:1.25;}
   .coach-body span{display:block; font-size:12.5px; color:var(--ink-soft); margin-top:2px; line-height:1.4;}
   .coach-actions{display:flex; flex-direction:column; align-items:flex-end; gap:6px; flex:none;}
   .coach-act{background:var(--moss); color:var(--white); border:none; border-radius:999px; padding:7px 12px; font:inherit; font-size:12.5px; font-weight:700; cursor:pointer; white-space:nowrap;}
@@ -710,53 +742,63 @@
   .rot-list{list-style:none; margin:0 0 10px; padding:0;}
   .rot-list li{display:flex; gap:10px; padding:9px 0; border-bottom:1px dashed var(--line); font-size:14px;}
   .rot-list li:last-child{border-bottom:none;}
-  .rot-day{flex:none; width:52px; font-weight:800; color:var(--moss-dark); font-family:'Baloo 2',sans-serif;}
+  .rot-day{flex:none; width:52px; font-weight:800; color:var(--moss-dark); font-family:'Fredoka',sans-serif;}
   .rot-main b{display:block;}
   .rot-main small{color:var(--ink-soft); font-size:12px;}
 
-  /* ---------- Sistem tombol yang jelas (hasil uji pengguna awam) ----------
-     Coral      = aksi utama di bagian itu (hanya SATU per bagian)
-     Hijau + ikon WhatsApp = pergi chat WhatsApp (selalu tampil dengan ikon)
-     Garis tepi = pilihan lain; teks bergaris bawah = tautan tambahan            */
-  :root{ --wa:#15803D; --wa-dark:#166534; --coral-btn:#C8492F; --coral-btn-dark:#B03D26; }
-  .btn-primary{background:var(--coral-btn);}
-  .btn-primary:hover{background:var(--coral-btn-dark);}
-  .btn-wa{background:var(--wa);}
+  /* ---------- Sistem tombol resmi BFK (Hijau Zaitun & Cokelat — tanpa merah) ---------- */
+  :root{ --wa:#748521; --wa-dark:#5A6818; --coral-btn:#748521; --coral-btn-dark:#5A6818; }
+  .btn-primary{background:var(--moss); color:var(--cream);}
+  .btn-primary:hover{background:var(--olive-dark);}
+  .btn-wa{background:var(--wa); color:var(--cream);}
   .btn-wa:hover{background:var(--wa-dark);}
   .btn-wa::before{content:''; flex:none; width:20px; height:20px; background:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='white'%3E%3Cpath%20d='M12.04%202C6.58%202%202.13%206.45%202.13%2011.91c0%201.75.46%203.46%201.32%204.96L2%2022l5.25-1.38a9.9%209.9%200%200%200%204.79%201.22h.01c5.46%200%209.91-4.45%209.91-9.91C21.96%206.45%2017.5%202%2012.04%202zm0%2018.02h-.01a8.1%208.1%200%200%201-4.14-1.13l-.3-.18-3.12.82.83-3.04-.19-.31a8.1%208.1%200%200%201-1.24-4.32c0-4.48%203.65-8.13%208.15-8.13%202.18%200%204.22.85%205.76%202.39a8.09%208.09%200%200%201%202.38%205.76c0%204.48-3.65%208.14-8.12%208.14zm4.47-6.1c-.24-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.24-.63.8-.78.97-.14.16-.29.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.22-1.44-1.36-1.68-.14-.24-.02-.37.11-.49.11-.11.24-.29.36-.43.12-.14.16-.24.24-.4.08-.16.04-.31-.02-.43-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.42-.55-.42-.14%200-.3-.02-.47-.02-.16%200-.43.06-.65.31-.22.24-.86.84-.86%202.04%200%201.2.88%202.36%201%202.52.12.16%201.73%202.65%204.2%203.71.59.25%201.05.4%201.41.52.59.19%201.13.16%201.56.1.48-.07%201.45-.59%201.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28z'/%3E%3C/svg%3E") center/contain no-repeat;}
-  .btn-light{background:transparent; border-color:#fff; color:#fff;}
-  .btn-light:hover{background:#fff; color:var(--coral-btn);}
-  .p-card .p-add{background:var(--coral-btn);}
-  .p-card .p-add.in-cart{background:var(--marigold);}
-  .wa-float{background:var(--wa); width:auto; min-width:56px; height:56px; padding:0 18px 0 15px; border-radius:999px; display:inline-flex; align-items:center; gap:8px;}
-  .wa-float:hover{background:var(--wa-dark);}
-  .wa-float span{font-family:'Baloo 2',sans-serif; font-weight:600; font-size:15px; color:#fff; white-space:nowrap;}
+  .btn-light{background:transparent; border-color:var(--cream); color:var(--cream);}
+  .btn-light:hover{background:var(--cream); color:var(--moss-dark);}
+  .p-card .p-add{background:var(--moss); color:var(--cream);}
+  .p-card .p-add.in-cart{background:var(--moss-dark); color:var(--cream);}
+  .wa-float{background:var(--moss); width:auto; min-width:56px; height:56px; padding:0 18px 0 15px; border-radius:999px; display:inline-flex; align-items:center; gap:8px; box-shadow:0 10px 24px rgba(94,46,24,.24);}
+  .wa-float:hover{background:var(--olive-dark);}
+  .wa-float span{font-family:'Fredoka',sans-serif; font-weight:600; font-size:15px; color:var(--cream); white-space:nowrap;}
   .wa-float .wf-long{display:none;}
   @media(min-width:720px){ .wa-float .wf-short{display:none;} .wa-float .wf-long{display:inline;} }
   .btn-hint{font-size:13px; color:var(--ink-soft); margin:8px 0 0; line-height:1.4;}
   .program-card .btn-hint{text-align:center;}
-  .calc-band .btn-hint{color:#DCE7D8; margin-top:12px;}
-  .link-quiet{display:inline-block; font-weight:700; font-size:14.5px; color:var(--moss-dark); text-decoration:underline; text-underline-offset:3px;}
-  .link-quiet:hover{color:var(--coral-btn);}
-  .path-title{font-family:'Baloo 2',sans-serif; font-weight:700; font-size:16px; color:var(--moss-dark); margin:22px 0 10px;}
+  .calc-band .btn-hint{color:rgba(254,250,241,.82); margin-top:12px;}
+  .link-quiet{display:inline-block; font-weight:800; font-size:14.5px; color:var(--moss-dark); text-decoration:underline; text-underline-offset:3px;}
+  .link-quiet:hover{color:var(--moss);}
+  .path-title{font-family:'Fredoka',sans-serif; font-weight:600; font-size:16.5px; color:var(--moss-dark); margin:20px 0 10px;}
   .path-list{display:grid; gap:10px; max-width:520px;}
-  a.path{display:flex; align-items:center; gap:14px; padding:13px 16px; border-radius:18px; text-decoration:none; color:var(--ink); background:var(--white); border:2px solid var(--moss-dark); min-height:64px; transition:transform .12s ease, box-shadow .12s ease;}
-  a.path:hover{box-shadow:0 8px 20px rgba(38,50,48,.12); transform:translateY(-1px);}
+  a.path{display:flex; align-items:center; gap:14px; padding:14px 16px; border-radius:20px; text-decoration:none; color:var(--ink); background:var(--white); border:1.5px solid var(--line); min-height:64px; box-shadow:var(--shadow-sm); transition:transform .16s var(--ease), box-shadow .16s var(--ease), border-color .16s ease;}
+  a.path:hover{box-shadow:var(--shadow-md); transform:translateY(-2px); border-color:var(--moss);}
   a.path:active{transform:scale(.985);}
-  a.path:focus-visible{outline:3px solid var(--coral); outline-offset:2px;}
-  a.path.main{background:var(--coral-btn); border-color:var(--coral-btn); color:#fff;}
-  a.path.wa{border-color:var(--wa);}
-  a.path .pi{font-size:26px; line-height:1; flex:none;}
+  a.path:focus-visible{outline:3px solid var(--moss); outline-offset:2px;}
+  a.path.main{background:linear-gradient(135deg, var(--moss) 0%, var(--olive-dark) 100%); border-color:transparent; color:var(--cream); box-shadow:0 10px 22px rgba(116,133,33,.26);}
+  a.path.mitra{background:linear-gradient(135deg, var(--moss-dark) 0%, #743B20 100%); border-color:transparent; color:var(--cream); box-shadow:0 10px 22px rgba(94,46,24,.22);}
+  a.path.wa{border-color:var(--moss); background:linear-gradient(135deg, #FFFFFF 0%, var(--olive-soft) 100%);}
+  a.path .pi{font-size:25px; line-height:1; flex:none;}
   a.path .pt{display:block; flex:1; min-width:0;}
-  a.path .pt b{display:block; font-family:'Baloo 2',sans-serif; font-size:17px; line-height:1.15;}
-  a.path .pt small{display:block; font-size:13px; margin-top:2px; opacity:.85; line-height:1.35;}
-  a.path .arr{flex:none; font-size:20px; font-weight:700;}
+  a.path .pt b{display:block; font-family:'Fredoka',sans-serif; font-size:17px; line-height:1.18;}
+  a.path .pt small{display:block; font-size:13px; margin-top:2px; opacity:.86; line-height:1.35;}
+  a.path .arr{flex:none; font-size:20px; font-weight:800;}
   .hero .link-quiet{margin:14px 0 6px;}
-  .how-order{display:grid; gap:8px; list-style:none; margin:0 0 22px; padding:0;}
+  .how-order{display:grid; gap:10px; list-style:none; margin:0 0 22px; padding:0;}
   @media(min-width:720px){ .how-order{grid-template-columns:repeat(3,1fr);} }
-  .how-order li{display:flex; gap:10px; align-items:center; background:var(--white); border:1px solid var(--line); border-radius:14px; padding:10px 14px; font-size:13.5px; font-weight:600;}
-  .how-order b{flex:none; width:26px; height:26px; border-radius:50%; background:var(--coral-btn); color:#fff; display:grid; place-items:center; font-size:13px;}
-  .persona{cursor:default;} .persona:hover{border-color:var(--line);}
+  .how-order li{display:flex; gap:10px; align-items:center; background:var(--white); border:1.5px solid var(--line); border-radius:16px; padding:12px 14px; font-size:13.5px; font-weight:700; box-shadow:var(--shadow-sm);}
+  .how-order b{flex:none; width:28px; height:28px; border-radius:50%; background:var(--moss); color:var(--cream); display:grid; place-items:center; font-family:'Fredoka',sans-serif; font-size:14px;}
+  .persona{cursor:default; box-shadow:var(--shadow-sm);} .persona:hover{border-color:var(--line);}
+  .pillar, .mini-card, .edu-item, .step{box-shadow:var(--shadow-sm); border-width:1.5px;}
+  .modal-backdrop{backdrop-filter:blur(4px); -webkit-backdrop-filter:blur(4px);}
+  .form-wrap{box-shadow:var(--shadow-md); border-width:1.5px;}
+  .form-intro{background:linear-gradient(135deg, var(--moss-dark) 0%, #743B20 100%);}
+  .form-intro p, .form-intro .includes li{color:rgba(254,250,241,.90);}
+  .story-quote{background:linear-gradient(135deg, var(--moss-dark) 0%, #743B20 100%); box-shadow:0 16px 34px rgba(94,46,24,.18);}
+  .story-quote p{font-family:'Fredoka',system-ui,sans-serif; color:var(--cream);}
+  .story-quote small{color:var(--marigold);}
+  .community-band{background:linear-gradient(135deg, #FFFFFF 0%, var(--cream-2) 100%); border:1.5px solid var(--line); box-shadow:var(--shadow-sm);}
+  .cart-bar button{background:var(--moss-dark); box-shadow:0 10px 28px rgba(94,46,24,.32);}
+  .cart-bar-badge{background:var(--moss); color:var(--cream);}
+  .cart-bar-save{color:var(--marigold);}
   /* di HP, ikon "Chat" baru muncul setelah bagian hero (di hero sudah ada jalur "Tanya lewat WhatsApp") */
   .wa-float{transition:opacity .2s ease;}
   @media(max-width:719px){ body:not(.scrolled) .wa-float{opacity:0; pointer-events:none;} }
@@ -808,15 +850,14 @@
 <header>
   <div class="wrap nav">
     <a class="brand" href="#top">
-      <span class="mark">🍱</span> Bento for Kids
+      <span class="mark"><img src="https://lh3.googleusercontent.com/d/1jby_gmdD4QhoJkj-R94zam4eIw4Pl9PS=s128-c" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.textContent='🍱'"></span> Bento.Forkids
     </a>
     <nav class="nav-links">
-      <a href="#cerita">Cerita Kami</a>
-      <a href="#aktivitas">Aktivitas</a>
-      <a href="#edukasi">Edukasi</a>
-      <a href="#komunitas">Komunitas</a>
-      <a href="#katalog">Menu</a>
+      <a href="#katalog">Katalog Menu</a>
+      <a href="#program">Program Bekal</a>
       <a href="#kalkulator">Hitung Gizi</a>
+      <a href="hubungi-mitra.html" class="nav-pill">📍 Hubungi Mitra</a>
+      <a href="links.html">Link Bio</a>
     </nav>
     <a class="btn btn-wa nav-cta" href="https://wa.me/628117919119?text=Halo%20Bento%20for%20Kids%2C%20saya%20ingin%20bertanya%20tentang%20bekal%20anak." target="_blank" rel="noopener" data-event="whatsapp_click" data-source="header">
       Chat WhatsApp
@@ -830,32 +871,36 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="eyebrow-loc">❤️ Healthy food · Healthy habits · Happy kids</span>
+        <span class="eyebrow-loc">🌿 Realfood for Real Family · BPOM &amp; Halal</span>
         <h1>Kebiasaan sehat dimulai sejak mereka kecil</h1>
-        <p class="sub">Bento for Kids lahir dari seorang ibu yang menyiapkan bekal untuk anaknya. Kini kami menemani keluarga Indonesia membangun hidup sehat, dari meja makan sampai tumbuh kembang si kecil.</p>
-        <p class="path-title">Anda ke sini untuk apa?</p>
+        <p class="sub">Bento.Forkids menyediakan homemade frozen food bekal anak Non MSG, Non Pengawet &amp; Non UPF — praktis untuk orang tua, disukai si kecil.</p>
+        <p class="path-title">Pilih layanan yang Anda butuhkan:</p>
         <div class="path-list" role="list">
           <a class="path main" role="listitem" href="#katalog" data-event="hero_cta_click" data-cta="menu">
-            <span class="pi" aria-hidden="true">🍱</span><span class="pt"><b>Lihat menu &amp; harga</b><small>Pilih frozen food favorit si kecil</small></span><span class="arr" aria-hidden="true">↓</span>
+            <span class="pi" aria-hidden="true">🍱</span><span class="pt"><b>Lihat menu &amp; harga katalog</b><small>Pilih frozen food favorit si kecil &amp; langsung pesan</small></span><span class="arr" aria-hidden="true">↓</span>
           </a>
-          <a class="path" role="listitem" href="#kalkulator" data-open-calc data-event="hero_cta_click" data-cta="calculator">
-            <span class="pi" aria-hidden="true">🧮</span><span class="pt"><b>Hitung gizi si kecil</b><small>Cuma ±20 detik, hasil langsung muncul</small></span><span class="arr" aria-hidden="true">→</span>
+          <a class="path mitra" role="listitem" href="hubungi-mitra.html" data-event="hero_cta_click" data-cta="hubungi_mitra">
+            <span class="pi" aria-hidden="true">📍</span><span class="pt"><b>Hubungi Mitra Terdekat</b><small>11+ outlet Bandar Lampung &amp; jaringan mitra luar kota</small></span><span class="arr" aria-hidden="true">→</span>
           </a>
           <a class="path wa" role="listitem" href="https://wa.me/628117919119?text=Halo%20Bento%20for%20Kids" target="_blank" rel="noopener" data-event="whatsapp_click" data-source="hero_path">
-            <span class="pi" aria-hidden="true">💬</span><span class="pt"><b>Tanya lewat WhatsApp</b><small>Isi 5 kolom singkat (±30 detik), lalu chat</small></span><span class="arr" aria-hidden="true">→</span>
+            <span class="pi" aria-hidden="true">💬</span><span class="pt"><b>Pesan Ecer / Daftar Agen &amp; Reseller</b><small>Isi form singkat ±30 detik, lalu lanjut ke WhatsApp</small></span><span class="arr" aria-hidden="true">→</span>
+          </a>
+          <a class="path" role="listitem" href="#kalkulator" data-open-calc data-event="hero_cta_click" data-cta="calculator">
+            <span class="pi" aria-hidden="true">🧮</span><span class="pt"><b>Hitung gizi si kecil</b><small>Cuma ±20 detik sesuai AKG Kemenkes RI</small></span><span class="arr" aria-hidden="true">→</span>
           </a>
         </div>
         <a href="#cerita" class="link-quiet" data-event="hero_cta_click" data-cta="story">Baca cerita kami ↓</a>
         <div class="badges">
-          <span class="badge">🌱 Tanpa MSG &amp; pengawet</span>
-          <span class="badge">🍱 Homemade Non 3P</span>
+          <span class="badge">🌿 Non MSG</span>
+          <span class="badge">❄️ Non Pengawet</span>
+          <span class="badge">🍱 Non UPF</span>
           <span class="badge">✅ BPOM &amp; Halal</span>
         </div>
       </div>
       <div class="bento-visual" aria-hidden="true">
-        <div class="tray t1">Healthy Food</div>
-        <div class="tray t2">Healthy Habits</div>
-        <div class="tray t3">Happy Kids</div>
+        <div class="tray t1"><span class="t-ico">🍱</span><div>Healthy Food<small>Homemade, Non MSG, Non Pengawet &amp; Non UPF</small></div></div>
+        <div class="tray t2"><span class="t-ico">🌿</span><div>Healthy Habits<small>Bekal praktis untuk keluarga</small></div></div>
+        <div class="tray t3"><span class="t-ico">😊</span><div>Happy Kids<small>BPOM &amp; Halal resmi</small></div></div>
       </div>
     </div>
   </section>
@@ -1187,13 +1232,12 @@
     </div>
   </section>
 
-  <!-- ============ SOCIAL PROOF (placeholder, no fabricated testimonials) ============ -->
+  <!-- ============ SOCIAL PROOF ============ -->
   <section id="testimoni">
     <div class="wrap">
       <div class="section-head">
-        <h2>Kata Orang Tua Lainnya</h2>
-        <p>Lihat cerita dan testimoni keluarga yang sudah mencoba Bento for Kids di highlight Instagram <a href="https://instagram.com/bento.forkids" target="_blank" rel="noopener" style="color:var(--coral); font-weight:600;">@bento.forkids</a>.</p>
-        <p class="data-pending">Testimoni tertulis di halaman ini akan ditambahkan setelah tersedia dari tabel TESTIMONIALS — bagian ini sengaja tidak diisi kutipan fiktif.</p>
+        <h2>Kata Orang Tua &amp; Mitra Kami</h2>
+        <p>Lihat cerita asli keluarga, review kreator, dan update restock outlet mitra di highlight Instagram <a href="https://instagram.com/bento.forkids" target="_blank" rel="noopener" style="color:var(--moss); font-weight:800;">@bento.forkids</a>.</p>
       </div>
     </div>
   </section>
@@ -1206,27 +1250,26 @@
       </div>
       <div class="faq">
         <details class="faq-item" open>
-          <summary>Apakah Bento for Kids melayani area di luar Bandar Lampung?</summary>
-          <div class="a">Kami memprioritaskan layanan di Bandar Lampung dan sekitarnya, namun tetap dapat melayani area Lampung lainnya. Silakan tanyakan domisili Anda melalui WhatsApp untuk konfirmasi.</div>
+          <summary>Apakah Bento.Forkids melayani area di luar Bandar Lampung?</summary>
+          <div class="a">Ya! Untuk Bandar Lampung tersedia ambil di outlet Korpri, Maxim, Shopee Instant, serta 11+ outlet mitra resmi. Untuk luar Bandar Lampung (Sumatera &amp; Pulau Jawa), pengiriman dilakukan dengan packing aman berpendingin via Paxel Frozen / travel / bus, atau melalui mitra terdekat di kota Anda.</div>
         </details>
         <details class="faq-item">
           <summary>Bagaimana cara memesan bekal untuk anak saya?</summary>
-          <div class="a">Anda bisa melihat pilihan di halaman Katalog, lalu menghubungi kami melalui WhatsApp untuk konsultasi dan pemesanan.</div>
+          <div class="a">Anda bisa memilih langsung menu di bagian Katalog, masukkan ke keranjang, lalu klik Pesan via WhatsApp — atau isi form singkat di bawah sesuai domisili Anda.</div>
         </details>
         <details class="faq-item">
-          <summary>Apakah Bento for Kids hanya menjual makanan?</summary>
-          <div class="a">Tidak. Selain frozen food dan catering acara, kami juga punya kegiatan cooking class, food education, aktivitas kreatif, edukasi untuk orang tua, dan komunitas.</div>
+          <summary>Apakah Bento.Forkids hanya menjual makanan?</summary>
+          <div class="a">Tidak. Selain frozen food dan catering acara, kami juga punya kegiatan cooking class, food education, aktivitas kreatif, edukasi untuk orang tua, serta peluang kemitraan Reseller &amp; Agen.</div>
         </details>
         <details class="faq-item">
           <summary>Apakah produknya mengandung MSG dan pengawet?</summary>
-          <div class="a">Frozen food kami dibuat tanpa MSG dan pengawet (Non 3P: tanpa pengawet, penyedap, dan pewarna). Simpan di chiller maksimal 2 hari atau di freezer hingga 6 bulan.</div>
+          <div class="a">Semua frozen food Bento.Forkids dibuat homemade, Non MSG, Non Pengawet, dan Non UPF, serta terdaftar BPOM &amp; Halal (ID18110028364131024). Simpan di chiller maksimal 2 hari atau di freezer hingga 6 bulan.</div>
         </details>
         <details class="faq-item">
           <summary>Apakah hasil kalkulator merupakan diagnosis medis?</summary>
-          <div class="a">Tidak. Hasil kalkulator adalah estimasi edukasi dan bukan pengganti konsultasi dokter atau ahli gizi.</div>
+          <div class="a">Tidak. Hasil kalkulator adalah estimasi edukasi berdasarkan AKG Kemenkes RI dan bukan pengganti konsultasi dokter atau ahli gizi.</div>
         </details>
       </div>
-      <p class="faq-note">FAQ ini dapat ditambah/diedit melalui admin dashboard (tabel FAQ).</p>
     </div>
   </section>
 
@@ -1267,35 +1310,48 @@
 
             <div class="field-row">
               <div class="field" id="field-child-age">
-                <label for="lf-child-age">Usia Anak</label>
+                <label for="lf-child-age">Usia Anak / Kebutuhan</label>
                 <select id="lf-child-age" name="child_age">
-                  <option value="" selected disabled>Pilih usia anak</option>
+                  <option value="" selected disabled>Pilih usia anak / kebutuhan</option>
                   <option value="0-1 tahun">0–1 tahun</option>
                   <option value="1-3 tahun">1–3 tahun</option>
                   <option value="4-6 tahun">4–6 tahun</option>
                   <option value="7-9 tahun">7–9 tahun</option>
                   <option value="10-12 tahun">10–12 tahun</option>
                   <option value="13+ tahun">13+ tahun</option>
+                  <option value="Untuk usaha / jualan">Untuk usaha / jualan</option>
                 </select>
-                <div class="error-msg">Pilih usia anak.</div>
+                <div class="error-msg">Pilih salah satu opsi di atas.</div>
               </div>
 
               <div class="field" id="field-city">
-                <label for="lf-city">Domisili</label>
-                <input type="text" id="lf-city" name="city" list="domisili-options" placeholder="Ketik atau pilih domisili" autocomplete="address-level2">
+                <label for="lf-city">Domisili (Kecamatan BDL / Kota Tujuan)</label>
+                <input type="text" id="lf-city" name="city" list="domisili-options" placeholder="Misal: Kedaton, Way Halim, Metro, Tangerang" autocomplete="address-level2">
                 <datalist id="domisili-options">
-                  <option value="Kedaton">
-                  <option value="Rajabasa">
-                  <option value="Sukarame">
-                  <option value="Way Halim">
-                  <option value="Tanjung Karang">
-                  <option value="Teluk Betung">
-                  <option value="Kemiling">
-                  <option value="Panjang">
-                  <option value="Langkapura">
-                  <option value="Labuhan Ratu">
+                  <option value="Korpri / Sukarame (BDL)">
+                  <option value="Kedaton (BDL)">
+                  <option value="Rajabasa (BDL)">
+                  <option value="Way Halim (BDL)">
+                  <option value="Kedamaian (BDL)">
+                  <option value="Way Kandis (BDL)">
+                  <option value="Tanjung Karang (BDL)">
+                  <option value="Teluk Betung (BDL)">
+                  <option value="Kemiling (BDL)">
+                  <option value="Sukabumi (BDL)">
+                  <option value="Metro">
+                  <option value="Pringsewu">
+                  <option value="Palembang">
+                  <option value="Jakarta">
+                  <option value="Tangerang">
+                  <option value="Bekasi">
+                  <option value="Depok">
+                  <option value="Bogor">
+                  <option value="Bandung">
+                  <option value="Brebes">
+                  <option value="Solo">
+                  <option value="Surabaya">
                 </datalist>
-                <div class="hint">Bisa ketik area lain di luar daftar.</div>
+                <div class="hint">Bisa ketik kecamatan atau kota mana saja di luar daftar.</div>
                 <div class="error-msg">Isi domisili Anda.</div>
               </div>
             </div>
@@ -1337,12 +1393,11 @@
 
 <footer>
   <div class="wrap footer-row">
-    <span>&copy; <span id="year"></span> Bento for Kids — Healthy Lifestyle Brand for Kids · Bandar Lampung</span>
+    <span>&copy; <span id="year"></span> Bento.Forkids — Realfood for Real Family · BPOM &amp; Halal · Bandar Lampung</span>
     <div class="footer-links">
-      <a href="/tentang.html">Tentang</a>
-      <a href="/kontak.html">Kontak</a>
-      <a href="/reseller.html">Reseller</a>
-      <a href="/privacy-policy.html">Kebijakan Privasi</a>
+      <a href="links.html">Link Bio</a>
+      <a href="hubungi-mitra.html">Hubungi Mitra</a>
+      <a href="mitra.html">Dashboard Mitra</a>
       <a href="https://instagram.com/bento.forkids" target="_blank" rel="noopener">Instagram</a>
       <a href="https://shopee.co.id/bento.forkids" target="_blank" rel="noopener">Shopee</a>
     </div>
@@ -1474,22 +1529,24 @@
               <div class="error-msg">Masukkan nomor WhatsApp yang valid (min. 9 digit).</div>
             </div>
             <div class="field" id="gtf-services">
-              <label>Mau ngobrol soal apa? <span class="opt">(boleh lebih dari satu)</span></label>
+              <label>Pilih minat Anda <span class="opt">(boleh lebih dari satu)</span></label>
               <div class="svc-chips" id="gateSvcChips"></div>
               <div class="error-msg">Pilih minimal satu, ya.</div>
             </div>
             <div class="field" id="gtf-age">
-              <label>Usia anak</label>
+              <label>Usia anak / kebutuhan</label>
               <div class="svc-chips age" id="gateAgeChips"></div>
-              <div class="error-msg">Pilih usia anak.</div>
+              <div class="error-msg">Pilih salah satu opsi di atas.</div>
             </div>
             <div class="field" id="gtf-city">
-              <label for="gt-city">Domisili</label>
-              <input type="text" id="gt-city" list="gate-domisili" placeholder="Ketik atau pilih area" autocomplete="address-level2">
+              <label for="gt-city">Domisili (Kecamatan BDL / Kota)</label>
+              <input type="text" id="gt-city" list="gate-domisili" placeholder="Misal: Kedaton, Way Halim, Metro, Tangerang" autocomplete="address-level2">
               <datalist id="gate-domisili">
-                <option value="Kedaton"><option value="Rajabasa"><option value="Sukarame"><option value="Way Halim">
-                <option value="Tanjung Karang"><option value="Teluk Betung"><option value="Kemiling"><option value="Panjang">
-                <option value="Langkapura"><option value="Labuhan Ratu">
+                <option value="Korpri / Sukarame (BDL)"><option value="Kedaton (BDL)"><option value="Rajabasa (BDL)"><option value="Way Halim (BDL)">
+                <option value="Kedamaian (BDL)"><option value="Way Kandis (BDL)"><option value="Tanjung Karang (BDL)"><option value="Teluk Betung (BDL)">
+                <option value="Kemiling (BDL)"><option value="Sukabumi (BDL)"><option value="Metro"><option value="Pringsewu">
+                <option value="Palembang"><option value="Jakarta"><option value="Tangerang"><option value="Bekasi"><option value="Depok">
+                <option value="Bogor"><option value="Bandung"><option value="Brebes"><option value="Solo"><option value="Surabaya">
               </datalist>
               <div class="error-msg">Isi domisili Anda.</div>
             </div>
@@ -1629,25 +1686,31 @@
                          tinggal pilih layanan), minat tetap tercatat.
      ================================================================= */
   var BFK_SERVICES = [
-    { id: 'frozen',    icon: '🍱',   label: 'Pesan frozen food',              ask: 'memesan frozen food' },
-    { id: 'catering',  icon: '🎂',   label: 'Catering acara anak',            ask: 'berdiskusi tentang catering acara anak (ulang tahun, sekolah, seminar)' },
-    { id: 'kelas',     icon: '👩‍🍳', label: 'Cooking class & food education', ask: 'tahu info kegiatan cooking class dan food education' },
-    { id: 'gizi',      icon: '🥗',   label: 'Konsultasi gizi & menu bekal',   ask: 'berkonsultasi soal gizi dan menu bekal anak' },
-    { id: 'komunitas', icon: '🤝',   label: 'Gabung komunitas orang tua',     ask: 'bergabung di komunitas orang tua Bento for Kids' },
-    { id: 'affiliate', icon: '💼',   label: 'Jadi affiliate / reseller',      ask: 'menjadi affiliate atau reseller' },
-    { id: 'mitra',     icon: '🏫',   label: 'Kemitraan sekolah / SPPG',       ask: 'menjajaki kemitraan (sekolah / kelas bermain / SPPG)' },
-    { id: 'tanya',     icon: '💬',   label: 'Tanya-tanya dulu',               ask: 'bertanya-tanya dulu tentang Bento for Kids' }
+    { id: 'ecer_bdl',      icon: '🍱', label: 'Ecer Bandar Lampung',                       ask: 'pesan eceran frozen food area Bandar Lampung (BDL)' },
+    { id: 'reseller_bdl',  icon: '🤝', label: 'Daftar Agen & Reseller Bandar Lampung',     ask: 'mendaftar sebagai Agen / Reseller area Bandar Lampung (BDL)' },
+    { id: 'ecer_luar',     icon: '📦', label: 'Ecer Luar Bandar Lampung',                  ask: 'pesan eceran frozen food pengiriman Luar Bandar Lampung' },
+    { id: 'reseller_luar', icon: '🚀', label: 'Daftar Agen & Reseller Luar Bandar Lampung', ask: 'mendaftar sebagai Agen / Reseller area Luar Bandar Lampung' }
   ];
+  var BFK_LEGACY_SERVICE = {
+    frozen: 'ecer_bdl', tanya: 'ecer_bdl', catering: 'ecer_bdl', kelas: 'ecer_bdl', gizi: 'ecer_bdl', komunitas: 'ecer_bdl',
+    affiliate: 'reseller_bdl', mitra: 'reseller_bdl'
+  };
+  function bfkNormalizeSvc(id) {
+    var k = String(id || '').toLowerCase();
+    if (BFK_SERVICES.some(function (x) { return x.id === k; })) return k;
+    return BFK_LEGACY_SERVICE[k] || 'ecer_bdl';
+  }
   // layanan yang otomatis terpilih menurut tombol yang diklik (atribut data-source)
   var BFK_SOURCE_SERVICE = {
-    header: 'tanya', float_button: 'tanya', final_cta: 'tanya',
-    catering: 'catering', activity: 'kelas',
-    community_join: 'komunitas', community_affiliate: 'affiliate',
-    cart_checkout: 'frozen', calculator: 'gizi'
+    header: 'ecer_bdl', float_button: 'ecer_bdl', final_cta: 'ecer_bdl', hero_path: 'ecer_bdl',
+    catering: 'ecer_bdl', activity: 'ecer_bdl',
+    community_join: 'ecer_bdl', community_affiliate: 'reseller_bdl',
+    cart_checkout: 'ecer_bdl', calculator: 'ecer_bdl'
   };
   var BFK_AGE_ITEMS = [
     { id: '0-1 tahun', label: '0–1 th' }, { id: '1-3 tahun', label: '1–3 th' }, { id: '4-6 tahun', label: '4–6 th' },
-    { id: '7-9 tahun', label: '7–9 th' }, { id: '10-12 tahun', label: '10–12 th' }, { id: '13+ tahun', label: '13+ th' }
+    { id: '7-9 tahun', label: '7–9 th' }, { id: '10-12 tahun', label: '10–12 th' }, { id: '13+ tahun', label: '13+ th' },
+    { id: 'Untuk usaha / jualan', label: 'Untuk usaha / jualan' }
   ];
 
   var BFKGate = (function () {
@@ -1701,8 +1764,14 @@
     }
     function onChange(fn) { listeners.push(fn); }
     function lastServices() {
-      try { var s = JSON.parse(localStorage.getItem(KEY_SVC) || '[]'); if (s && s.length) return s; } catch (e) {}
-      return ['tanya'];
+      try {
+        var s = JSON.parse(localStorage.getItem(KEY_SVC) || '[]');
+        if (s && s.length) {
+          var mapped = s.map(bfkNormalizeSvc).filter(function (v, i, a) { return a.indexOf(v) === i; });
+          if (mapped.length) return mapped;
+        }
+      } catch (e) {}
+      return ['ecer_bdl'];
     }
     function saveLast(ids) { if (ids && ids.length) { try { localStorage.setItem(KEY_SVC, JSON.stringify(ids)); } catch (e) {} } }
 
@@ -1852,7 +1921,7 @@
     function open(opts) {
       opts = opts || {};
       pending = { source: opts.source || 'unknown', onDone: opts.onDone || null, editOnly: !!opts.editOnly, text: opts.text || '', quickLead: opts.quickLead || '', goLabel: opts.goLabel || '' };
-      var pre = (opts.services && opts.services.length) ? opts.services.slice() : lastServices();
+      var pre = (opts.services && opts.services.length) ? opts.services.map(bfkNormalizeSvc) : lastServices();
       selServices.length = 0; pre.forEach(function (id) { selServices.push(id); });
       var c = get();
       if (c && !pending.editOnly) openQuick(c); else openForm(c);
@@ -1982,7 +2051,7 @@
       if (!a || a.hasAttribute('data-gate-skip')) return;
       e.preventDefault();
       var source = a.getAttribute('data-source') || 'link';
-      var svc = a.getAttribute('data-service') || BFK_SOURCE_SERVICE[source] || 'tanya';
+      var svc = bfkNormalizeSvc(a.getAttribute('data-service') || BFK_SOURCE_SERVICE[source] || 'ecer_bdl');
       start([svc], source);
     }, true);
 
@@ -2027,7 +2096,7 @@
     var fieldsSeen = false;
 
     /* pilihan layanan + meter progres */
-    var sel = ['tanya'];
+    var sel = ['ecer_bdl'];
     G.renderChips(document.getElementById('leadSvcChips'), G.SERVICES, sel, true, null);
     G.attachMeter(document.getElementById('leadMeter'), form, function () {
       return [
@@ -2431,7 +2500,7 @@
         '<p class="calc-note" style="margin:0 0 6px;">Susunan satu porsi (Isi Piringku, Kemenkes RI):</p>' +
         '<div class="plate" aria-label="Pokok sepertiga, sayur sepertiga, lauk seperenam, buah seperenam">' +
           '<span style="width:33%;background:#D99A2B">Pokok ⅓</span><span style="width:33%;background:#5E8A55">Sayur ⅓</span>' +
-          '<span style="width:17%;background:#E8735A">Lauk ⅙</span><span style="width:17%;background:#8B5FA8">Buah ⅙</span></div>' +
+          '<span style="width:17%;background:#A7784E">Lauk ⅙</span><span style="width:17%;background:#8B5FA8">Buah ⅙</span></div>' +
         '<ul class="guide-list">' + items.map(function (it) { return '<li data-i="' + it[0] + '">' + esc(it[1]) + '</li>'; }).join('') + '</ul>' +
         rotHtml +
         (lastNoData ? '<p class="calc-note">Persentase pemenuhan gizi per menu akan muncul di sini setelah data gizi tiap produk (dari bahan real food) dilengkapi.</p>' : '') +
@@ -2568,7 +2637,7 @@
       if (e.target.closest('[data-calc-again]')) { showForm(); return; }
       if (e.target.closest('[data-calc-consult]')) {
         var text = 'Halo Bento for Kids, saya sudah mencoba Kalkulator Gizi Anak.\n\n' + lastSummary + '\n\nMohon bantu rekomendasi menu bekal yang sesuai. Terima kasih!';
-        window.BFKGate.start(['gizi'], 'calculator', text);
+        window.BFKGate.start(['ecer_bdl'], 'calculator', text);
         return;
       }
       if (e.target.closest('[data-calc-add-rotation]')) {
@@ -2613,12 +2682,13 @@
       if (e.key === 'Escape' && !e.defaultPrevented && backdrop.classList.contains('open')) close();
     });
 
-    /* halaman link (links.html) mengarahkan tombol WhatsApp ke sini lewat ?lead=<layanan> → form leads terbuka otomatis */
+    /* halaman link (links.html) & hubungi-mitra.html mengarahkan semua form ke sini lewat ?lead=<minat> → form leads terbuka otomatis */
     (function () {
-      var m = /[?&]lead=([a-z]+)/.exec(window.location.search);
-      if (!m || !window.BFKGate || !BFK_SERVICES.some(function (x) { return x.id === m[1]; })) return;
-      setTimeout(function () { window.BFKGate.start([m[1]], 'links_page'); }, 600);
-      try { history.replaceState(null, '', window.location.pathname + window.location.search.replace(/([?&])lead=[a-z]+&?/, '$1').replace(/[?&]$/, '') + window.location.hash); } catch (e) {}
+      var m = /[?&]lead=([a-z0-9_]+)/i.exec(window.location.search);
+      if (!m || !window.BFKGate) return;
+      var svc = bfkNormalizeSvc(m[1]);
+      setTimeout(function () { window.BFKGate.start([svc], 'links_page'); }, 250);
+      try { history.replaceState(null, '', window.location.pathname + window.location.search.replace(/([?&])lead=[a-z0-9_]+&?/i, '$1').replace(/[?&]$/, '') + window.location.hash); } catch (e) {}
     })();
 
     /* tautan lama /kalkulator.html mengarah ke sini lewat ?calc=1 */
@@ -2674,24 +2744,24 @@
     // Fallback bawaan (dipakai kalau APPS_SCRIPT_URL belum diisi atau sheet PRODUCTS masih kosong).
     // Begitu admin isi produk lewat admin.html, data dari Google Sheets akan menimpa daftar ini.
     var DEFAULT_PRODUCTS = [
-      { id: 'nugget-ayam', name: 'Nugget Ayam', category: 'nugget', price: 30000, desc: 'Nugget ayam homemade, Non 3P (non pengawet, non penyedap, non pewarna).' },
-      { id: 'nugget-sapi', name: 'Nugget Sapi', category: 'nugget', price: 37000, desc: 'Nugget sapi homemade, Non 3P.' },
-      { id: 'nugget-dori', name: 'Nugget Dori', category: 'nugget', price: 32000, desc: 'Nugget ikan dori homemade, Non 3P.' },
-      { id: 'nugget-ayam-kampung', name: 'Nugget Ayam Kampung', category: 'nugget', price: 40000, desc: 'Nugget dari ayam kampung, Non 3P.' },
-      { id: 'rolade-ayam', name: 'Rolade Ayam', category: 'rolade-sosis', price: 27000, desc: 'Rolade ayam homemade, Non 3P.' },
-      { id: 'rolade-sapi', name: 'Rolade Sapi', category: 'rolade-sosis', price: 40000, desc: 'Rolade sapi homemade, Non 3P.' },
-      { id: 'sosis-ayam', name: 'Sosis Ayam', category: 'rolade-sosis', price: 40000, desc: 'Sosis ayam homemade, Non 3P.' },
-      { id: 'sosis-sapi', name: 'Sosis Sapi', category: 'rolade-sosis', price: 55000, desc: 'Sosis sapi homemade, Non 3P.' },
-      { id: 'chicken-katsu', name: 'Chicken Katsu', category: 'katsu', price: 32000, desc: 'Chicken katsu homemade, Non 3P.' },
-      { id: 'eby-furay', name: 'Eby Furay', category: 'katsu', price: 35000, desc: 'Eby furay (udang) homemade, Non 3P.' },
-      { id: 'chicken-lolipop', name: 'Chicken Lolipop', category: 'katsu', price: 35000, desc: 'Chicken lolipop homemade, Non 3P.' },
-      { id: 'chicken-popcorn', name: 'Chicken Popcorn', category: 'katsu', price: 35000, desc: 'Chicken popcorn homemade, Non 3P.' },
-      { id: 'kremes-hati-ayam', name: 'Kremes Hati Ayam', category: 'kremesan', price: 15000, desc: 'Kremes hati ayam homemade, Non 3P.' },
-      { id: 'kremes-hati-sapi', name: 'Kremes Hati Sapi', category: 'kremesan', price: 30000, desc: 'Kremes hati sapi homemade, Non 3P.' },
-      { id: 'kremes-teri-nasi', name: 'Kremes Teri Nasi', category: 'kremesan', price: 30000, desc: 'Kremes teri nasi homemade, Non 3P.' },
+      { id: 'nugget-ayam', name: 'Nugget Ayam', category: 'nugget', price: 30000, desc: 'Nugget ayam homemade — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'nugget-sapi', name: 'Nugget Sapi', category: 'nugget', price: 37000, desc: 'Nugget sapi homemade — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'nugget-dori', name: 'Nugget Dori', category: 'nugget', price: 32000, desc: 'Nugget ikan dori homemade — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'nugget-ayam-kampung', name: 'Nugget Ayam Kampung', category: 'nugget', price: 40000, desc: 'Nugget dari ayam kampung — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'rolade-ayam', name: 'Rolade Ayam', category: 'rolade-sosis', price: 27000, desc: 'Rolade ayam homemade — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'rolade-sapi', name: 'Rolade Sapi', category: 'rolade-sosis', price: 40000, desc: 'Rolade sapi homemade — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'sosis-ayam', name: 'Sosis Ayam', category: 'rolade-sosis', price: 40000, desc: 'Sosis ayam homemade — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'sosis-sapi', name: 'Sosis Sapi', category: 'rolade-sosis', price: 55000, desc: 'Sosis sapi homemade — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'chicken-katsu', name: 'Chicken Katsu', category: 'katsu', price: 32000, desc: 'Chicken katsu homemade — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'eby-furay', name: 'Eby Furay', category: 'katsu', price: 35000, desc: 'Eby furay (udang) homemade — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'chicken-lolipop', name: 'Chicken Lolipop', category: 'katsu', price: 35000, desc: 'Chicken lolipop homemade — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'chicken-popcorn', name: 'Chicken Popcorn', category: 'katsu', price: 35000, desc: 'Chicken popcorn homemade — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'kremes-hati-ayam', name: 'Kremes Hati Ayam', category: 'kremesan', price: 15000, desc: 'Kremes hati ayam homemade — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'kremes-hati-sapi', name: 'Kremes Hati Sapi', category: 'kremesan', price: 30000, desc: 'Kremes hati sapi homemade — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'kremes-teri-nasi', name: 'Kremes Teri Nasi', category: 'kremesan', price: 30000, desc: 'Kremes teri nasi homemade — Non MSG, Non Pengawet, Non UPF.' },
       { id: 'mix-vegie', name: 'Mix Vegie', category: 'kremesan', price: 25000, desc: 'Campuran sayur beku siap masak.' },
-      { id: 'chicken-teriyaki', name: 'Chicken Teriyaki', category: 'teriyaki', price: 35000, desc: 'Chicken teriyaki homemade, Non 3P.' },
-      { id: 'chicken-cordon-bleu', name: 'Chicken Cordon Bleu', category: 'teriyaki', price: 35000, desc: 'Chicken cordon bleu homemade, Non 3P.' }
+      { id: 'chicken-teriyaki', name: 'Chicken Teriyaki', category: 'teriyaki', price: 35000, desc: 'Chicken teriyaki homemade — Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'chicken-cordon-bleu', name: 'Chicken Cordon Bleu', category: 'teriyaki', price: 35000, desc: 'Chicken cordon bleu homemade — Non MSG, Non Pengawet, Non UPF.' }
     ];
     var PRODUCTS = DEFAULT_PRODUCTS.slice();
 
@@ -3160,14 +3230,14 @@
       if (Object.keys(cart).length === 0) return;
       // WAJIB isi data pelanggan dulu sebelum ke WhatsApp (form muncul otomatis kalau belum pernah diisi)
       window.BFKGate.require({
-        source: 'cart_checkout', services: ['frozen'],
+        source: 'cart_checkout', services: ['ecer_bdl'],
         quickLead: 'Pesanan Anda sudah siap. Cek dulu minat Anda di bawah, lalu kami buka WhatsApp untuk konfirmasi.',
         goLabel: 'Kirim Pesanan ke WhatsApp →'
       }, doCheckout);
     });
 
     function doCheckout(customer, chosen) {
-      var svc = (chosen && chosen.length) ? chosen : ['frozen'];
+      var svc = (chosen && chosen.length) ? chosen : ['ecer_bdl'];
       var ids = Object.keys(cart);
       if (ids.length === 0) return;
       var lines = ids.map(function (id) {

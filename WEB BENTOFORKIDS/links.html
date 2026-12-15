@@ -20,19 +20,15 @@
     --brown:#5E2E18;
     --brown-dark:#462110;
     --caramel:#A7784E;
-    --caramel-soft:#F7EEDF;
     --olive:#748521;
     --olive-dark:#5A6818;
     --olive-bright:#B6CC52;
     --olive-soft:#EEF3DA;
-    --wa:#1F7A3E;
-    --wa-dark:#176030;
     --ink:#5E2E18;
     --ink-soft:#7C5840;
     --white:#FFFFFF;
     --shadow-sm:0 5px 16px rgba(94,46,24,.07);
     --shadow-md:0 12px 28px rgba(94,46,24,.12);
-    --shadow-lg:0 24px 54px rgba(70,33,16,.24);
     --ease:cubic-bezier(.22,1,.36,1);
   }
   *{box-sizing:border-box;}
@@ -133,9 +129,9 @@
     font-size:11.5px; font-weight:700; color:var(--caramel);
   }
 
-  /* ---------- Interest Cards (4 Minat) ---------- */
+  /* ---------- Interest Cards (4 Minat -> Web Katalog Form) ---------- */
   .links{display:grid; gap:11px;}
-  .link-card{
+  a.link-card{
     width:100%;
     display:flex; align-items:center; gap:14px;
     text-align:left; text-decoration:none; color:var(--ink);
@@ -143,22 +139,20 @@
     border:1.5px solid var(--cream-border);
     border-radius:20px;
     padding:15px 16px;
-    cursor:pointer;
-    font-family:inherit;
     position:relative;
     box-shadow:var(--shadow-sm);
     transition:transform .18s var(--ease), box-shadow .18s var(--ease), border-color .18s ease;
     animation:fadeUp .45s var(--ease) both;
   }
-  .link-card:nth-child(1){animation-delay:.05s;}
-  .link-card:nth-child(2){animation-delay:.10s;}
-  .link-card:hover{
+  a.link-card:nth-child(1){animation-delay:.05s;}
+  a.link-card:nth-child(2){animation-delay:.10s;}
+  a.link-card:hover{
     transform:translateY(-2px);
     box-shadow:var(--shadow-md);
     border-color:var(--olive);
   }
-  .link-card:active{transform:scale(.985);}
-  .link-card:focus-visible{outline:3px solid var(--olive); outline-offset:2px;}
+  a.link-card:active{transform:scale(.985);}
+  a.link-card:focus-visible{outline:3px solid var(--olive); outline-offset:2px;}
 
   .l-icon{
     flex:none; width:48px; height:48px; border-radius:15px;
@@ -166,7 +160,7 @@
     background:var(--cream-card);
     transition:transform .2s var(--ease);
   }
-  .link-card:hover .l-icon{transform:scale(1.06);}
+  a.link-card:hover .l-icon{transform:scale(1.06);}
   .l-text{flex:1; min-width:0;}
   .l-title{
     font-family:'Fredoka',sans-serif;
@@ -184,7 +178,7 @@
     font-size:18px; font-weight:800;
     transition:transform .18s var(--ease), background .18s ease;
   }
-  .link-card:hover .l-arrow{transform:translateX(2px); background:var(--olive-soft); color:var(--olive-dark);}
+  a.link-card:hover .l-arrow{transform:translateX(2px); background:var(--olive-soft); color:var(--olive-dark);}
 
   .badge{
     position:absolute; top:-9px; right:16px;
@@ -197,37 +191,33 @@
   .badge-olive{background:var(--olive); color:var(--cream);}
   .badge-lime{background:var(--olive-bright); color:var(--brown);}
 
-  /* Variant Accents (Strict Brand Palette: Olive, Cream Card, Warm Brown) */
-  .link-card.tone-olive{
+  a.link-card.tone-olive{
     background:linear-gradient(135deg, var(--olive) 0%, var(--olive-dark) 100%);
     border-color:transparent;
     color:var(--cream);
     box-shadow:0 10px 24px rgba(116,133,33,.28);
   }
-  .link-card.tone-olive:hover{
-    box-shadow:0 14px 30px rgba(116,133,33,.36);
-    border-color:transparent;
-  }
-  .link-card.tone-olive .l-title{color:var(--cream);}
-  .link-card.tone-olive .l-desc{color:rgba(254,250,241,.90);}
-  .link-card.tone-olive .l-icon{background:rgba(254,250,241,.18);}
-  .link-card.tone-olive .l-arrow{background:rgba(254,250,241,.20); color:var(--cream);}
-  .link-card.tone-olive:hover .l-arrow{background:rgba(254,250,241,.30);}
+  a.link-card.tone-olive:hover{box-shadow:0 14px 30px rgba(116,133,33,.36); border-color:transparent;}
+  a.link-card.tone-olive .l-title{color:var(--cream);}
+  a.link-card.tone-olive .l-desc{color:rgba(254,250,241,.90);}
+  a.link-card.tone-olive .l-icon{background:rgba(254,250,241,.18);}
+  a.link-card.tone-olive .l-arrow{background:rgba(254,250,241,.20); color:var(--cream);}
+  a.link-card.tone-olive:hover .l-arrow{background:rgba(254,250,241,.30);}
 
-  .link-card.tone-cream{
+  a.link-card.tone-cream{
     background:linear-gradient(135deg, #FFFFFF 0%, var(--cream-card) 100%);
     border-color:var(--cream-border);
   }
-  .link-card.tone-cream:hover{border-color:var(--caramel);}
-  .link-card.tone-cream .l-icon{background:rgba(167,120,78,.16);}
-  .link-card.tone-cream .l-arrow{background:#EADBC0; color:var(--brown);}
+  a.link-card.tone-cream:hover{border-color:var(--caramel);}
+  a.link-card.tone-cream .l-icon{background:rgba(167,120,78,.16);}
+  a.link-card.tone-cream .l-arrow{background:#EADBC0; color:var(--brown);}
 
-  .link-card.tone-sage{
+  a.link-card.tone-sage{
     background:linear-gradient(135deg, #FFFFFF 0%, var(--olive-soft) 100%);
     border-color:#CED9A6;
   }
-  .link-card.tone-sage:hover{border-color:var(--olive);}
-  .link-card.tone-sage .l-icon{background:rgba(116,133,33,.15);}
+  a.link-card.tone-sage:hover{border-color:var(--olive);}
+  a.link-card.tone-sage .l-icon{background:rgba(116,133,33,.15);}
 
   /* ---------- Highlight Banner: Hubungi Mitra di Sini ---------- */
   .mitra-banner{
@@ -250,10 +240,7 @@
     background:radial-gradient(circle, rgba(182,204,82,.34) 0%, transparent 70%);
     pointer-events:none;
   }
-  .mitra-banner:hover{
-    transform:translateY(-2px);
-    box-shadow:0 16px 32px rgba(94,46,24,.36);
-  }
+  .mitra-banner:hover{transform:translateY(-2px); box-shadow:0 16px 32px rgba(94,46,24,.36);}
   .mitra-banner:active{transform:scale(.985);}
   .mitra-banner .l-icon{
     background:rgba(254,250,241,.14);
@@ -262,10 +249,7 @@
   }
   .mitra-banner .l-title{color:var(--cream); font-size:17.5px;}
   .mitra-banner .l-desc{color:rgba(254,250,241,.86);}
-  .mitra-banner .l-arrow{
-    background:var(--olive-bright); color:var(--brown);
-    width:32px; height:32px;
-  }
+  .mitra-banner .l-arrow{background:var(--olive-bright); color:var(--brown); width:32px; height:32px;}
   .mitra-banner:hover .l-arrow{background:#c5dc61; transform:translateX(2px);}
   .mitra-kicker{
     display:inline-block;
@@ -291,11 +275,7 @@
     box-shadow:0 3px 10px rgba(94,46,24,.05);
     transition:transform .15s var(--ease), border-color .15s ease, background .15s ease;
   }
-  .quick-pill:hover{
-    transform:translateY(-1px);
-    border-color:var(--olive);
-    background:var(--white);
-  }
+  .quick-pill:hover{transform:translateY(-1px); border-color:var(--olive); background:var(--white);}
   .quick-pill svg{width:15px; height:15px; flex:none;}
 
   footer{
@@ -309,169 +289,13 @@
   footer a{color:var(--olive-dark); font-weight:800; text-decoration:none;}
   footer a:hover{text-decoration:underline;}
 
-  /* ---------- Lead Form Modal (Bottom Sheet on Mobile) ---------- */
-  .modal-backdrop{
-    position:fixed; inset:0; z-index:100;
-    background:rgba(70,33,16,.56);
-    backdrop-filter:blur(4px);
-    -webkit-backdrop-filter:blur(4px);
-    display:flex; align-items:flex-end; justify-content:center;
-    padding:0;
-    opacity:0; pointer-events:none;
-    transition:opacity .22s ease;
-  }
-  @media(min-width:540px){
-    .modal-backdrop{align-items:center; padding:20px;}
-  }
-  .modal-backdrop.open{opacity:1; pointer-events:auto;}
-  .modal-sheet{
-    width:100%; max-width:460px; max-height:92vh; overflow-y:auto;
-    background:var(--cream);
-    border:1.5px solid var(--cream-border);
-    border-radius:26px 26px 0 0;
-    padding:20px 20px max(22px,env(safe-area-inset-bottom));
-    position:relative;
-    box-shadow:var(--shadow-lg);
-    transform:translateY(28px);
-    transition:transform .26s var(--ease);
-  }
-  @media(min-width:540px){
-    .modal-sheet{border-radius:26px; padding:24px;}
-  }
-  .modal-backdrop.open .modal-sheet{transform:translateY(0);}
-  .sheet-handle{
-    width:42px; height:4px; border-radius:999px;
-    background:var(--cream-border); margin:0 auto 14px;
-  }
-  @media(min-width:540px){ .sheet-handle{display:none;} }
-  .modal-close{
-    position:absolute; top:16px; right:16px;
-    width:34px; height:34px; border-radius:50%;
-    border:1.5px solid var(--cream-border); background:var(--white);
-    color:var(--brown); font-size:15px; font-weight:800;
-    cursor:pointer; display:grid; place-items:center;
-  }
-  .modal-close:hover{background:var(--cream-card);}
-
-  .selected-pill{
-    display:inline-flex; align-items:center; gap:6px;
-    font-family:'Fredoka',sans-serif;
-    font-size:12px; font-weight:600; letter-spacing:.02em;
-    background:var(--olive-soft); color:var(--olive-dark);
-    padding:5px 12px; border-radius:999px; margin-bottom:8px;
-  }
-  .modal-title{
-    font-family:'Fredoka',sans-serif; font-size:23px; line-height:1.15;
-    margin:0 0 4px; color:var(--brown); padding-right:34px;
-  }
-  .modal-lead{
-    font-size:13.5px; font-weight:600; color:var(--ink-soft); margin:0 0 14px; line-height:1.5;
-  }
-
-  /* Progress Meter */
-  .meter{
-    background:var(--white); border:1.5px solid var(--cream-border);
-    border-radius:14px; padding:10px 12px; margin-bottom:14px;
-  }
-  .meter-top{
-    display:flex; justify-content:space-between; align-items:center;
-    font-size:12px; font-weight:800; color:var(--brown); margin-bottom:6px;
-  }
-  .meter-track{height:7px; border-radius:999px; background:var(--cream-card); overflow:hidden;}
-  .meter-fill{
-    height:100%; width:0; border-radius:999px;
-    background:linear-gradient(90deg, var(--olive-bright), var(--olive));
-    transition:width .24s var(--ease);
-  }
-  .meter.done .meter-fill{background:var(--olive);}
-
-  /* Form Fields */
-  .field{margin-bottom:12px;}
-  .field label{
-    display:block; font-size:12.5px; font-weight:800;
-    color:var(--brown); margin-bottom:5px;
-  }
-  .field input[type=text], .field input[type=tel]{
-    width:100%; padding:11px 13px;
-    border:1.5px solid var(--cream-border); border-radius:13px;
-    background:var(--white); color:var(--brown);
-    font-size:14.5px; font-weight:600; font-family:inherit;
-    transition:border-color .15s ease;
-  }
-  .field input:focus{outline:none; border-color:var(--olive);}
-  .field.error input{border-color:var(--brown); background:var(--cream-card);}
-  .error-msg{
-    display:none; font-size:12px; font-weight:800;
-    color:var(--brown); margin-top:4px;
-  }
-  .field.error .error-msg{display:block;}
-  .field-hint{font-size:11.5px; font-weight:600; color:var(--ink-soft); margin-top:4px;}
-
-  /* Chips */
-  .chips{display:flex; flex-wrap:wrap; gap:7px;}
-  .chip{
-    border:1.5px solid var(--cream-border); background:var(--white);
-    color:var(--brown); border-radius:999px;
-    padding:7px 12px; font-size:12.5px; font-weight:700;
-    cursor:pointer; font-family:inherit;
-    transition:all .14s ease;
-  }
-  .chip:hover{border-color:var(--olive);}
-  .chip[aria-pressed="true"]{
-    background:var(--olive); border-color:var(--olive); color:var(--cream);
-  }
-  .minat-switcher{display:grid; grid-template-columns:1fr 1fr; gap:7px;}
-  .minat-switcher .chip{
-    border-radius:12px; padding:8px 10px; font-size:12px; text-align:left; line-height:1.25;
-  }
-
-  .consent-row{
-    display:flex; align-items:flex-start; gap:9px;
-    padding:9px 11px; border-radius:12px;
-    background:var(--white); border:1.5px solid var(--cream-border);
-    margin:12px 0 14px;
-  }
-  .consent-row input{width:18px; height:18px; margin-top:2px; accent-color:var(--olive); flex:none;}
-  .consent-row label{margin:0; font-size:12px; font-weight:600; color:var(--ink-soft); line-height:1.45; cursor:pointer;}
-  .consent-row.error{border-color:var(--brown); background:var(--cream-card);}
-
-  .btn-wa{
-    width:100%;
-    display:inline-flex; align-items:center; justify-content:center; gap:9px;
-    border:none; border-radius:999px;
-    background:linear-gradient(135deg, var(--olive), var(--olive-dark));
-    color:var(--cream); font-family:'Fredoka',sans-serif; font-size:16px; font-weight:600;
-    padding:14px 20px; cursor:pointer; text-decoration:none;
-    box-shadow:0 10px 22px rgba(116,133,33,.28);
-    transition:transform .15s var(--ease), box-shadow .15s ease;
-  }
-  .btn-wa:hover{transform:translateY(-1px); box-shadow:0 12px 26px rgba(116,133,33,.36);}
-  .btn-wa:active{transform:scale(.985);}
-  .btn-wa svg{width:19px; height:19px; flex:none;}
-
-  .form-note{
-    text-align:center; font-size:11.5px; font-weight:600; color:var(--ink-soft);
-    margin:10px 0 0; line-height:1.45;
-  }
-  .quick-card{
-    background:var(--white); border:1.5px solid var(--cream-border);
-    border-radius:16px; padding:13px 14px; margin-bottom:14px;
-    font-size:13px; font-weight:600; color:var(--ink-soft); line-height:1.55;
-  }
-  .quick-card b{color:var(--brown);}
-  .linklike{
-    background:none; border:none; padding:0;
-    color:var(--olive-dark); font-weight:800; font-size:12.5px;
-    text-decoration:underline; cursor:pointer; font-family:inherit;
-  }
-
   @keyframes fadeUp{
     from{opacity:0; transform:translateY(12px);}
     to{opacity:1; transform:translateY(0);}
   }
   @media (prefers-reduced-motion: reduce){
-    .hero-card, .link-card, .mitra-banner, .quick-bar{animation:none;}
-    .link-card, .mitra-banner, .modal-sheet, .modal-backdrop{transition:none;}
+    .hero-card, a.link-card, .mitra-banner, .quick-bar{animation:none;}
+    a.link-card, .mitra-banner{transition:none;}
   }
 </style>
 </head>
@@ -506,7 +330,7 @@
     <span class="group-hint">Outlet, Maxim &amp; Shopee Instant</span>
   </div>
   <div class="links">
-    <button type="button" class="link-card tone-olive" data-minat="ecer_bdl">
+    <a href="/?lead=ecer_bdl" class="link-card tone-olive" data-minat="ecer_bdl" data-label="Ecer Bandar Lampung">
       <span class="badge badge-brown">Populer</span>
       <span class="l-icon" aria-hidden="true">🍱</span>
       <span class="l-text">
@@ -514,9 +338,9 @@
         <span class="l-desc">Pesan satuan / paket bekal · Kirim instant atau ambil di Korpri</span>
       </span>
       <span class="l-arrow" aria-hidden="true">›</span>
-    </button>
+    </a>
 
-    <button type="button" class="link-card tone-cream" data-minat="reseller_bdl">
+    <a href="/?lead=reseller_bdl" class="link-card tone-cream" data-minat="reseller_bdl" data-label="Daftar Agen &amp; Reseller Bandar Lampung">
       <span class="badge badge-olive">Peluang Usaha</span>
       <span class="l-icon" aria-hidden="true">🤝</span>
       <span class="l-text">
@@ -524,7 +348,7 @@
         <span class="l-desc">Reseller min. 50 pcs · Agen min. 300 pcs · Stok fleksibel</span>
       </span>
       <span class="l-arrow" aria-hidden="true">›</span>
-    </button>
+    </a>
   </div>
 
   <!-- ===== GRUP 2: LUAR BANDAR LAMPUNG ===== -->
@@ -533,16 +357,16 @@
     <span class="group-hint">Sumatera, Jawa &amp; Sekitar</span>
   </div>
   <div class="links">
-    <button type="button" class="link-card tone-sage" data-minat="ecer_luar">
+    <a href="/?lead=ecer_luar" class="link-card tone-sage" data-minat="ecer_luar" data-label="Ecer Luar Bandar Lampung">
       <span class="l-icon" aria-hidden="true">📦</span>
       <span class="l-text">
         <span class="l-title">Ecer Luar Bandar Lampung</span>
         <span class="l-desc">Kirim beku aman berpendingin via Paxel Frozen / Travel</span>
       </span>
       <span class="l-arrow" aria-hidden="true">›</span>
-    </button>
+    </a>
 
-    <button type="button" class="link-card tone-cream" data-minat="reseller_luar">
+    <a href="/?lead=reseller_luar" class="link-card tone-cream" data-minat="reseller_luar" data-label="Daftar Agen &amp; Reseller Luar Bandar Lampung">
       <span class="badge badge-lime">1 Wilayah 1 Agen</span>
       <span class="l-icon" aria-hidden="true">🚀</span>
       <span class="l-text">
@@ -550,7 +374,7 @@
         <span class="l-desc">Gabung mitra luar kota · Diskon grosir + kirim Paxel / Bus</span>
       </span>
       <span class="l-arrow" aria-hidden="true">›</span>
-    </button>
+    </a>
   </div>
 
   <!-- ===== HUBUNGI MITRA DI SINI ===== -->
@@ -586,171 +410,18 @@
   </footer>
 </main>
 
-<!-- ===== MODAL FORM LEADS SINGKAT (±30 DETIK) ===== -->
-<div class="modal-backdrop" id="leadBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  <div class="modal-sheet">
-    <div class="sheet-handle" aria-hidden="true"></div>
-    <button type="button" class="modal-close" id="modalClose" aria-label="Tutup">✕</button>
-
-    <!-- VIEW 1: FORM BARU / EDIT DATA -->
-    <div id="viewForm">
-      <span class="selected-pill" id="formBadge">🍱 Ecer Bandar Lampung</span>
-      <h2 class="modal-title" id="modalTitle">Isi data singkat dulu, ya</h2>
-      <p class="modal-lead" id="modalLead">Cuma ±30 detik supaya admin kami langsung siapkan info harga &amp; pengiriman yang pas, lalu otomatis ke WhatsApp.</p>
-
-      <div class="meter" id="leadMeter">
-        <div class="meter-top">
-          <span id="meterEta">⏱ Cuma ±30 detik</span>
-          <span id="meterCount">0/5</span>
-        </div>
-        <div class="meter-track"><div class="meter-fill" id="meterFill"></div></div>
-      </div>
-
-      <form id="leadForm" novalidate>
-        <div class="field" id="f-minat">
-          <label>Minat yang dipilih</label>
-          <div class="minat-switcher" id="minatChips"></div>
-        </div>
-
-        <div class="field" id="f-name">
-          <label for="in-name">Nama Lengkap</label>
-          <input type="text" id="in-name" name="name" placeholder="Misal: Bunda Rina" autocomplete="name">
-          <div class="error-msg">Nama wajib diisi, ya.</div>
-        </div>
-
-        <div class="field" id="f-wa">
-          <label for="in-wa">Nomor WhatsApp</label>
-          <input type="tel" id="in-wa" name="whatsapp" placeholder="08xxxxxxxxxx" autocomplete="tel" inputmode="numeric">
-          <div class="error-msg">Masukkan nomor WhatsApp yang valid (min. 9 digit).</div>
-        </div>
-
-        <div class="field" id="f-city">
-          <label for="in-city" id="cityLabel">Domisili (Kecamatan di Bandar Lampung)</label>
-          <input type="text" id="in-city" name="city" list="cityOptions" placeholder="Ketik atau pilih kecamatan" autocomplete="address-level2">
-          <datalist id="cityOptions"></datalist>
-          <div class="field-hint" id="cityHint">Bantu admin cek estimasi ongkir &amp; kurir tercepat.</div>
-          <div class="error-msg">Isi domisili Anda dulu, ya.</div>
-        </div>
-
-        <div class="field" id="f-age">
-          <label id="ageLabel">Usia Anak</label>
-          <div class="chips" id="ageChips"></div>
-          <div class="error-msg">Pilih salah satu opsi di atas, ya.</div>
-        </div>
-
-        <div class="consent-row" id="f-consent">
-          <input type="checkbox" id="in-consent" checked>
-          <label for="in-consent">Saya bersedia menerima info katalog, harga, dan layanan Bento.Forkids via WhatsApp.</label>
-        </div>
-
-        <button type="submit" class="btn-wa" id="submitBtn">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.02h-.01a8.1 8.1 0 0 1-4.14-1.13l-.3-.18-3.12.82.83-3.04-.19-.31a8.1 8.1 0 0 1-1.24-4.32c0-4.48 3.65-8.13 8.15-8.13 2.18 0 4.22.85 5.76 2.39a8.09 8.09 0 0 1 2.38 5.76c0 4.48-3.65 8.14-8.12 8.14zm4.47-6.1c-.24-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.24-.63.8-.78.97-.14.16-.29.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.22-1.44-1.36-1.68-.14-.24-.02-.37.11-.49.11-.11.24-.29.36-.43.12-.14.16-.24.24-.4.08-.16.04-.31-.02-.43-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.42-.55-.42-.14 0-.3-.02-.47-.02-.16 0-.43.06-.65.31-.22.24-.86.84-.86 2.04 0 1.2.88 2.36 1 2.52.12.16 1.73 2.65 4.2 3.71.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.45-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28z"/></svg>
-          Kirim &amp; Lanjut ke WhatsApp →
-        </button>
-        <p class="form-note">Data tersimpan aman di perangkat ini, jadi kunjungan berikutnya cukup 1 klik.</p>
-      </form>
-    </div>
-
-    <!-- VIEW 2: PELANGGAN LAMA (1 TAP) -->
-    <div id="viewQuick" style="display:none;">
-      <span class="selected-pill" id="quickBadge">🍱 Ecer Bandar Lampung</span>
-      <h2 class="modal-title" id="quickTitle">Halo lagi!</h2>
-      <p class="modal-lead">Data Anda sudah tersimpan. Tinggal konfirmasi minat di bawah lalu langsung terhubung ke WhatsApp admin.</p>
-
-      <div class="field">
-        <label>Minat terpilih</label>
-        <div class="minat-switcher" id="quickMinatChips"></div>
-      </div>
-
-      <div class="quick-card" id="quickSummary"></div>
-
-      <button type="button" class="btn-wa" id="quickGoBtn">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.02h-.01a8.1 8.1 0 0 1-4.14-1.13l-.3-.18-3.12.82.83-3.04-.19-.31a8.1 8.1 0 0 1-1.24-4.32c0-4.48 3.65-8.13 8.15-8.13 2.18 0 4.22.85 5.76 2.39a8.09 8.09 0 0 1 2.38 5.76c0 4.48-3.65 8.14-8.12 8.14zm4.47-6.1c-.24-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.24-.63.8-.78.97-.14.16-.29.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.22-1.44-1.36-1.68-.14-.24-.02-.37.11-.49.11-.11.24-.29.36-.43.12-.14.16-.24.24-.4.08-.16.04-.31-.02-.43-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.42-.55-.42-.14 0-.3-.02-.47-.02-.16 0-.43.06-.65.31-.22.24-.86.84-.86 2.04 0 1.2.88 2.36 1 2.52.12.16 1.73 2.65 4.2 3.71.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.45-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28z"/></svg>
-        Lanjut ke WhatsApp →
-      </button>
-    </div>
-
-    <!-- VIEW 3: FALLBACK JIKA POPUP DIBLOKIR -->
-    <div id="viewFallback" style="display:none; text-align:center; padding:8px 0;">
-      <div style="font-size:44px; margin-bottom:8px;">💬</div>
-      <h2 class="modal-title" style="padding:0;">Data sudah tercatat!</h2>
-      <p class="modal-lead">Klik tombol di bawah untuk langsung membuka chat WhatsApp Bento.Forkids.</p>
-      <a href="#" id="fallbackWaBtn" class="btn-wa" target="_blank" rel="noopener noreferrer">Buka WhatsApp Sekarang →</a>
-    </div>
-  </div>
-</div>
-
 <script>
 (function () {
   'use strict';
 
   var APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz94KoVYS7YGz2DxN9pVyGRaeq6BtsZm3OzVuR7p_K5DQvlETZ9rcOuMmQecmYLkSrW/exec';
-  var BUSINESS_WA = '628117919119';
-  var KEY_CUSTOMER = 'bfk_customer';
   var KEY_PROFILE = 'bfk_links_profile_v3';
-  var SESSION_ID = 'sess_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7);
-
-  /* ===== 4 MINAT UTAMA ===== */
-  var MINAT_LIST = [
-    {
-      id: 'ecer_bdl',
-      shortLabel: '🍱 Ecer BDL',
-      label: 'Ecer Bandar Lampung',
-      zone: 'bdl',
-      isMitra: false,
-      ask: 'pesan eceran frozen food area Bandar Lampung (BDL)',
-      cityLabel: 'Domisili (Kecamatan di Bandar Lampung)',
-      cityPlaceholder: 'Misal: Kedaton, Rajabasa, Kemiling, Sukarame',
-      cityHint: 'Bantu admin cek kurir instant atau info ambil di outlet Korpri.'
-    },
-    {
-      id: 'reseller_bdl',
-      shortLabel: '🤝 Agen/Reseller BDL',
-      label: 'Daftar Agen & Reseller Bandar Lampung',
-      zone: 'bdl',
-      isMitra: true,
-      ask: 'mendaftar sebagai Agen / Reseller area Bandar Lampung (BDL)',
-      cityLabel: 'Domisili / Area Jualan di Bandar Lampung',
-      cityPlaceholder: 'Misal: Way Halim, Tanjung Karang, Kedaton',
-      cityHint: 'Reseller min. 50 pcs (potongan Rp5.000) · Agen min. 300 pcs (potongan Rp7.000).'
-    },
-    {
-      id: 'ecer_luar',
-      shortLabel: '📦 Ecer Luar BDL',
-      label: 'Ecer Luar Bandar Lampung',
-      zone: 'luar',
-      isMitra: false,
-      ask: 'pesan eceran frozen food pengiriman Luar Bandar Lampung',
-      cityLabel: 'Kota / Kabupaten Tujuan',
-      cityPlaceholder: 'Misal: Jakarta, Tangerang, Palembang, Metro, Bandung',
-      cityHint: 'Bantu admin cek estimasi ongkir Paxel Frozen / ekspedisi berpendingin.'
-    },
-    {
-      id: 'reseller_luar',
-      shortLabel: '🚀 Agen/Reseller Luar',
-      label: 'Daftar Agen & Reseller Luar Bandar Lampung',
-      zone: 'luar',
-      isMitra: true,
-      ask: 'mendaftar sebagai Agen / Reseller area Luar Bandar Lampung',
-      cityLabel: 'Kota / Kabupaten Area Jualan',
-      cityPlaceholder: 'Misal: Tangerang, Bekasi, Solo, Palembang, Metro',
-      cityHint: 'Aturan 1 kota 1 agen · 1 kecamatan 1 reseller · kirim aman via Paxel / Bus.'
-    }
-  ];
-
-  var CITIES_BDL = ['Kedaton', 'Rajabasa', 'Sukarame', 'Korpri', 'Way Halim', 'Kedamaian', 'Tanjung Karang', 'Teluk Betung', 'Kemiling', 'Sukabumi', 'Way Kandis', 'Enggal', 'Panjang', 'Langkapura', 'Labuhan Ratu'];
-  var CITIES_LUAR = ['Metro', 'Pringsewu', 'Lampung Selatan', 'Lampung Tengah', 'Lampung Utara', 'Palembang', 'Jakarta', 'Tangerang', 'Bekasi', 'Depok', 'Bogor', 'Bandung', 'Brebes', 'Solo', 'Semarang', 'Yogyakarta', 'Surabaya'];
-  var AGE_ITEMS = [
-    { id: '0-1 tahun', label: '0–1 th' },
-    { id: '1-3 tahun', label: '1–3 th' },
-    { id: '4-6 tahun', label: '4–6 th' },
-    { id: '7-9 tahun', label: '7–9 th' },
-    { id: '10-12 tahun', label: '10–12 th' },
-    { id: '13+ tahun', label: '13+ th' }
-  ];
-
-  /* ===== UTM & REFERRAL ATTRIBUTION ===== */
   var qs = new URLSearchParams(window.location.search);
+  var isFile = window.location.protocol === 'file:';
+
+  function $(id) { return document.getElementById(id); }
+
+  /* Simpan UTM & kode referral agar tetap terbawa ke Web Katalog */
   ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) {
     if (qs.get(k)) { try { sessionStorage.setItem(k, qs.get(k)); } catch (e) {} }
   });
@@ -763,7 +434,7 @@
   }
 
   function appendTrackingParams(url) {
-    if (window.location.protocol === 'file:') return url;
+    if (isFile) return url;
     try {
       var u = new URL(url, window.location.href);
       ['utm_source', 'utm_medium', 'utm_campaign', 'ref', 'reseller'].forEach(function (k) {
@@ -777,287 +448,35 @@
     } catch (e) { return url; }
   }
 
-  function postSheet(payload) {
+  function trackClick(linkId, title, url) {
     try {
       fetch(APPS_SCRIPT_URL, {
         method: 'POST', keepalive: true,
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify(payload)
+        body: JSON.stringify({
+          type: 'link_click',
+          link_id: linkId,
+          title: title || '',
+          url: url || '',
+          source: qs.get('utm_source') || sessionStorage.getItem('utm_source') || 'direct',
+          medium: qs.get('utm_medium') || sessionStorage.getItem('utm_medium') || '',
+          campaign: qs.get('utm_campaign') || sessionStorage.getItem('utm_campaign') || '',
+          reseller_code: qs.get('reseller') || qs.get('ref') || sessionStorage.getItem('last_reseller_code') || '',
+          content: qs.get('utm_content') || ''
+        })
       }).catch(function () {});
     } catch (e) {}
   }
 
-  function trackClick(linkId, title, url) {
-    postSheet({
-      type: 'link_click',
-      link_id: linkId,
-      title: title || '',
-      url: url || '',
-      source: qs.get('utm_source') || sessionStorage.getItem('utm_source') || 'direct',
-      medium: qs.get('utm_medium') || sessionStorage.getItem('utm_medium') || '',
-      campaign: qs.get('utm_campaign') || sessionStorage.getItem('utm_campaign') || '',
-      reseller_code: qs.get('reseller') || qs.get('ref') || sessionStorage.getItem('last_reseller_code') || '',
-      content: qs.get('utm_content') || ''
-    });
-  }
-
-  /* ===== HELPER ===== */
-  function $(id) { return document.getElementById(id); }
-  function digits(s) { return String(s || '').replace(/\D/g, ''); }
-  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  function minatById(id) {
-    for (var i = 0; i < MINAT_LIST.length; i++) if (MINAT_LIST[i].id === id) return MINAT_LIST[i];
-    return MINAT_LIST[0];
-  }
-  function getCustomer() {
-    try {
-      var c = JSON.parse(localStorage.getItem(KEY_CUSTOMER) || 'null');
-      if (c && c.name && digits(c.whatsapp).length >= 9 && c.city && c.child_age && c.consent) return c;
-    } catch (e) {}
-    return null;
-  }
-  function saveCustomer(c) {
-    try { localStorage.setItem(KEY_CUSTOMER, JSON.stringify(c)); } catch (e) {}
-  }
-
-  /* ===== MODAL STATE ===== */
-  var state = { minatId: 'ecer_bdl', age: '' };
-  var backdrop = $('leadBackdrop');
-  var form = $('leadForm');
-  var inName = $('in-name');
-  var inWa = $('in-wa');
-  var inCity = $('in-city');
-  var inConsent = $('in-consent');
-  var prevOverflow = '';
-
-  function showView(which) {
-    $('viewForm').style.display = which === 'form' ? '' : 'none';
-    $('viewQuick').style.display = which === 'quick' ? '' : 'none';
-    $('viewFallback').style.display = which === 'fallback' ? '' : 'none';
-  }
-
-  function populateCities(zone) {
-    var list = zone === 'bdl' ? CITIES_BDL : CITIES_LUAR;
-    var dl = $('cityOptions');
-    dl.innerHTML = '';
-    list.forEach(function (city) {
-      var opt = document.createElement('option');
-      opt.value = city;
-      dl.appendChild(opt);
-    });
-  }
-
-  function renderAgeChips(isMitra) {
-    var box = $('ageChips');
-    box.innerHTML = '';
-    var items = AGE_ITEMS.slice();
-    if (isMitra) items.push({ id: 'Untuk usaha / jualan', label: 'Untuk usaha / jualan' });
-    if (state.age && !items.some(function (x) { return x.id === state.age; })) state.age = '';
-    items.forEach(function (it) {
-      var b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'chip';
-      b.textContent = it.label;
-      b.setAttribute('aria-pressed', state.age === it.id ? 'true' : 'false');
-      b.addEventListener('click', function () {
-        state.age = it.id;
-        [].forEach.call(box.children, function (ch, idx) {
-          ch.setAttribute('aria-pressed', items[idx].id === state.age ? 'true' : 'false');
-        });
-        setError('f-age', false);
-        updateMeter();
-      });
-      box.appendChild(b);
-    });
-  }
-
-  function renderMinatSwitchers() {
-    ['minatChips', 'quickMinatChips'].forEach(function (cid) {
-      var box = $(cid);
-      box.innerHTML = '';
-      MINAT_LIST.forEach(function (m) {
-        var b = document.createElement('button');
-        b.type = 'button';
-        b.className = 'chip';
-        b.textContent = m.shortLabel;
-        b.setAttribute('aria-pressed', state.minatId === m.id ? 'true' : 'false');
-        b.addEventListener('click', function () {
-          state.minatId = m.id;
-          applyMinatContext();
-          renderMinatSwitchers();
-        });
-        box.appendChild(b);
-      });
-    });
-  }
-
-  function applyMinatContext() {
-    var m = minatById(state.minatId);
-    $('formBadge').textContent = m.shortLabel;
-    $('quickBadge').textContent = m.shortLabel;
-    $('cityLabel').textContent = m.cityLabel;
-    inCity.placeholder = m.cityPlaceholder;
-    $('cityHint').textContent = m.cityHint;
-    $('ageLabel').textContent = m.isMitra ? 'Usia Anak / Kebutuhan' : 'Usia Anak';
-    populateCities(m.zone);
-    renderAgeChips(m.isMitra);
-    updateMeter();
-  }
-
-  function setError(id, on) {
-    var el = $(id);
-    if (el) el.classList.toggle('error', on);
-  }
-
-  function updateMeter() {
-    var checks = [
-      !!inName.value.trim(),
-      digits(inWa.value).length >= 9,
-      !!inCity.value.trim(),
-      !!state.age,
-      !!inConsent.checked
-    ];
-    var done = checks.filter(Boolean).length;
-    var total = checks.length;
-    var rem = total - done;
-    $('meterCount').textContent = done + '/' + total;
-    $('meterFill').style.width = Math.round((done / total) * 100) + '%';
-    $('leadMeter').classList.toggle('done', rem === 0);
-    if (rem === 0) $('meterEta').textContent = '🎉 Siap! Klik kirim ke WhatsApp';
-    else if (done === 0) $('meterEta').textContent = '⏱ Cuma ±30 detik';
-    else if (rem === 1) $('meterEta').textContent = '⏱ Tinggal 1 langkah lagi';
-    else $('meterEta').textContent = '⏱ Sisa ±' + (rem * 6) + ' detik';
-  }
-
-  function openFormView(c) {
-    showView('form');
-    inName.value = c ? c.name : '';
-    inWa.value = c ? c.whatsapp : '';
-    inCity.value = c ? c.city : '';
-    inConsent.checked = c ? !!c.consent : true;
-    state.age = c ? (c.child_age || '') : '';
-    ['f-name', 'f-wa', 'f-city', 'f-age', 'f-consent'].forEach(function (id) { setError(id, false); });
-    applyMinatContext();
-    renderMinatSwitchers();
-    setTimeout(function () { (c ? inCity : inName).focus(); }, 120);
-  }
-
-  function openQuickView(c) {
-    showView('quick');
-    var first = c.name.trim().split(/\s+/)[0];
-    $('quickTitle').textContent = 'Halo lagi, ' + first + '!';
-    var masked = c.whatsapp.length > 7 ? c.whatsapp.slice(0, 4) + '••••' + c.whatsapp.slice(-3) : c.whatsapp;
-    $('quickSummary').innerHTML =
-      '<div><b>Nama:</b> ' + esc(c.name) + ' · <b>WA:</b> ' + esc(masked) + '</div>' +
-      '<div><b>Domisili:</b> ' + esc(c.city) + ' · <b>Info:</b> ' + esc(c.child_age) + '</div>' +
-      '<div style="margin-top:6px;"><button type="button" class="linklike" id="editSavedBtn">Ubah data saya</button></div>';
-    $('editSavedBtn').addEventListener('click', function () { openFormView(getCustomer()); });
-    applyMinatContext();
-    renderMinatSwitchers();
-  }
-
-  function openModal(minatId) {
-    state.minatId = minatById(minatId).id;
-    var c = getCustomer();
-    if (c) openQuickView(c);
-    else openFormView(null);
-    if (!backdrop.classList.contains('open')) {
-      prevOverflow = document.body.style.overflow;
-      backdrop.classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-  }
-
-  function closeModal() {
-    backdrop.classList.remove('open');
-    document.body.style.overflow = prevOverflow;
-  }
-
-  function buildWaUrl(c, minat) {
-    var msg =
-      'Halo Bento.Forkids, saya ingin ' + minat.ask + '.\n\n' +
-      'Data saya:\n' +
-      'Nama: ' + c.name + '\n' +
-      'WhatsApp: ' + c.whatsapp + '\n' +
-      'Domisili: ' + c.city + '\n' +
-      'Usia anak: ' + c.child_age + '\n' +
-      'Minat: ' + minat.label;
-    return 'https://wa.me/' + BUSINESS_WA + '?text=' + encodeURIComponent(msg);
-  }
-
-  function commitLead(d, minat) {
-    var prev = getCustomer();
-    var c = {
-      lead_id: (prev && prev.lead_id) || ('lead_' + Date.now()),
-      name: d.name.trim(),
-      whatsapp: digits(d.whatsapp),
-      child_age: d.child_age,
-      city: d.city.trim(),
-      consent: true,
-      saved_at: new Date().toISOString()
-    };
-    var isNew = !prev || digits(prev.whatsapp) !== c.whatsapp || prev.city !== c.city;
-    var src = qs.get('utm_source') || sessionStorage.getItem('utm_source') || 'linkpage';
-    var med = qs.get('utm_medium') || sessionStorage.getItem('utm_medium') || 'link';
-    var cmp = qs.get('utm_campaign') || sessionStorage.getItem('utm_campaign') || null;
-
-    if (isNew) {
-      c.lead_id = 'lead_' + Date.now();
-      postSheet({
-        type: 'lead',
-        lead_id: c.lead_id,
-        created_at: c.saved_at,
-        name: c.name,
-        whatsapp: c.whatsapp,
-        child_age: c.child_age,
-        city: c.city,
-        consent: true,
-        first_reseller_code: localStorage.getItem('first_reseller_code') || null,
-        last_reseller_code: sessionStorage.getItem('last_reseller_code') || null,
-        calculator_used: false,
-        service_interest: minat.label,
-        session_id: SESSION_ID,
-        source: src,
-        medium: med,
-        campaign: cmp,
-        landing_page: window.location.pathname
-      });
-    } else {
-      postSheet({
-        type: 'lead_intent',
-        lead_id: c.lead_id,
-        name: c.name,
-        whatsapp: c.whatsapp,
-        service_interest: minat.label,
-        trigger: 'links_page_' + minat.id,
-        source: src,
-        medium: med,
-        campaign: cmp,
-        landing_page: window.location.pathname
-      });
-    }
-    saveCustomer(c);
-    return c;
-  }
-
-  function launchWhatsApp(c, minat) {
-    var url = buildWaUrl(c, minat);
-    var win = window.open(url, '_blank');
-    if (win) {
-      try { win.opener = null; } catch (e) {}
-      closeModal();
-      return;
-    }
-    $('fallbackWaBtn').href = url;
-    showView('fallback');
-  }
-
-  /* ===== EVENT LISTENERS ===== */
-  [].forEach.call(document.querySelectorAll('.link-card[data-minat]'), function (btn) {
-    btn.addEventListener('click', function () {
-      var m = minatById(btn.getAttribute('data-minat'));
-      trackClick(m.id, m.label, 'lead:' + m.id);
-      openModal(m.id);
+  /* Semua 4 minat mengarah langsung ke form leads di Web Katalog (index.html?lead=...) */
+  var catalogBase = isFile ? 'index.html' : '/';
+  [].forEach.call(document.querySelectorAll('a.link-card[data-minat]'), function (a) {
+    var minat = a.getAttribute('data-minat');
+    var label = a.getAttribute('data-label') || minat;
+    var dest = appendTrackingParams(catalogBase + '?lead=' + encodeURIComponent(minat));
+    a.href = dest;
+    a.addEventListener('click', function () {
+      trackClick(minat, label, '/?lead=' + minat);
     });
   });
 
@@ -1065,7 +484,7 @@
   $('hubungiMitraBtn').addEventListener('click', function () {
     trackClick('hubungi_mitra', 'Hubungi Mitra di Sini', '/hubungi-mitra.html');
   });
-  $('quickWeb').href = appendTrackingParams(window.location.protocol === 'file:' ? 'index.html#katalog' : '/#katalog');
+  $('quickWeb').href = appendTrackingParams(isFile ? 'index.html#katalog' : '/#katalog');
   $('quickWeb').addEventListener('click', function () {
     trackClick('quick_web', 'Web & Katalog', '/#katalog');
   });
@@ -1077,51 +496,7 @@
   });
   $('dashMitraLink').href = appendTrackingParams('mitra.html');
 
-  ['input', 'change'].forEach(function (ev) { form.addEventListener(ev, updateMeter); });
-  inName.addEventListener('input', function () { if (inName.value.trim()) setError('f-name', false); });
-  inWa.addEventListener('input', function () { if (digits(inWa.value).length >= 9) setError('f-wa', false); });
-  inCity.addEventListener('input', function () { if (inCity.value.trim()) setError('f-city', false); });
-  inConsent.addEventListener('change', function () { if (inConsent.checked) setError('f-consent', false); });
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var ok = true;
-    if (!inName.value.trim()) { setError('f-name', true); ok = false; } else setError('f-name', false);
-    if (digits(inWa.value).length < 9) { setError('f-wa', true); ok = false; } else setError('f-wa', false);
-    if (!inCity.value.trim()) { setError('f-city', true); ok = false; } else setError('f-city', false);
-    if (!state.age) { setError('f-age', true); ok = false; } else setError('f-age', false);
-    if (!inConsent.checked) { setError('f-consent', true); ok = false; } else setError('f-consent', false);
-    if (!ok) return;
-
-    var minat = minatById(state.minatId);
-    var c = commitLead({
-      name: inName.value,
-      whatsapp: inWa.value,
-      city: inCity.value,
-      child_age: state.age
-    }, minat);
-    launchWhatsApp(c, minat);
-  });
-
-  $('quickGoBtn').addEventListener('click', function () {
-    var c = getCustomer();
-    if (!c) { openFormView(null); return; }
-    var minat = minatById(state.minatId);
-    commitLead(c, minat);
-    launchWhatsApp(c, minat);
-  });
-
-  $('modalClose').addEventListener('click', closeModal);
-  backdrop.addEventListener('click', function (e) { if (e.target === backdrop) closeModal(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && backdrop.classList.contains('open')) closeModal(); });
-
-  /* ===== DEEP LINK ?open=ecer_bdl|reseller_bdl|ecer_luar|reseller_luar ===== */
-  var openParam = qs.get('open');
-  if (openParam && MINAT_LIST.some(function (m) { return m.id === openParam; })) {
-    setTimeout(function () { openModal(openParam); }, 250);
-  }
-
-  /* ===== SINKRON AVATAR DARI SHEETS TANPA MENIMPA 4 MINAT & BRAND GUIDELINE ===== */
+  /* Sinkron avatar dari Sheets tanpa menimpa 4 minat & palet resmi */
   function applyAvatar(url) {
     if (!/^https?:\/\//i.test(url || '')) return;
     var av = $('avatar');
