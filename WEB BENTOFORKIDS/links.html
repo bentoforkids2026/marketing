@@ -3,36 +3,36 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Bento for Kids — Pilih Layanan &amp; Mitra Resmi</title>
-<meta name="description" content="Link resmi Bento for Kids: pemesanan ecer & pendaftaran agen/reseller area Bandar Lampung dan luar kota, serta direktori mitra resmi terdekat.">
-<meta property="og:title" content="Bento for Kids — Link Resmi">
-<meta property="og:description" content="Healthy food, healthy habits, happy kids. Pesan ecer, daftar agen/reseller, atau hubungi mitra resmi terdekat.">
-<meta name="theme-color" content="#FBF6EC">
+<title>Bento.Forkids — Pilih Layanan &amp; Mitra Resmi</title>
+<meta name="description" content="Link resmi Bento.Forkids (Realfood for Real Family): pemesanan ecer & pendaftaran agen/reseller area Bandar Lampung dan luar kota, serta direktori outlet mitra resmi.">
+<meta property="og:title" content="Bento.Forkids — Link Resmi">
+<meta property="og:description" content="Realfood for Real Family. Pesan ecer, daftar agen/reseller, atau hubungi outlet mitra resmi terdekat.">
+<meta name="theme-color" content="#FEFAF1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
   :root{
-    --cream:#FBF6EC;
-    --cream-2:#F3EAD6;
-    --cream-3:#EAE0C8;
-    --moss:#5E7F58;
-    --moss-dark:#3A5235;
-    --moss-soft:#E7F0E4;
-    --marigold:#E8A33D;
-    --marigold-soft:#FDF2DC;
-    --coral:#C8492F;
-    --coral-dark:#AD3B23;
-    --coral-soft:#FDECE7;
-    --wa:#15803D;
-    --wa-dark:#166534;
-    --ink:#22302C;
-    --ink-soft:#586762;
-    --line:#E6DEC9;
+    /* Palet Resmi BRAND-GUIDELINE-BFK.md (Cream, Cokelat, Hijau Zaitun — tanpa merah/oranye kemerahan) */
+    --cream:#FEFAF1;
+    --cream-card:#F4E8D1;
+    --cream-border:#E0D3B4;
+    --brown:#5E2E18;
+    --brown-dark:#462110;
+    --caramel:#A7784E;
+    --caramel-soft:#F7EEDF;
+    --olive:#748521;
+    --olive-dark:#5A6818;
+    --olive-bright:#B6CC52;
+    --olive-soft:#EEF3DA;
+    --wa:#1F7A3E;
+    --wa-dark:#176030;
+    --ink:#5E2E18;
+    --ink-soft:#7C5840;
     --white:#FFFFFF;
-    --shadow-sm:0 4px 14px rgba(34,48,44,.06);
-    --shadow-md:0 12px 28px rgba(34,48,44,.10);
-    --shadow-lg:0 24px 54px rgba(34,48,44,.22);
+    --shadow-sm:0 5px 16px rgba(94,46,24,.07);
+    --shadow-md:0 12px 28px rgba(94,46,24,.12);
+    --shadow-lg:0 24px 54px rgba(70,33,16,.24);
     --ease:cubic-bezier(.22,1,.36,1);
   }
   *{box-sizing:border-box;}
@@ -40,30 +40,26 @@
   body{
     margin:0;
     min-height:100vh;
-    font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+    font-family:'Nunito',system-ui,-apple-system,sans-serif;
     color:var(--ink);
     background:
-      radial-gradient(640px 360px at 15% -60px, rgba(232,163,61,.24) 0%, transparent 65%),
-      radial-gradient(600px 340px at 90% 4%, rgba(94,127,88,.18) 0%, transparent 62%),
-      radial-gradient(500px 380px at 50% 105%, rgba(200,73,47,.10) 0%, transparent 65%),
+      radial-gradient(640px 360px at 14% -50px, rgba(182,204,82,.26) 0%, transparent 65%),
+      radial-gradient(600px 340px at 90% 4%, rgba(224,211,180,.55) 0%, transparent 62%),
+      radial-gradient(520px 380px at 50% 106%, rgba(116,133,33,.14) 0%, transparent 65%),
       var(--cream);
     padding:max(22px,env(safe-area-inset-top)) 16px max(32px,env(safe-area-inset-bottom));
     -webkit-font-smoothing:antialiased;
   }
 
-  .page{
-    max-width:468px;
-    margin:0 auto;
-    position:relative;
-  }
+  .page{max-width:468px; margin:0 auto; position:relative;}
 
   /* ---------- Profile Header ---------- */
   .hero-card{
     text-align:center;
-    background:rgba(255,255,255,.76);
+    background:rgba(255,255,255,.84);
     backdrop-filter:blur(12px);
     -webkit-backdrop-filter:blur(12px);
-    border:1.5px solid rgba(255,255,255,.92);
+    border:1.5px solid var(--cream-border);
     border-radius:28px;
     padding:24px 20px 20px;
     box-shadow:var(--shadow-sm);
@@ -75,8 +71,8 @@
     margin:0 auto 12px;
     padding:4px;
     border-radius:50%;
-    background:linear-gradient(135deg, var(--marigold), var(--coral) 55%, var(--moss));
-    box-shadow:0 10px 24px rgba(200,73,47,.18);
+    background:linear-gradient(135deg, var(--olive-bright), var(--olive) 55%, var(--brown));
+    box-shadow:0 10px 24px rgba(94,46,24,.16);
   }
   .avatar{
     width:100%; height:100%;
@@ -90,25 +86,25 @@
   .avatar img{width:100%; height:100%; object-fit:cover; display:block;}
   .verified-pill{
     display:inline-flex; align-items:center; gap:5px;
-    background:var(--moss-soft); color:var(--moss-dark);
-    font-size:11px; font-weight:700; letter-spacing:.02em;
-    padding:4px 11px; border-radius:999px;
+    background:var(--olive-soft); color:var(--olive-dark);
+    font-size:11.5px; font-weight:800; letter-spacing:.02em;
+    padding:4px 12px; border-radius:999px;
     margin-bottom:8px;
   }
   .verified-pill svg{width:13px; height:13px; flex:none;}
   h1{
-    font-family:'Baloo 2',sans-serif;
-    font-size:28px; font-weight:800; line-height:1.1;
-    margin:0 0 3px; color:var(--moss-dark);
+    font-family:'Fredoka',sans-serif;
+    font-size:29px; font-weight:700; line-height:1.1;
+    margin:0 0 3px; color:var(--brown);
     letter-spacing:-.01em;
   }
   .tagline{
-    font-family:'Baloo 2',sans-serif;
-    font-weight:700; color:var(--coral);
+    font-family:'Fredoka',sans-serif;
+    font-weight:600; color:var(--olive);
     font-size:15.5px; margin:0 0 8px;
   }
   .bio{
-    font-size:13.5px; line-height:1.55;
+    font-size:13.5px; font-weight:600; line-height:1.55;
     color:var(--ink-soft); margin:0 auto; max-width:38ch;
   }
   .trust-strip{
@@ -117,8 +113,8 @@
   }
   .trust-chip{
     display:inline-flex; align-items:center; gap:4px;
-    font-size:11px; font-weight:600; color:var(--ink-soft);
-    background:var(--cream); border:1px solid var(--line);
+    font-size:11.5px; font-weight:800; color:var(--brown);
+    background:var(--cream-card); border:1px solid var(--cream-border);
     padding:4px 10px; border-radius:999px;
   }
 
@@ -129,11 +125,12 @@
   }
   .group-title{
     display:inline-flex; align-items:center; gap:6px;
-    font-size:11.5px; font-weight:800; letter-spacing:.07em;
-    text-transform:uppercase; color:var(--moss-dark);
+    font-family:'Fredoka',sans-serif;
+    font-size:12.5px; font-weight:600; letter-spacing:.05em;
+    text-transform:uppercase; color:var(--brown);
   }
   .group-hint{
-    font-size:11.5px; font-weight:600; color:var(--ink-soft);
+    font-size:11.5px; font-weight:700; color:var(--caramel);
   }
 
   /* ---------- Interest Cards (4 Minat) ---------- */
@@ -143,14 +140,14 @@
     display:flex; align-items:center; gap:14px;
     text-align:left; text-decoration:none; color:var(--ink);
     background:var(--white);
-    border:1.5px solid var(--line);
+    border:1.5px solid var(--cream-border);
     border-radius:20px;
     padding:15px 16px;
     cursor:pointer;
     font-family:inherit;
     position:relative;
     box-shadow:var(--shadow-sm);
-    transition:transform .18s var(--ease), box-shadow .18s var(--ease), border-color .18s ease, background .18s ease;
+    transition:transform .18s var(--ease), box-shadow .18s var(--ease), border-color .18s ease;
     animation:fadeUp .45s var(--ease) both;
   }
   .link-card:nth-child(1){animation-delay:.05s;}
@@ -158,121 +155,123 @@
   .link-card:hover{
     transform:translateY(-2px);
     box-shadow:var(--shadow-md);
-    border-color:var(--moss);
+    border-color:var(--olive);
   }
   .link-card:active{transform:scale(.985);}
-  .link-card:focus-visible{outline:3px solid var(--coral); outline-offset:2px;}
+  .link-card:focus-visible{outline:3px solid var(--olive); outline-offset:2px;}
 
   .l-icon{
     flex:none; width:48px; height:48px; border-radius:15px;
     display:grid; place-items:center; font-size:23px;
-    background:var(--cream-2);
+    background:var(--cream-card);
     transition:transform .2s var(--ease);
   }
   .link-card:hover .l-icon{transform:scale(1.06);}
   .l-text{flex:1; min-width:0;}
   .l-title{
-    font-family:'Baloo 2',sans-serif;
-    font-weight:700; font-size:16.5px; line-height:1.2;
-    display:block; color:var(--ink);
+    font-family:'Fredoka',sans-serif;
+    font-weight:600; font-size:17px; line-height:1.2;
+    display:block; color:var(--brown);
   }
   .l-desc{
-    font-size:12.5px; color:var(--ink-soft);
+    font-size:12.5px; font-weight:600; color:var(--ink-soft);
     line-height:1.42; display:block; margin-top:3px;
   }
   .l-arrow{
     flex:none; width:30px; height:30px; border-radius:50%;
     display:grid; place-items:center;
-    background:var(--cream); color:var(--moss-dark);
-    font-size:17px; font-weight:700;
+    background:var(--cream-card); color:var(--brown);
+    font-size:18px; font-weight:800;
     transition:transform .18s var(--ease), background .18s ease;
   }
-  .link-card:hover .l-arrow{transform:translateX(2px); background:var(--moss-soft);}
+  .link-card:hover .l-arrow{transform:translateX(2px); background:var(--olive-soft); color:var(--olive-dark);}
 
   .badge{
     position:absolute; top:-9px; right:16px;
-    font-size:10px; font-weight:800; letter-spacing:.04em; text-transform:uppercase;
+    font-family:'Fredoka',sans-serif;
+    font-size:10.5px; font-weight:600; letter-spacing:.04em; text-transform:uppercase;
     padding:3px 10px; border-radius:999px;
-    box-shadow:0 4px 10px rgba(0,0,0,.10);
+    box-shadow:0 4px 10px rgba(94,46,24,.14);
   }
-  .badge-gold{background:var(--marigold); color:#fff;}
-  .badge-coral{background:var(--coral); color:#fff;}
-  .badge-moss{background:var(--moss-dark); color:#fff;}
+  .badge-brown{background:var(--brown); color:var(--cream);}
+  .badge-olive{background:var(--olive); color:var(--cream);}
+  .badge-lime{background:var(--olive-bright); color:var(--brown);}
 
-  /* Variant Accents */
-  .link-card.tone-coral{
-    background:linear-gradient(135deg, #D15237 0%, #B83E25 100%);
+  /* Variant Accents (Strict Brand Palette: Olive, Cream Card, Warm Brown) */
+  .link-card.tone-olive{
+    background:linear-gradient(135deg, var(--olive) 0%, var(--olive-dark) 100%);
     border-color:transparent;
-    color:#fff;
-    box-shadow:0 10px 24px rgba(200,73,47,.26);
+    color:var(--cream);
+    box-shadow:0 10px 24px rgba(116,133,33,.28);
   }
-  .link-card.tone-coral:hover{
-    box-shadow:0 14px 30px rgba(200,73,47,.34);
+  .link-card.tone-olive:hover{
+    box-shadow:0 14px 30px rgba(116,133,33,.36);
     border-color:transparent;
   }
-  .link-card.tone-coral .l-title{color:#fff;}
-  .link-card.tone-coral .l-desc{color:rgba(255,245,241,.9);}
-  .link-card.tone-coral .l-icon{background:rgba(255,255,255,.20);}
-  .link-card.tone-coral .l-arrow{background:rgba(255,255,255,.18); color:#fff;}
-  .link-card.tone-coral:hover .l-arrow{background:rgba(255,255,255,.28);}
+  .link-card.tone-olive .l-title{color:var(--cream);}
+  .link-card.tone-olive .l-desc{color:rgba(254,250,241,.90);}
+  .link-card.tone-olive .l-icon{background:rgba(254,250,241,.18);}
+  .link-card.tone-olive .l-arrow{background:rgba(254,250,241,.20); color:var(--cream);}
+  .link-card.tone-olive:hover .l-arrow{background:rgba(254,250,241,.30);}
 
-  .link-card.tone-gold{
-    background:linear-gradient(135deg, #FFFDF8 0%, #FDF3DF 100%);
-    border-color:#ECD3A1;
+  .link-card.tone-cream{
+    background:linear-gradient(135deg, #FFFFFF 0%, var(--cream-card) 100%);
+    border-color:var(--cream-border);
   }
-  .link-card.tone-gold:hover{border-color:var(--marigold);}
-  .link-card.tone-gold .l-icon{background:rgba(232,163,61,.20);}
-  .link-card.tone-gold .l-arrow{background:#F8E7C2; color:#8A5A12;}
+  .link-card.tone-cream:hover{border-color:var(--caramel);}
+  .link-card.tone-cream .l-icon{background:rgba(167,120,78,.16);}
+  .link-card.tone-cream .l-arrow{background:#EADBC0; color:var(--brown);}
 
   .link-card.tone-sage{
-    background:linear-gradient(135deg, #FFFFFF 0%, #F1F6EF 100%);
-    border-color:#CEDEC9;
+    background:linear-gradient(135deg, #FFFFFF 0%, var(--olive-soft) 100%);
+    border-color:#CED9A6;
   }
-  .link-card.tone-sage:hover{border-color:var(--moss);}
-  .link-card.tone-sage .l-icon{background:var(--moss-soft);}
+  .link-card.tone-sage:hover{border-color:var(--olive);}
+  .link-card.tone-sage .l-icon{background:rgba(116,133,33,.15);}
 
   /* ---------- Highlight Banner: Hubungi Mitra di Sini ---------- */
   .mitra-banner{
     margin-top:18px;
     display:flex; align-items:center; gap:14px;
-    text-decoration:none; color:#fff;
-    background:linear-gradient(135deg, var(--moss-dark) 0%, #4E6F49 100%);
+    text-decoration:none; color:var(--cream);
+    background:linear-gradient(135deg, var(--brown) 0%, #743B20 100%);
     border-radius:22px;
     padding:16px 17px;
     position:relative;
     overflow:hidden;
-    box-shadow:0 12px 26px rgba(58,82,53,.26);
+    box-shadow:0 12px 26px rgba(94,46,24,.28);
     transition:transform .18s var(--ease), box-shadow .18s var(--ease);
     animation:fadeUp .45s var(--ease) .18s both;
   }
   .mitra-banner::before{
     content:'';
     position:absolute; right:-24px; top:-28px;
-    width:110px; height:110px; border-radius:50%;
-    background:radial-gradient(circle, rgba(232,163,61,.34) 0%, transparent 70%);
+    width:118px; height:118px; border-radius:50%;
+    background:radial-gradient(circle, rgba(182,204,82,.34) 0%, transparent 70%);
     pointer-events:none;
   }
   .mitra-banner:hover{
     transform:translateY(-2px);
-    box-shadow:0 16px 32px rgba(58,82,53,.34);
+    box-shadow:0 16px 32px rgba(94,46,24,.36);
   }
   .mitra-banner:active{transform:scale(.985);}
   .mitra-banner .l-icon{
-    background:rgba(255,255,255,.16);
-    border:1px solid rgba(255,255,255,.22);
-    color:#fff;
+    background:rgba(254,250,241,.14);
+    border:1px solid rgba(254,250,241,.22);
+    color:var(--cream);
   }
-  .mitra-banner .l-title{color:#fff; font-size:17px;}
-  .mitra-banner .l-desc{color:rgba(237,245,235,.88);}
+  .mitra-banner .l-title{color:var(--cream); font-size:17.5px;}
+  .mitra-banner .l-desc{color:rgba(254,250,241,.86);}
   .mitra-banner .l-arrow{
-    background:var(--marigold); color:#fff;
+    background:var(--olive-bright); color:var(--brown);
     width:32px; height:32px;
   }
-  .mitra-banner:hover .l-arrow{background:#df982e; transform:translateX(2px);}
+  .mitra-banner:hover .l-arrow{background:#c5dc61; transform:translateX(2px);}
   .mitra-kicker{
     display:inline-block;
-    font-size:10px; font-weight:800; letter-spacing:.06em; text-transform:uppercase;
-    color:#FCE0A6; margin-bottom:2px;
+    font-family:'Fredoka',sans-serif;
+    font-size:10.5px; font-weight:600; letter-spacing:.06em; text-transform:uppercase;
+    color:var(--olive-bright); margin-bottom:2px;
   }
 
   /* ---------- Compact Social & Web Row ---------- */
@@ -283,18 +282,18 @@
   }
   .quick-pill{
     display:inline-flex; align-items:center; gap:7px;
-    text-decoration:none; color:var(--ink);
-    background:rgba(255,255,255,.85);
-    border:1.5px solid var(--line);
+    text-decoration:none; color:var(--brown);
+    background:rgba(255,255,255,.88);
+    border:1.5px solid var(--cream-border);
     border-radius:999px;
     padding:9px 14px;
-    font-size:12.5px; font-weight:700;
-    box-shadow:0 3px 10px rgba(34,48,44,.04);
+    font-size:12.5px; font-weight:800;
+    box-shadow:0 3px 10px rgba(94,46,24,.05);
     transition:transform .15s var(--ease), border-color .15s ease, background .15s ease;
   }
   .quick-pill:hover{
     transform:translateY(-1px);
-    border-color:var(--moss);
+    border-color:var(--olive);
     background:var(--white);
   }
   .quick-pill svg{width:15px; height:15px; flex:none;}
@@ -302,17 +301,18 @@
   footer{
     text-align:center;
     font-size:12px;
+    font-weight:600;
     color:var(--ink-soft);
     margin-top:22px;
-    line-height:1.6;
+    line-height:1.65;
   }
-  footer a{color:var(--moss-dark); font-weight:600; text-decoration:none;}
+  footer a{color:var(--olive-dark); font-weight:800; text-decoration:none;}
   footer a:hover{text-decoration:underline;}
 
   /* ---------- Lead Form Modal (Bottom Sheet on Mobile) ---------- */
   .modal-backdrop{
     position:fixed; inset:0; z-index:100;
-    background:rgba(24,35,31,.56);
+    background:rgba(70,33,16,.56);
     backdrop-filter:blur(4px);
     -webkit-backdrop-filter:blur(4px);
     display:flex; align-items:flex-end; justify-content:center;
@@ -326,7 +326,8 @@
   .modal-backdrop.open{opacity:1; pointer-events:auto;}
   .modal-sheet{
     width:100%; max-width:460px; max-height:92vh; overflow-y:auto;
-    background:var(--white);
+    background:var(--cream);
+    border:1.5px solid var(--cream-border);
     border-radius:26px 26px 0 0;
     padding:20px 20px max(22px,env(safe-area-inset-bottom));
     position:relative;
@@ -340,130 +341,127 @@
   .modal-backdrop.open .modal-sheet{transform:translateY(0);}
   .sheet-handle{
     width:42px; height:4px; border-radius:999px;
-    background:var(--line); margin:0 auto 14px;
+    background:var(--cream-border); margin:0 auto 14px;
   }
   @media(min-width:540px){ .sheet-handle{display:none;} }
   .modal-close{
     position:absolute; top:16px; right:16px;
     width:34px; height:34px; border-radius:50%;
-    border:1px solid var(--line); background:var(--cream);
-    color:var(--ink-soft); font-size:16px; font-weight:700;
+    border:1.5px solid var(--cream-border); background:var(--white);
+    color:var(--brown); font-size:15px; font-weight:800;
     cursor:pointer; display:grid; place-items:center;
   }
-  .modal-close:hover{background:var(--cream-2); color:var(--ink);}
+  .modal-close:hover{background:var(--cream-card);}
 
   .selected-pill{
     display:inline-flex; align-items:center; gap:6px;
-    font-size:11.5px; font-weight:800; letter-spacing:.02em;
-    background:var(--moss-soft); color:var(--moss-dark);
+    font-family:'Fredoka',sans-serif;
+    font-size:12px; font-weight:600; letter-spacing:.02em;
+    background:var(--olive-soft); color:var(--olive-dark);
     padding:5px 12px; border-radius:999px; margin-bottom:8px;
   }
   .modal-title{
-    font-family:'Baloo 2',sans-serif; font-size:22px; line-height:1.15;
-    margin:0 0 4px; color:var(--moss-dark); padding-right:34px;
+    font-family:'Fredoka',sans-serif; font-size:23px; line-height:1.15;
+    margin:0 0 4px; color:var(--brown); padding-right:34px;
   }
   .modal-lead{
-    font-size:13.5px; color:var(--ink-soft); margin:0 0 14px; line-height:1.5;
+    font-size:13.5px; font-weight:600; color:var(--ink-soft); margin:0 0 14px; line-height:1.5;
   }
 
   /* Progress Meter */
   .meter{
-    background:var(--cream); border:1px solid var(--line);
+    background:var(--white); border:1.5px solid var(--cream-border);
     border-radius:14px; padding:10px 12px; margin-bottom:14px;
   }
   .meter-top{
     display:flex; justify-content:space-between; align-items:center;
-    font-size:12px; font-weight:700; color:var(--moss-dark); margin-bottom:6px;
+    font-size:12px; font-weight:800; color:var(--brown); margin-bottom:6px;
   }
-  .meter-track{height:6px; border-radius:999px; background:var(--cream-3); overflow:hidden;}
+  .meter-track{height:7px; border-radius:999px; background:var(--cream-card); overflow:hidden;}
   .meter-fill{
     height:100%; width:0; border-radius:999px;
-    background:linear-gradient(90deg, var(--marigold), var(--moss));
+    background:linear-gradient(90deg, var(--olive-bright), var(--olive));
     transition:width .24s var(--ease);
   }
-  .meter.done .meter-fill{background:var(--wa);}
+  .meter.done .meter-fill{background:var(--olive);}
 
   /* Form Fields */
   .field{margin-bottom:12px;}
   .field label{
-    display:block; font-size:12.5px; font-weight:700;
-    color:var(--ink); margin-bottom:5px;
+    display:block; font-size:12.5px; font-weight:800;
+    color:var(--brown); margin-bottom:5px;
   }
   .field input[type=text], .field input[type=tel]{
     width:100%; padding:11px 13px;
-    border:1.5px solid var(--line); border-radius:13px;
-    background:var(--cream); color:var(--ink);
-    font-size:14.5px; font-family:inherit;
-    transition:border-color .15s ease, background .15s ease;
+    border:1.5px solid var(--cream-border); border-radius:13px;
+    background:var(--white); color:var(--brown);
+    font-size:14.5px; font-weight:600; font-family:inherit;
+    transition:border-color .15s ease;
   }
-  .field input:focus{
-    outline:none; border-color:var(--moss); background:var(--white);
-  }
-  .field.error input{border-color:var(--coral); background:#FFF7F5;}
+  .field input:focus{outline:none; border-color:var(--olive);}
+  .field.error input{border-color:var(--brown); background:var(--cream-card);}
   .error-msg{
-    display:none; font-size:11.5px; font-weight:600;
-    color:var(--coral); margin-top:4px;
+    display:none; font-size:12px; font-weight:800;
+    color:var(--brown); margin-top:4px;
   }
   .field.error .error-msg{display:block;}
-  .field-hint{font-size:11.5px; color:var(--ink-soft); margin-top:4px;}
+  .field-hint{font-size:11.5px; font-weight:600; color:var(--ink-soft); margin-top:4px;}
 
   /* Chips */
   .chips{display:flex; flex-wrap:wrap; gap:7px;}
   .chip{
-    border:1.5px solid var(--line); background:var(--cream);
-    color:var(--ink); border-radius:999px;
-    padding:7px 12px; font-size:12.5px; font-weight:600;
+    border:1.5px solid var(--cream-border); background:var(--white);
+    color:var(--brown); border-radius:999px;
+    padding:7px 12px; font-size:12.5px; font-weight:700;
     cursor:pointer; font-family:inherit;
     transition:all .14s ease;
   }
-  .chip:hover{border-color:var(--moss);}
+  .chip:hover{border-color:var(--olive);}
   .chip[aria-pressed="true"]{
-    background:var(--moss-dark); border-color:var(--moss-dark); color:#fff;
+    background:var(--olive); border-color:var(--olive); color:var(--cream);
   }
-  .minat-switcher{
-    display:grid; grid-template-columns:1fr 1fr; gap:7px;
-  }
+  .minat-switcher{display:grid; grid-template-columns:1fr 1fr; gap:7px;}
   .minat-switcher .chip{
     border-radius:12px; padding:8px 10px; font-size:12px; text-align:left; line-height:1.25;
   }
 
   .consent-row{
     display:flex; align-items:flex-start; gap:9px;
-    padding:8px 10px; border-radius:12px;
-    background:var(--cream); border:1px solid var(--line);
+    padding:9px 11px; border-radius:12px;
+    background:var(--white); border:1.5px solid var(--cream-border);
     margin:12px 0 14px;
   }
-  .consent-row input{width:18px; height:18px; margin-top:2px; accent-color:var(--moss-dark); flex:none;}
-  .consent-row label{margin:0; font-size:12px; font-weight:500; color:var(--ink-soft); line-height:1.45; cursor:pointer;}
-  .consent-row.error{border-color:var(--coral); background:#FFF7F5;}
+  .consent-row input{width:18px; height:18px; margin-top:2px; accent-color:var(--olive); flex:none;}
+  .consent-row label{margin:0; font-size:12px; font-weight:600; color:var(--ink-soft); line-height:1.45; cursor:pointer;}
+  .consent-row.error{border-color:var(--brown); background:var(--cream-card);}
 
   .btn-wa{
     width:100%;
     display:inline-flex; align-items:center; justify-content:center; gap:9px;
     border:none; border-radius:999px;
-    background:linear-gradient(135deg, #169546, var(--wa));
-    color:#fff; font-family:inherit; font-size:15px; font-weight:800;
+    background:linear-gradient(135deg, var(--olive), var(--olive-dark));
+    color:var(--cream); font-family:'Fredoka',sans-serif; font-size:16px; font-weight:600;
     padding:14px 20px; cursor:pointer; text-decoration:none;
-    box-shadow:0 10px 22px rgba(21,128,61,.26);
+    box-shadow:0 10px 22px rgba(116,133,33,.28);
     transition:transform .15s var(--ease), box-shadow .15s ease;
   }
-  .btn-wa:hover{transform:translateY(-1px); box-shadow:0 12px 26px rgba(21,128,61,.34);}
+  .btn-wa:hover{transform:translateY(-1px); box-shadow:0 12px 26px rgba(116,133,33,.36);}
   .btn-wa:active{transform:scale(.985);}
   .btn-wa svg{width:19px; height:19px; flex:none;}
 
   .form-note{
-    text-align:center; font-size:11.5px; color:var(--ink-soft);
+    text-align:center; font-size:11.5px; font-weight:600; color:var(--ink-soft);
     margin:10px 0 0; line-height:1.45;
   }
   .quick-card{
-    background:var(--cream); border:1px solid var(--line);
+    background:var(--white); border:1.5px solid var(--cream-border);
     border-radius:16px; padding:13px 14px; margin-bottom:14px;
-    font-size:13px; color:var(--ink-soft); line-height:1.5;
+    font-size:13px; font-weight:600; color:var(--ink-soft); line-height:1.55;
   }
-  .quick-card b{color:var(--ink);}
+  .quick-card b{color:var(--brown);}
   .linklike{
     background:none; border:none; padding:0;
-    color:var(--coral); font-weight:700; font-size:12.5px;
+    color:var(--olive-dark); font-weight:800; font-size:12.5px;
     text-decoration:underline; cursor:pointer; font-family:inherit;
   }
 
@@ -484,45 +482,46 @@
   <header class="hero-card">
     <div class="avatar-ring">
       <div class="avatar" id="avatar" aria-hidden="true">
-        <img src="https://lh3.googleusercontent.com/d/1jby_gmdD4QhoJkj-R94zam4eIw4Pl9PS=s240-c" alt="Logo Bento for Kids" referrerpolicy="no-referrer" onerror="this.parentNode.textContent='🍱'">
+        <img src="https://lh3.googleusercontent.com/d/1jby_gmdD4QhoJkj-R94zam4eIw4Pl9PS=s240-c" alt="Logo Bento.Forkids" referrerpolicy="no-referrer" onerror="this.parentNode.textContent='🍱'">
       </div>
     </div>
     <span class="verified-pill">
       <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-      Link Resmi Bento for Kids
+      Link Resmi Bento.Forkids
     </span>
-    <h1 id="pTitle">Bento for Kids</h1>
-    <p class="tagline" id="pTagline">Healthy food, healthy habits, happy kids</p>
-    <p class="bio" id="pBio">Frozen food sehat tanpa MSG &amp; pengawet untuk keluarga Indonesia. Pilih layanan sesuai domisili Anda di bawah ya ❤️</p>
+    <h1 id="pTitle">Bento.Forkids</h1>
+    <p class="tagline" id="pTagline">Realfood for Real Family</p>
+    <p class="bio" id="pBio">Homemade frozen food bekal anak Non MSG, Non Pengawet &amp; Non UPF. Pilih layanan sesuai domisili Bunda / Kakak di bawah ya 🌿</p>
     <div class="trust-strip" aria-label="Keunggulan produk">
-      <span class="trust-chip">🌿 Tanpa MSG</span>
-      <span class="trust-chip">❄️ Tanpa Pengawet</span>
-      <span class="trust-chip">🏡 Homemade</span>
+      <span class="trust-chip">🌿 Non MSG</span>
+      <span class="trust-chip">❄️ Non Pengawet</span>
+      <span class="trust-chip">🍱 Non UPF</span>
+      <span class="trust-chip">✅ BPOM &amp; Halal</span>
     </div>
   </header>
 
   <!-- ===== GRUP 1: BANDAR LAMPUNG (BDL) ===== -->
   <div class="section-head">
     <span class="group-title">📍 Area Bandar Lampung (BDL)</span>
-    <span class="group-hint">Kurir Instant &amp; Outlet</span>
+    <span class="group-hint">Outlet, Maxim &amp; Shopee Instant</span>
   </div>
   <div class="links">
-    <button type="button" class="link-card tone-coral" data-minat="ecer_bdl">
-      <span class="badge badge-gold">Populer</span>
+    <button type="button" class="link-card tone-olive" data-minat="ecer_bdl">
+      <span class="badge badge-brown">Populer</span>
       <span class="l-icon" aria-hidden="true">🍱</span>
       <span class="l-text">
         <span class="l-title">Ecer Bandar Lampung</span>
-        <span class="l-desc">Pesan satuan / paket bekal · Kirim cepat atau ambil di outlet</span>
+        <span class="l-desc">Pesan satuan / paket bekal · Kirim instant atau ambil di Korpri</span>
       </span>
       <span class="l-arrow" aria-hidden="true">›</span>
     </button>
 
-    <button type="button" class="link-card tone-gold" data-minat="reseller_bdl">
-      <span class="badge badge-moss">Peluang Usaha</span>
+    <button type="button" class="link-card tone-cream" data-minat="reseller_bdl">
+      <span class="badge badge-olive">Peluang Usaha</span>
       <span class="l-icon" aria-hidden="true">🤝</span>
       <span class="l-text">
         <span class="l-title">Daftar Agen &amp; Reseller BDL</span>
-        <span class="l-desc">Harga khusus mitra mulai 50 pcs · Ambil stok fleksibel bertahap</span>
+        <span class="l-desc">Reseller min. 50 pcs · Agen min. 300 pcs · Stok fleksibel</span>
       </span>
       <span class="l-arrow" aria-hidden="true">›</span>
     </button>
@@ -538,17 +537,17 @@
       <span class="l-icon" aria-hidden="true">📦</span>
       <span class="l-text">
         <span class="l-title">Ecer Luar Bandar Lampung</span>
-        <span class="l-desc">Pesan untuk keluarga luar kota · Pengiriman aman berpendingin</span>
+        <span class="l-desc">Kirim beku aman berpendingin via Paxel Frozen / Travel</span>
       </span>
       <span class="l-arrow" aria-hidden="true">›</span>
     </button>
 
-    <button type="button" class="link-card tone-gold" data-minat="reseller_luar">
-      <span class="badge badge-coral">Subsidi Ongkir</span>
+    <button type="button" class="link-card tone-cream" data-minat="reseller_luar">
+      <span class="badge badge-lime">1 Wilayah 1 Agen</span>
       <span class="l-icon" aria-hidden="true">🚀</span>
       <span class="l-text">
         <span class="l-title">Daftar Agen &amp; Reseller Luar</span>
-        <span class="l-desc">Gabung mitra luar kota · Diskon grosir &amp; kirim Paxel / Bus</span>
+        <span class="l-desc">Gabung mitra luar kota · Diskon grosir + kirim Paxel / Bus</span>
       </span>
       <span class="l-arrow" aria-hidden="true">›</span>
     </button>
@@ -558,31 +557,31 @@
   <a href="hubungi-mitra.html" class="mitra-banner" id="hubungiMitraBtn">
     <span class="l-icon" aria-hidden="true">📍</span>
     <span class="l-text">
-      <span class="mitra-kicker">Direktori Mitra Resmi</span>
+      <span class="mitra-kicker">11+ Outlet Bandar Lampung &amp; Luar Kota</span>
       <span class="l-title">Hubungi Mitra di Sini</span>
-      <span class="l-desc">Cari agen &amp; reseller terdekat di kota Anda agar lebih hemat ongkir</span>
+      <span class="l-desc">Cek outlet &amp; mitra resmi terdekat di kota Anda agar lebih cepat &amp; hemat ongkir</span>
     </span>
     <span class="l-arrow" aria-hidden="true">›</span>
   </a>
 
   <!-- ===== IKON CEPAT: WEB, SHOPEE, INSTAGRAM ===== -->
-  <nav class="quick-bar" aria-label="Tautan cepat Bento for Kids">
+  <nav class="quick-bar" aria-label="Tautan cepat Bento.Forkids">
     <a href="/#katalog" class="quick-pill" id="quickWeb">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
       Web &amp; Katalog
     </a>
     <a href="https://shopee.co.id/bento.forkids#product_list" class="quick-pill" id="quickShopee" target="_blank" rel="noopener noreferrer">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#EE4D2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="#748521" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
       Shopee
     </a>
     <a href="https://instagram.com/bento.forkids" class="quick-pill" id="quickIg" target="_blank" rel="noopener noreferrer">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#C13584" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="#5E2E18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
       Instagram
     </a>
   </nav>
 
   <footer>
-    <div id="pFooter">Healthy Lifestyle Brand for Kids · Bandar Lampung</div>
+    <div id="pFooter">Bento.Forkids · Realfood for Real Family · Bandar Lampung</div>
     <div>Sudah jadi mitra? <a href="mitra.html" id="dashMitraLink">Buka Dashboard Mitra →</a></div>
   </footer>
 </main>
@@ -641,7 +640,7 @@
 
         <div class="consent-row" id="f-consent">
           <input type="checkbox" id="in-consent" checked>
-          <label for="in-consent">Saya bersedia menerima info katalog, harga, dan layanan Bento for Kids via WhatsApp.</label>
+          <label for="in-consent">Saya bersedia menerima info katalog, harga, dan layanan Bento.Forkids via WhatsApp.</label>
         </div>
 
         <button type="submit" class="btn-wa" id="submitBtn">
@@ -675,7 +674,7 @@
     <div id="viewFallback" style="display:none; text-align:center; padding:8px 0;">
       <div style="font-size:44px; margin-bottom:8px;">💬</div>
       <h2 class="modal-title" style="padding:0;">Data sudah tercatat!</h2>
-      <p class="modal-lead">Klik tombol di bawah untuk langsung membuka chat WhatsApp Bento for Kids.</p>
+      <p class="modal-lead">Klik tombol di bawah untuk langsung membuka chat WhatsApp Bento.Forkids.</p>
       <a href="#" id="fallbackWaBtn" class="btn-wa" target="_blank" rel="noopener noreferrer">Buka WhatsApp Sekarang →</a>
     </div>
   </div>
@@ -688,7 +687,7 @@
   var APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz94KoVYS7YGz2DxN9pVyGRaeq6BtsZm3OzVuR7p_K5DQvlETZ9rcOuMmQecmYLkSrW/exec';
   var BUSINESS_WA = '628117919119';
   var KEY_CUSTOMER = 'bfk_customer';
-  var KEY_PROFILE = 'bfk_links_profile_v2';
+  var KEY_PROFILE = 'bfk_links_profile_v3';
   var SESSION_ID = 'sess_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7);
 
   /* ===== 4 MINAT UTAMA ===== */
@@ -713,7 +712,7 @@
       ask: 'mendaftar sebagai Agen / Reseller area Bandar Lampung (BDL)',
       cityLabel: 'Domisili / Area Jualan di Bandar Lampung',
       cityPlaceholder: 'Misal: Way Halim, Tanjung Karang, Kedaton',
-      cityHint: 'Info paket Reseller (min. 50 pcs) & Agen (min. 300 pcs).'
+      cityHint: 'Reseller min. 50 pcs (potongan Rp5.000) · Agen min. 300 pcs (potongan Rp7.000).'
     },
     {
       id: 'ecer_luar',
@@ -724,7 +723,7 @@
       ask: 'pesan eceran frozen food pengiriman Luar Bandar Lampung',
       cityLabel: 'Kota / Kabupaten Tujuan',
       cityPlaceholder: 'Misal: Jakarta, Tangerang, Palembang, Metro, Bandung',
-      cityHint: 'Bantu admin cek estimasi ongkir Paxel Frozen / ekspedisi aman.'
+      cityHint: 'Bantu admin cek estimasi ongkir Paxel Frozen / ekspedisi berpendingin.'
     },
     {
       id: 'reseller_luar',
@@ -735,12 +734,12 @@
       ask: 'mendaftar sebagai Agen / Reseller area Luar Bandar Lampung',
       cityLabel: 'Kota / Kabupaten Area Jualan',
       cityPlaceholder: 'Misal: Tangerang, Bekasi, Solo, Palembang, Metro',
-      cityHint: 'Tersedia diskon mitra, subsidi ongkir, & pengiriman berpendingin.'
+      cityHint: 'Aturan 1 kota 1 agen · 1 kecamatan 1 reseller · kirim aman via Paxel / Bus.'
     }
   ];
 
-  var CITIES_BDL = ['Kedaton', 'Rajabasa', 'Sukarame', 'Korpri', 'Way Halim', 'Tanjung Karang', 'Teluk Betung', 'Kemiling', 'Panjang', 'Langkapura', 'Labuhan Ratu', 'Enggal'];
-  var CITIES_LUAR = ['Metro', 'Pringsewu', 'Lampung Selatan', 'Lampung Tengah', 'Lampung Utara', 'Palembang', 'Jakarta', 'Tangerang', 'Bekasi', 'Depok', 'Bogor', 'Bandung', 'Solo', 'Semarang', 'Yogyakarta', 'Surabaya'];
+  var CITIES_BDL = ['Kedaton', 'Rajabasa', 'Sukarame', 'Korpri', 'Way Halim', 'Kedamaian', 'Tanjung Karang', 'Teluk Betung', 'Kemiling', 'Sukabumi', 'Way Kandis', 'Enggal', 'Panjang', 'Langkapura', 'Labuhan Ratu'];
+  var CITIES_LUAR = ['Metro', 'Pringsewu', 'Lampung Selatan', 'Lampung Tengah', 'Lampung Utara', 'Palembang', 'Jakarta', 'Tangerang', 'Bekasi', 'Depok', 'Bogor', 'Bandung', 'Brebes', 'Solo', 'Semarang', 'Yogyakarta', 'Surabaya'];
   var AGE_ITEMS = [
     { id: '0-1 tahun', label: '0–1 th' },
     { id: '1-3 tahun', label: '1–3 th' },
@@ -976,7 +975,7 @@
 
   function buildWaUrl(c, minat) {
     var msg =
-      'Halo Bento for Kids, saya ingin ' + minat.ask + '.\n\n' +
+      'Halo Bento.Forkids, saya ingin ' + minat.ask + '.\n\n' +
       'Data saya:\n' +
       'Nama: ' + c.name + '\n' +
       'WhatsApp: ' + c.whatsapp + '\n' +
@@ -1062,7 +1061,6 @@
     });
   });
 
-  // Preserve UTM/ref on internal links
   $('hubungiMitraBtn').href = appendTrackingParams('hubungi-mitra.html');
   $('hubungiMitraBtn').addEventListener('click', function () {
     trackClick('hubungi_mitra', 'Hubungi Mitra di Sini', '/hubungi-mitra.html');
@@ -1079,10 +1077,7 @@
   });
   $('dashMitraLink').href = appendTrackingParams('mitra.html');
 
-  // Form interactions
-  ['input', 'change'].forEach(function (ev) {
-    form.addEventListener(ev, updateMeter);
-  });
+  ['input', 'change'].forEach(function (ev) { form.addEventListener(ev, updateMeter); });
   inName.addEventListener('input', function () { if (inName.value.trim()) setError('f-name', false); });
   inWa.addEventListener('input', function () { if (digits(inWa.value).length >= 9) setError('f-wa', false); });
   inCity.addEventListener('input', function () { if (inCity.value.trim()) setError('f-city', false); });
@@ -1126,26 +1121,21 @@
     setTimeout(function () { openModal(openParam); }, 250);
   }
 
-  /* ===== SINKRON PROFIL BRAND (TITLE/AVATAR) DARI SHEETS TANPA MENIMPA 4 MINAT ===== */
-  function applyProfile(p) {
-    if (!p) return;
-    if (p.title) { $('pTitle').textContent = p.title; document.title = p.title + ' — Pilih Layanan & Mitra Resmi'; }
-    if (p.tagline) $('pTagline').textContent = p.tagline;
-    if (p.footer) $('pFooter').textContent = p.footer;
-    if (/^https?:\/\//i.test(p.avatar_url || '')) {
-      var av = $('avatar');
-      var m = /^https:\/\/lh3\.googleusercontent\.com\/d\/([A-Za-z0-9_-]+)/.exec(p.avatar_url);
-      var src = m ? ('https://lh3.googleusercontent.com/d/' + m[1] + '=s240-c') : p.avatar_url;
-      av.textContent = '';
-      var img = document.createElement('img');
-      img.src = src; img.alt = 'Logo Bento for Kids'; img.referrerPolicy = 'no-referrer';
-      img.onerror = function () { av.textContent = '🍱'; };
-      av.appendChild(img);
-    }
+  /* ===== SINKRON AVATAR DARI SHEETS TANPA MENIMPA 4 MINAT & BRAND GUIDELINE ===== */
+  function applyAvatar(url) {
+    if (!/^https?:\/\//i.test(url || '')) return;
+    var av = $('avatar');
+    var m = /^https:\/\/lh3\.googleusercontent\.com\/d\/([A-Za-z0-9_-]+)/.exec(url);
+    var src = m ? ('https://lh3.googleusercontent.com/d/' + m[1] + '=s240-c') : url;
+    av.textContent = '';
+    var img = document.createElement('img');
+    img.src = src; img.alt = 'Logo Bento.Forkids'; img.referrerPolicy = 'no-referrer';
+    img.onerror = function () { av.textContent = '🍱'; };
+    av.appendChild(img);
   }
   try {
     var cachedP = JSON.parse(localStorage.getItem(KEY_PROFILE) || 'null');
-    if (cachedP) applyProfile(cachedP);
+    if (cachedP && cachedP.avatar_url) applyAvatar(cachedP.avatar_url);
   } catch (e) {}
 
   trackClick('__view__', 'Kunjungan halaman link', location.pathname);
@@ -1157,9 +1147,9 @@
       .then(function (r) { return r.json(); })
       .then(function (res) {
         clearTimeout(timer);
-        if (res && res.ok && res.profile) {
-          applyProfile(res.profile);
-          try { localStorage.setItem(KEY_PROFILE, JSON.stringify(res.profile)); } catch (e) {}
+        if (res && res.ok && res.profile && res.profile.avatar_url) {
+          applyAvatar(res.profile.avatar_url);
+          try { localStorage.setItem(KEY_PROFILE, JSON.stringify({ avatar_url: res.profile.avatar_url })); } catch (e) {}
         }
       })
       .catch(function () { clearTimeout(timer); });
