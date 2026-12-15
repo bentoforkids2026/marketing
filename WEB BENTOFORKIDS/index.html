@@ -126,22 +126,55 @@
     border:1px solid var(--line); padding:6px 12px; border-radius:999px;
   }
 
-  /* bento tray grid — warm organic compartments */
-  .bento-visual{
-    display:grid; grid-template-columns:1.25fr 1fr; grid-template-rows:1fr 1fr;
-    gap:12px; aspect-ratio:4/3.1; background:var(--moss-dark); padding:16px; border-radius:30px;
-    box-shadow:0 20px 44px rgba(94,46,24,.18);
-  }
-  .tray{
-    border-radius:var(--radius-tray); display:flex; flex-direction:column; justify-content:space-between; padding:18px;
-    font-family:'Fredoka',sans-serif; font-weight:600; font-size:16px; color:var(--cream);
+  /* hero studio showcase card */
+  .hero-photo-frame{
+    background:var(--white); border:2px solid var(--line); border-radius:28px;
+    padding:12px; box-shadow:0 20px 44px rgba(94,46,24,.15);
     position:relative; overflow:hidden;
   }
-  .tray .t-ico{font-size:32px; line-height:1;}
-  .tray small{display:block; font-family:'Nunito',sans-serif; font-size:12px; font-weight:700; opacity:.88; margin-top:3px;}
-  .tray.t1{grid-row:1/3; background:linear-gradient(155deg, #748521 0%, #5A6818 100%);}
-  .tray.t2{background:linear-gradient(155deg, #F4E8D1 0%, #E0D3B4 100%); color:var(--moss-dark);}
-  .tray.t3{background:linear-gradient(155deg, #A7784E 0%, #875C37 100%);}
+  .hero-photo-wrap{
+    border-radius:20px; overflow:hidden; aspect-ratio:4/3; background:var(--cream-2); position:relative;
+  }
+  .hero-photo-wrap img{width:100%; height:100%; object-fit:cover; display:block;}
+  .hero-photo-cap{
+    display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
+    padding:12px 6px 4px; font-size:12.5px; font-weight:800; color:var(--moss-dark);
+  }
+  .hero-photo-cap span.pill-live{
+    background:var(--olive-soft); color:var(--olive-dark); padding:4px 10px; border-radius:999px; font-size:11.5px;
+  }
+
+  /* story photo + quote stack */
+  .story-visual{display:grid; gap:16px;}
+  .story-photo{
+    border-radius:24px; overflow:hidden; border:2px solid var(--line);
+    box-shadow:var(--shadow-md); aspect-ratio:4/3; background:var(--cream-2);
+  }
+  .story-photo img{width:100%; height:100%; object-fit:cover; display:block;}
+
+  /* galeri kualitas (4 foto terbaik) */
+  .gallery-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:14px;}
+  @media(min-width:860px){ .gallery-grid{grid-template-columns:repeat(4,1fr); gap:18px;} }
+  .gal-card{
+    background:var(--white); border:1.5px solid var(--line); border-radius:22px;
+    overflow:hidden; box-shadow:var(--shadow-sm); display:flex; flex-direction:column;
+    transition:transform .2s var(--ease), box-shadow .2s var(--ease);
+  }
+  .gal-card:hover{transform:translateY(-3px); box-shadow:var(--shadow-md);}
+  .gal-img{aspect-ratio:4/4.3; background:var(--cream-2); overflow:hidden;}
+  .gal-img img{width:100%; height:100%; object-fit:cover; object-position:center 25%; display:block; transition:transform .3s var(--ease);}
+  .gal-card:hover .gal-img img{transform:scale(1.04);}
+  .gal-body{padding:13px 14px 15px;}
+  .gal-body b{display:block; font-family:'Fredoka',sans-serif; font-size:15.5px; color:var(--moss-dark); line-height:1.2; margin-bottom:4px;}
+  .gal-body span{display:block; font-size:12.5px; font-weight:600; color:var(--ink-soft); line-height:1.4;}
+
+  /* product weight subtitle + national price note */
+  .p-card .p-meta{font-size:11.5px; font-weight:700; color:var(--caramel); margin-top:-2px;}
+  .price-banner{
+    display:inline-flex; align-items:center; gap:8px; flex-wrap:wrap;
+    background:var(--olive-soft); border:1px solid #CED9A6; color:var(--olive-dark);
+    font-size:13px; font-weight:800; padding:7px 14px; border-radius:999px; margin-bottom:14px;
+  }
 
   /* ---------- Problem ---------- */
   .problem h2{font-size:clamp(26px,3.6vw,36px); max-width:16ch;}
@@ -897,10 +930,14 @@
           <span class="badge">✅ BPOM &amp; Halal</span>
         </div>
       </div>
-      <div class="bento-visual" aria-hidden="true">
-        <div class="tray t1"><span class="t-ico">🍱</span><div>Healthy Food<small>Homemade, Non MSG, Non Pengawet &amp; Non UPF</small></div></div>
-        <div class="tray t2"><span class="t-ico">🌿</span><div>Healthy Habits<small>Bekal praktis untuk keluarga</small></div></div>
-        <div class="tray t3"><span class="t-ico">😊</span><div>Happy Kids<small>BPOM &amp; Halal resmi</small></div></div>
+      <div class="hero-photo-frame">
+        <div class="hero-photo-wrap">
+          <img src="img/hero-koleksi.webp" alt="Koleksi lengkap frozen food homemade dan kremes Bento.Forkids" width="1152" height="864" fetchpriority="high">
+        </div>
+        <div class="hero-photo-cap">
+          <span>🍱 14 Varian Homemade Siap Masak</span>
+          <span class="pill-live">Harga Nasional Resmi</span>
+        </div>
       </div>
     </div>
   </section>
@@ -911,13 +948,59 @@
       <div>
         <span class="kicker">Cerita Kami</span>
         <h2>Dari sebuah bekal, lahirlah sebuah harapan.</h2>
-        <p>Bento for Kids berawal dari kecintaan seorang ibu dalam menyiapkan bekal bernutrisi untuk anaknya.</p>
+        <p>Bento.Forkids berawal dari kecintaan seorang ibu dalam menyiapkan bekal bernutrisi untuk anaknya.</p>
         <p>Dari sebuah bekal itu lahirlah brand dengan visi yang lebih besar: membantu keluarga Indonesia membangun kebiasaan hidup sehat sejak anak-anak.</p>
         <p>Kami tidak berhenti di meja makan. Kami hadir untuk menemani perjalanan tumbuh kembang anak.</p>
       </div>
-      <div class="story-quote">
-        <p>“Healthy lifestyle bukan sesuatu yang harus dimulai ketika dewasa. It starts when they are little ❤️”</p>
-        <small>— Bento for Kids</small>
+      <div class="story-visual">
+        <div class="story-photo">
+          <img src="img/story-duo.webp" alt="Chicken Popcorn dan Chicken Lolipop homemade Bento.Forkids" loading="lazy" width="900" height="900">
+        </div>
+        <div class="story-quote">
+          <p>“Healthy lifestyle bukan sesuatu yang harus dimulai ketika dewasa. It starts when they are little ❤️”</p>
+          <small>— Bento.Forkids · Realfood for Real Family</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALERI KUALITAS & PENGIRIMAN ============ -->
+  <section id="galeri" style="padding-top:16px;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Bukti Nyata Dapur &amp; Keluarga</span>
+        <h2>Dari dapur higienis kami, sampai ke meja makan si kecil</h2>
+        <p>Diproduksi langsung di dapur Bento.Forkids dengan pengawasan kebersihan ketat dan pengiriman aman berpendingin.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gal-card" style="margin:0;">
+          <div class="gal-img"><img src="img/showcase-anak.webp" alt="Anak menikmati menu goreng homemade Bento.Forkids" loading="lazy"></div>
+          <figcaption class="gal-body">
+            <b>Disukai Anak &amp; Keluarga</b>
+            <span>Tekstur lembut dan renyah, jadi penyelamat saat anak susah makan.</span>
+          </figcaption>
+        </figure>
+        <figure class="gal-card" style="margin:0;">
+          <div class="gal-img"><img src="img/showcase-bekal.webp" alt="Kotak bekal sekolah anak berisi frozen food Bento.Forkids" loading="lazy"></div>
+          <figcaption class="gal-body">
+            <b>Praktis 5 Menit Siap</b>
+            <span>Tinggal goreng atau air fryer pagi hari, bekal sehat langsung beres.</span>
+          </figcaption>
+        </figure>
+        <figure class="gal-card" style="margin:0;">
+          <div class="gal-img"><img src="img/showcase-dapur.webp" alt="Tim dapur produksi higienis Bento.Forkids" loading="lazy"></div>
+          <figcaption class="gal-body">
+            <b>Dapur Produksi Higienis</b>
+            <span>Homemade tanpa MSG, tanpa pengawet, Non UPF, BPOM &amp; Halal resmi.</span>
+          </figcaption>
+        </figure>
+        <figure class="gal-card" style="margin:0;">
+          <div class="gal-img"><img src="img/showcase-paxel.webp" alt="Armada pengiriman berpendingin Paxel Frozen Bento.Forkids" loading="lazy"></div>
+          <figcaption class="gal-body">
+            <b>Kirim Beku Aman Nasional</b>
+            <span>Packing styrofoam &amp; kirim via Paxel Frozen / Travel ke luar kota.</span>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -1006,10 +1089,11 @@
   <section id="katalog">
     <div class="wrap">
       <div class="section-head">
-        <span class="kicker">Our Product</span>
+        <span class="kicker">Katalog Produk · Harga Nasional</span>
         <h2>Healthy Food Made For Little Ones</h2>
-        <p>Frozen food kami dibuat untuk membantu orang tua menyediakan pilihan makanan yang praktis dan bernutrisi, tanpa MSG dan pengawet. Praktis untuk orang tua, menyenangkan untuk anak. Tahan 2 hari di chiller dan 6 bulan di freezer.</p>
+        <p>Homemade frozen food &amp; kremes tanpa MSG, tanpa pengawet, dan Non UPF. Tahan 2 hari di chiller dan 6 bulan di freezer.</p>
       </div>
+      <div class="price-banner">🏷️ Harga Nasional per pack (belum termasuk ongkir) · BPOM &amp; Halal ID18110028364131024</div>
       <ol class="how-order" aria-label="Cara memesan">
         <li><b>1</b> Pilih menu, tap “+ Keranjang”</li>
         <li><b>2</b> Buka keranjang, tekan “Pesan via WhatsApp”</li>
@@ -1019,12 +1103,11 @@
       <div class="inline-program-banner" id="inlineProgramBanner"></div>
 
       <div class="filter-row" id="filterRow">
-        <button class="filter-chip active" data-cat="all" type="button">Semua</button>
+        <button class="filter-chip active" data-cat="all" type="button">Semua (14)</button>
         <button class="filter-chip" data-cat="nugget" type="button">Nugget</button>
         <button class="filter-chip" data-cat="rolade-sosis" type="button">Rolade &amp; Sosis</button>
         <button class="filter-chip" data-cat="katsu" type="button">Katsu, Furay &amp; Lolipop</button>
-        <button class="filter-chip" data-cat="kremesan" type="button">Kremesan &amp; Mix Vegie</button>
-        <button class="filter-chip" data-cat="teriyaki" type="button">Teriyaki &amp; Cordon Bleu</button>
+        <button class="filter-chip" data-cat="kremesan" type="button">Kremesan</button>
       </div>
 
       <div class="product-grid" id="productGrid"><!-- rendered by JS from PRODUCTS --></div>
@@ -2734,35 +2817,39 @@
       'nugget': 'Nugget',
       'rolade-sosis': 'Rolade & Sosis',
       'katsu': 'Katsu, Furay & Lolipop',
-      'kremesan': 'Kremesan & Mix Vegie',
-      'teriyaki': 'Teriyaki & Cordon Bleu'
+      'kremesan': 'Kremesan',
+      'teriyaki': 'Teriyaki'
     };
     var CAT_EMOJI = {
       'nugget': '🐔', 'rolade-sosis': '🌭', 'katsu': '🍗', 'kremesan': '🥣', 'teriyaki': '🍱'
     };
 
-    // Fallback bawaan (dipakai kalau APPS_SCRIPT_URL belum diisi atau sheet PRODUCTS masih kosong).
-    // Begitu admin isi produk lewat admin.html, data dari Google Sheets akan menimpa daftar ini.
+    // Harga Nasional Resmi Bento.Forkids (per pack) + Foto Studio 1:1 Terbaik
     var DEFAULT_PRODUCTS = [
-      { id: 'nugget-ayam', name: 'Nugget Ayam', category: 'nugget', price: 30000, desc: 'Nugget ayam homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'nugget-sapi', name: 'Nugget Sapi', category: 'nugget', price: 37000, desc: 'Nugget sapi homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'nugget-dori', name: 'Nugget Dori', category: 'nugget', price: 32000, desc: 'Nugget ikan dori homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'nugget-ayam-kampung', name: 'Nugget Ayam Kampung', category: 'nugget', price: 40000, desc: 'Nugget dari ayam kampung — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'rolade-ayam', name: 'Rolade Ayam', category: 'rolade-sosis', price: 27000, desc: 'Rolade ayam homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'rolade-sapi', name: 'Rolade Sapi', category: 'rolade-sosis', price: 40000, desc: 'Rolade sapi homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'sosis-ayam', name: 'Sosis Ayam', category: 'rolade-sosis', price: 40000, desc: 'Sosis ayam homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'sosis-sapi', name: 'Sosis Sapi', category: 'rolade-sosis', price: 55000, desc: 'Sosis sapi homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'chicken-katsu', name: 'Chicken Katsu', category: 'katsu', price: 32000, desc: 'Chicken katsu homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'eby-furay', name: 'Eby Furay', category: 'katsu', price: 35000, desc: 'Eby furay (udang) homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'chicken-lolipop', name: 'Chicken Lolipop', category: 'katsu', price: 35000, desc: 'Chicken lolipop homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'chicken-popcorn', name: 'Chicken Popcorn', category: 'katsu', price: 35000, desc: 'Chicken popcorn homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'kremes-hati-ayam', name: 'Kremes Hati Ayam', category: 'kremesan', price: 15000, desc: 'Kremes hati ayam homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'kremes-hati-sapi', name: 'Kremes Hati Sapi', category: 'kremesan', price: 30000, desc: 'Kremes hati sapi homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'kremes-teri-nasi', name: 'Kremes Teri Nasi', category: 'kremesan', price: 30000, desc: 'Kremes teri nasi homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'mix-vegie', name: 'Mix Vegie', category: 'kremesan', price: 25000, desc: 'Campuran sayur beku siap masak.' },
-      { id: 'chicken-teriyaki', name: 'Chicken Teriyaki', category: 'teriyaki', price: 35000, desc: 'Chicken teriyaki homemade — Non MSG, Non Pengawet, Non UPF.' },
-      { id: 'chicken-cordon-bleu', name: 'Chicken Cordon Bleu', category: 'teriyaki', price: 35000, desc: 'Chicken cordon bleu homemade — Non MSG, Non Pengawet, Non UPF.' }
+      { id: 'nugget-ayam',         name: 'Nugget Ayam',         category: 'nugget',       price: 33500, meta: '195 gr · 10 pcs', image: 'https://lh3.googleusercontent.com/d/1z3VZv9Jtv36Gwx0K75LM_4Eiw7wHxVfK=s800', desc: 'Nugget ayam homemade bertekstur lembut dan mudah dikunyah anak. Tinggal goreng atau air fryer, jadi lauk utama bekal yang praktis. Non MSG, Non Pengawet, Non UPF. Tahan 2 hari di chiller, 6 bulan di freezer.' },
+      { id: 'nugget-sapi',         name: 'Nugget Sapi',         category: 'nugget',       price: 40500, meta: '193 gr · 10 pcs', image: 'img/prod-nugget-sapi.webp', desc: 'Nugget daging sapi homemade dengan rasa gurih yang lebih berisi. Pilihan variasi protein saat anak mulai bosan dengan nugget ayam. Non MSG, Non Pengawet, Non UPF. Tahan 2 hari di chiller, 6 bulan di freezer.' },
+      { id: 'nugget-dori',         name: 'Nugget Dori',         category: 'nugget',       price: 35500, meta: '213 gr · 10 pcs', image: 'https://lh3.googleusercontent.com/d/1xQKPscN-VLlzur7s_lagoplEkmEeoiT6=s800', desc: 'Nugget ikan dori homemade bertekstur lembut. Cara mudah mengenalkan menu ikan ke anak lewat bentuk nugget yang sudah mereka suka. Non MSG, Non Pengawet, Non UPF. Tahan 2 hari di chiller, 6 bulan di freezer.' },
+      { id: 'nugget-ayam-kampung', name: 'Nugget Ayam Kampung', category: 'nugget',       price: 43500, meta: '181 gr · 10 pcs', image: 'img/prod-nugget-ayam-kampung.webp', desc: 'Nugget dari daging ayam kampung, varian istimewa di lini nugget. Cocok untuk keluarga yang ingin pilihan lauk bekal spesial. Non MSG, Non Pengawet, Non UPF. Tahan 2 hari di chiller, 6 bulan di freezer.' },
+      { id: 'rolade-ayam',         name: 'Rolade Ayam',         category: 'rolade-sosis', price: 30500, meta: '146 gr · 10 pcs', image: 'img/prod-rolade-ayam.webp', desc: 'Rolade ayam homemade berbentuk gulungan, mudah dipotong sesuai porsi anak. Lauk bekal yang tampil rapi dan menarik di kotak bento. Non MSG, Non Pengawet, Non UPF. Tahan 2 hari di chiller, 6 bulan di freezer.' },
+      { id: 'sosis-ayam',          name: 'Sosis Ayam',          category: 'rolade-sosis', price: 43500, meta: '272 gr · 9 pcs',  image: 'img/prod-sosis-ayam.webp', desc: 'Sosis ayam homemade lembut dan gurih. Mudah dibentuk kreatif (gurita, bunga, dll) untuk membuat kotak bento lebih seru. Non MSG, Non Pengawet, Non UPF. Tahan 2 hari di chiller, 6 bulan di freezer.' },
+      { id: 'sosis-sapi',          name: 'Sosis Sapi',          category: 'rolade-sosis', price: 58500, meta: '236 gr · 9 pcs',  image: 'img/prod-sosis-sapi.webp', desc: 'Sosis sapi homemade full daging sapi, pilihan paling premium di kategori sosis. Cocok untuk anak pencinta sosis dengan bahan lebih terjaga. Non MSG, Non Pengawet, Non UPF. Tahan 2 hari di chiller, 6 bulan di freezer.' },
+      { id: 'chicken-katsu',       name: 'Chicken Katsu',       category: 'katsu',        price: 35500, meta: '274 gr · 3 pcs',  image: 'img/prod-chicken-katsu.webp', desc: 'Chicken katsu berbalut tepung renyah, lauk klasik favorit bekal anak. Goreng sebentar, sajikan dengan nasi hangat dan saus kesukaan si kecil. Non MSG, Non Pengawet, Non UPF. Tahan 2 hari di chiller, 6 bulan di freezer.' },
+      { id: 'eby-furay',           name: 'Ebi Furay',           category: 'katsu',        price: 38500, meta: '107 gr · 6 pcs',  image: 'https://lh3.googleusercontent.com/d/1G0x6liWq13OuSKCvGEBbcqYEOCbK2Jj0=s800', desc: 'Ebi furay (udang) berlapis tepung renyah. Menu seafood praktis untuk variasi bekal yang disukai anak. Non MSG, Non Pengawet, Non UPF. Tahan 2 hari di chiller, 6 bulan di freezer.' },
+      { id: 'chicken-popcorn',     name: 'Chicken Popcorn',     category: 'katsu',        price: 38500, meta: '250 gr',          image: 'img/prod-chicken-popcorn.webp', desc: 'Ayam popcorn seukuran sekali gigit dan renyah. Praktis untuk camilan, topping nasi, atau pengisi kotak bekal. Non MSG, Non Pengawet, Non UPF. Tahan 2 hari di chiller, 6 bulan di freezer.' },
+      { id: 'chicken-lolipop',     name: 'Chicken Lolipop',     category: 'katsu',        price: 38500, meta: '168 gr · 10 pcs', image: 'img/prod-chicken-lolipop.webp', desc: 'Chicken lolipop yang seru dipegang dan dimakan anak. Cocok jadi lauk bekal, menu pesta kecil, atau camilan akhir pekan. Non MSG, Non Pengawet, Non UPF. Tahan 2 hari di chiller, 6 bulan di freezer.' },
+      { id: 'kremes-hati-ayam',    name: 'Kremes Hati Ayam',    category: 'kremesan',     price: 18500, meta: '55 gr',           image: 'img/prod-kremes-hati-ayam.webp', desc: 'Olahan hati ayam homemade renyah dalam kemasan pouch praktis. Kaya zat besi, tinggal taburkan di atas nasi hangat. Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'kremes-hati-sapi',    name: 'Kremes Hati Sapi',    category: 'kremesan',     price: 33500, meta: '55 gr',           image: 'img/prod-kremes-hati-sapi.webp', desc: 'Olahan hati sapi homemade renyah dalam kemasan pouch praktis. Alternatif lauk bergizi tinggi untuk anak, siap dipadukan dengan nasi hangat. Non MSG, Non Pengawet, Non UPF.' },
+      { id: 'kremes-teri-nasi',    name: 'Kremes Teri Nasi',    category: 'kremesan',     price: 33500, meta: '55 gr',           image: 'img/prod-kremes-teri-nasi.webp', desc: 'Olahan teri nasi homemade renyah dalam kemasan pouch praktis. Gurih alami dan mudah disajikan, pas untuk taburan atau pendamping nasi bekal. Non MSG, Non Pengawet, Non UPF.' }
     ];
+    var DEFAULT_BY_ID = {};
+    DEFAULT_PRODUCTS.forEach(function (p) { DEFAULT_BY_ID[p.id] = p; });
+    var OFF_PRODUCT_IDS = { 'rolade-sapi': 1, 'mix-vegie': 1, 'chicken-teriyaki': 1, 'chicken-cordon-bleu': 1 };
+    function sanitizeProductDesc(text) {
+      return String(text || '')
+        .replace(/Non\s*3P\s*\([^)]*\)/gi, 'Non MSG, Non Pengawet, Non UPF')
+        .replace(/tanpa\s*3P/gi, 'Non MSG, Non Pengawet, Non UPF')
+        .replace(/Non\s*3P/gi, 'Non MSG, Non Pengawet, Non UPF');
+    }
     var PRODUCTS = DEFAULT_PRODUCTS.slice();
 
     // Program pricing model = minimum spend (bukan harga paket tetap): customer pilih sendiri
@@ -2800,7 +2887,7 @@
     }
     var AVG_PRICE = Math.round(PRODUCTS.reduce(function (s, p) { return s + p.price; }, 0) / PRODUCTS.length);
 
-    /* ---------- ambil produk & promo terbaru dari Google Sheets (lewat admin.html) ---------- */
+    /* ---------- sinkron katalog & promo dari Sheets (tetap kunci Harga Nasional & Foto Studio) ---------- */
     function fetchCatalogFromSheet() {
       if (!CONFIG.APPS_SCRIPT_URL || CONFIG.APPS_SCRIPT_URL.indexOf('PASTE_') === 0) return;
       fetch(CONFIG.APPS_SCRIPT_URL + '?action=catalog')
@@ -2808,7 +2895,21 @@
         .then(function (res) {
           if (!res.ok) return;
           if (res.products && res.products.length) {
-            PRODUCTS = res.products.filter(function (p) { return p.active !== false; });
+            PRODUCTS = res.products
+              .filter(function (p) { return p.active !== false && !OFF_PRODUCT_IDS[p.id]; })
+              .map(function (p) {
+                var base = DEFAULT_BY_ID[p.id];
+                var natPrice = base ? base.price : (Number(p.price) || 0);
+                var studioImg = (base && base.image && base.image.indexOf('img/') === 0) ? base.image : (p.image || (base ? base.image : ''));
+                return Object.assign({}, p, {
+                  name: base ? base.name : p.name,
+                  price: natPrice,
+                  meta: (base && base.meta) || p.meta || '',
+                  image: studioImg,
+                  desc: sanitizeProductDesc(p.desc || (base ? base.desc : ''))
+                });
+              });
+            if (!PRODUCTS.length) PRODUCTS = DEFAULT_PRODUCTS.slice();
             AVG_PRICE = Math.round(PRODUCTS.reduce(function (s, p) { return s + p.price; }, 0) / PRODUCTS.length);
           }
           if (res.promos) {
@@ -2832,9 +2933,7 @@
     }
 
     /* ---------- helper tampilkan gambar produk ----------
-       Foto dari Google Drive (URL lh3.googleusercontent.com/d/<id>=...) disajikan lewat CDN gambar Google dengan
-       beberapa ukuran (srcset) supaya HP memuat yang kecil saja, di-lazy-load, dan kotaknya 1:1 sejak awal
-       (tanpa loncatan layout). Kalau CDN gagal → thumbnail Drive → tautan langsung → emoji kategori. */
+       Foto lokal Studio 1:1 (img/prod-*.webp) tampil instan; foto Drive memakai CDN srcset + fallback. */
     var LH3 = /^https:\/\/lh3\.googleusercontent\.com\/d\/([A-Za-z0-9_-]+)(=[^\s"']*)?$/;
     function escAttr(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]; }); }
     function lh3Variant(id, crop, w) { return 'https://lh3.googleusercontent.com/d/' + id + (crop ? '=w' + w + '-h' + w + '-c' : '=s' + w); }
@@ -2873,6 +2972,7 @@
             '<div class="p-img"><span class="p-cat-tag">' + (CAT_LABEL[p.category] || 'Menu') + '</span>' + productImageHtml(p) + '</div>' +
             '<div class="p-body">' +
               '<h4>' + p.name + '</h4>' +
+              (p.meta ? '<span class="p-meta">' + p.meta + '</span>' : '') +
               '<span class="p-price">' + fmt(p.price) + '</span>' +
               '<button class="p-add' + inCart + '" data-quick-add="' + p.id + '" type="button">' + label + '</button>' +
             '</div>' +
@@ -2910,7 +3010,7 @@
       activeQty = 1;
       pmQtyEl.textContent = activeQty;
       document.getElementById('pmImg').innerHTML = productImageHtml(activeProduct, 'modal');
-      document.getElementById('pmCat').textContent = CAT_LABEL[activeProduct.category] || 'Menu';
+      document.getElementById('pmCat').textContent = (CAT_LABEL[activeProduct.category] || 'Menu') + (activeProduct.meta ? ' · ' + activeProduct.meta : '');
       document.getElementById('pmName').textContent = activeProduct.name;
       document.getElementById('pmDesc').textContent = activeProduct.desc;
       document.getElementById('pmPrice').textContent = fmt(activeProduct.price);
